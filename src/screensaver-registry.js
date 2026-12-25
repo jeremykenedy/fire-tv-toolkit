@@ -363,6 +363,15 @@ export const SCREENSAVERS = [
     blurb: 'Set the fire in a carved hearth, a modern room or beside a mountain lake.',
   },
   {
+    id: 'shark-passage',
+    name: 'Shark Passage',
+    pkg: 'com.jeremykenedy.sharkpassage',
+    dreamComponent: 'com.jeremykenedy.sharkpassage/.PassageDreamService',
+    repo: 'jeremykenedy/shark-passage',
+    asset: 'shark-passage.apk',
+    blurb: 'Watch a whale shark glide past a ray, follow a hammerhead or visit a Bahamian reef.',
+  },
+  {
     id: 'alloy-tide',
     name: 'Alloy Tide',
     pkg: 'com.jeremykenedy.alloytide',

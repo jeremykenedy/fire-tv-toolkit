@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.19.0] - 2026-12-25
+
+### Added
+
+- Install Shark Passage from the desktop app or CLI.
+
+See the [4.19.0 upgrade guide](docs/RELEASE-4.19.0.md).
+
 ## [4.18.0] - 2026-12-25
 
 ### Added

@@ -23,6 +23,7 @@
 | [Troubleshooting](TROUBLESHOOTING.md) | Connection and settings problems. |
 | [Development](DEVELOPMENT.md) | Source builds, tests and releasing. |
 | [Signing installers](SIGNING.md) | Signing and notarization. |
+| [4.19.0 release](RELEASE-4.19.0.md) | Install Shark Passage from the desktop app or CLI. |
 | [4.18.0 release](RELEASE-4.18.0.md) | Install Grand Hearth from the desktop app or CLI. |
 | [4.17.0 release](RELEASE-4.17.0.md) | Install Pipe Foundry from the desktop app or CLI. |
 | [4.16.0 release](RELEASE-4.16.0.md) | Install Heart Voyage from the desktop app or CLI. |

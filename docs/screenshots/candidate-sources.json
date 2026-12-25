@@ -1,4 +1,15 @@
 {
+  "shark-passage": {
+    "capture": "Shark Passage 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with the whale shark scene.",
+    "source_sha256": "c7dacad4c2ae78b5ab01fb7cc8bc834cdcb1986c856cfab87f85fea4b1ac63a9",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "59a8c9bd085e17c267112c97ee0e8a81dd5f50f92fbb3c83f8d299bf564267bc",
+    "source_repository": "https://github.com/jeremykenedy/shark-passage/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/shark-passage/releases/tag/v1.0.0",
+    "apk_sha256": "a3bbd5785623768041a752f390fa589e711c7ad45abf71e6005e852f34d6491d",
+    "apk_bytes": 42132519,
+    "state": "Signed public release verified on Fire TV."
+  },
   "grand-hearth": {
     "capture": "Grand Hearth 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with the Gothic mantel.",
     "source_sha256": "fc48e7197c0b89779f3d1ef65d0d2e31e293611b8c9a46648d625b75cd963586",

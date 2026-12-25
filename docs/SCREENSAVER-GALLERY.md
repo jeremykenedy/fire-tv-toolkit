@@ -74,23 +74,26 @@ Select a screenshot or name to open the repository on GitHub.
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/retro-flight"><img src="../docs/screenshots/screensaver-retro-flight.jpg" alt="Retro Flight preview"><br>Retro Flight</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/shark-passage"><img src="../docs/screenshots/screensaver-shark-passage.jpg" alt="Shark Passage preview"><br>Shark Passage</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/signal-rain"><img src="../docs/screenshots/screensaver-signal-rain.jpg" alt="Signal Rain preview"><br>Signal Rain</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/skyburst-nocturne"><img src="../docs/screenshots/screensaver-skyburst-nocturne.jpg" alt="Skyburst Nocturne preview"><br>Skyburst Nocturne</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/skycast-weather"><img src="../docs/screenshots/screensaver-skycast-weather.jpg" alt="Skycast Weather preview"><br>Skycast Weather</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/skycast-weather"><img src="../docs/screenshots/screensaver-skycast-weather.jpg" alt="Skycast Weather preview"><br>Skycast Weather</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/slot-vision"><img src="../docs/screenshots/screensaver-slot-vision.jpg" alt="Slot Vision preview"><br>Slot Vision</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/Snoozy"><img src="../docs/screenshots/screensaver-snoozy.jpg" alt="Snoozy preview"><br>Snoozy</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/solar-atlas"><img src="../docs/screenshots/screensaver-solar-atlas.jpg" alt="Solar Atlas preview"><br>Solar Atlas</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/solar-atlas"><img src="../docs/screenshots/screensaver-solar-atlas.jpg" alt="Solar Atlas preview"><br>Solar Atlas</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/spectral-silk"><img src="../docs/screenshots/screensaver-spectral-silk.jpg" alt="Spectral Silk preview"><br>Spectral Silk</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/split-flap-drift"><img src="../docs/screenshots/screensaver-split-flap-drift.jpg" alt="Split-Flap Drift preview"><br>Split-Flap Drift</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/starfield-drift"><img src="../docs/screenshots/screensaver-starfield-drift.jpg" alt="Starfield Drift preview"><br>Starfield Drift</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/starfield-drift"><img src="../docs/screenshots/screensaver-starfield-drift.jpg" alt="Starfield Drift preview"><br>Starfield Drift</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/thin-film-drift"><img src="../docs/screenshots/screensaver-thin-film.jpg" alt="Thin Film preview"><br>Thin Film</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/twilight-hearth"><img src="../docs/screenshots/screensaver-twilight-hearth.jpg" alt="Twilight Hearth preview"><br>Twilight Hearth</a></td>
+  </tr>
+  <tr>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/vortex-spiral"><img src="../docs/screenshots/screensaver-vortex-spiral.jpg" alt="Vortex Spiral preview"><br>Vortex Spiral</a></td>
   </tr>
 </table>
