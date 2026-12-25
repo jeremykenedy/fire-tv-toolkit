@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.23.0] - 2026-12-25
+
+### Added
+
+- See every saved TV name and IP address on Overview and switch directly between TVs.
+- Install Cobalt Dust from the desktop app or CLI.
+
+See the [4.23.0 upgrade guide](docs/RELEASE-4.23.0.md).
+
 ## [4.22.0] - 2026-12-25
 
 ### Added

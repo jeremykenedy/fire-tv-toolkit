@@ -190,8 +190,9 @@ test('the installed app browses IPTV, plays HLS and retains favorites', async (t
   await page.locator('#profile-dialog').waitFor({ state: 'hidden' });
   const saved = (await page.evaluate(() => window.toolkit.initial())).data;
   assert.equal(saved.profiles.length, 2);
-  const mainTv = saved.profiles.find(profile => profile.name === 'Main TV');
-  await page.getByLabel('Saved TV', { exact: true }).selectOption(mainTv.id);
+  const tvs = page.getByRole('region', { name: 'Saved TVs', exact: true });
+  await tvs.getByRole('button', { name: /Bedroom 192\.0\.2\.11/, pressed: true }).waitFor();
+  await tvs.getByRole('button', { name: /Main TV 192\.0\.2\.10/ }).click();
   await page.locator('#notice').filter({ hasText: 'TV selected' }).waitFor();
   assert.equal(await page.locator('#address').inputValue(), '192.0.2.10');
   assert.equal(await page.locator('#refresh').isEnabled(), false);
@@ -224,7 +225,8 @@ test('the installed app browses IPTV, plays HLS and retains favorites', async (t
   assert.equal(remainingProfiles.profiles.length, 2);
   assert.equal(remainingProfiles.profiles.some(profile => profile.name === 'Temporary TV'), false);
   assert.equal(await page.locator('#address').inputValue(), '');
-  await page.getByLabel('Saved TV', { exact: true }).selectOption(mainTv.id);
+  assert.equal(await tvs.getByText('Temporary TV').count(), 0);
+  await tvs.getByRole('button', { name: /Living room 192\.0\.2\.10/ }).click();
   await page.locator('#notice').filter({ hasText: 'TV selected' }).waitFor();
   // Exercise native launcher views with sample device data, without contacting a TV.
   await application.evaluate(({ ipcMain, app }) => {
@@ -265,8 +267,8 @@ test('the installed app browses IPTV, plays HLS and retains favorites', async (t
   await page.getByRole('button', { name: 'Connect', exact: true }).click();
   await page.locator('#connection-label').filter({ hasText: 'Living room / 192.0.2.10' }).waitFor();
   await page.locator('[data-view="screensavers"]').click();
-  assert.equal(await page.locator('#saver-list .app-row').count(), 58);
-  for (const [name, id] of [['Molten Marble', 'molten-marble'], ['Thin Film', 'thin-film-drift'], ['Spectral Silk', 'spectral-silk'], ['Chromatic Plumes', 'chromatic-plumes'], ['Lagoon Glass', 'lagoon-glass'], ['Ion Vault', 'ion-vault'], ['Harbor Lights', 'harbor-lights'], ['Ember Bed', 'ember-bed'], ['Orbital Console', 'orbital-console'], ['Night Gallery', 'night-gallery'], ['Solar Atlas', 'solar-atlas'], ['Cloud Passage', 'cloud-passage'], ['Crown Orbit', 'crown-orbit'], ['Prism Dial', 'prism-dial'], ['Heart Voyage', 'heart-voyage'], ['Pipe Foundry', 'pipe-foundry'], ['Grand Hearth', 'grand-hearth'], ['Shark Passage', 'shark-passage'], ['Jellyfish Tides', 'jellyfish-tides'], ['Fireworks Bay', 'fireworks-bay'], ['Enamel Bloom', 'enamel-bloom'], ['Alloy Tide', 'alloy-tide'], ['Nibbles HD', 'nibbles-hd'], ['Lumen Breaker', 'lumen-breaker']]) {
+  assert.equal(await page.locator('#saver-list .app-row').count(), 59);
+  for (const [name, id] of [['Molten Marble', 'molten-marble'], ['Thin Film', 'thin-film-drift'], ['Spectral Silk', 'spectral-silk'], ['Chromatic Plumes', 'chromatic-plumes'], ['Lagoon Glass', 'lagoon-glass'], ['Ion Vault', 'ion-vault'], ['Harbor Lights', 'harbor-lights'], ['Ember Bed', 'ember-bed'], ['Orbital Console', 'orbital-console'], ['Night Gallery', 'night-gallery'], ['Solar Atlas', 'solar-atlas'], ['Cloud Passage', 'cloud-passage'], ['Crown Orbit', 'crown-orbit'], ['Prism Dial', 'prism-dial'], ['Heart Voyage', 'heart-voyage'], ['Pipe Foundry', 'pipe-foundry'], ['Grand Hearth', 'grand-hearth'], ['Shark Passage', 'shark-passage'], ['Jellyfish Tides', 'jellyfish-tides'], ['Fireworks Bay', 'fireworks-bay'], ['Enamel Bloom', 'enamel-bloom'], ['Cobalt Dust', 'cobalt-dust'], ['Alloy Tide', 'alloy-tide'], ['Nibbles HD', 'nibbles-hd'], ['Lumen Breaker', 'lumen-breaker']]) {
     await page.locator('#saver-search').fill(name);
     const row = page.locator('#saver-list .app-row');
     assert.equal(await row.count(), 1);

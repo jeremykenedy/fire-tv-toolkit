@@ -87,6 +87,11 @@ function navigate(view) {
   const wizard = prepareWizard(view, changed);
   renderPageHeading(view, wizard);
   $('#connection-form').hidden = standalone && view !== 'terminal';
+  const showTVs = view === 'overview' && savedProfiles.length > 0;
+  $('#saved-tvs').hidden = !showTVs;
+  $('#tv-picker').hidden = showTVs;
+  $('#address-field').hidden = showTVs && !!activeProfileId;
+  $('#manual-address').hidden = !activeProfileId;
   $('#refresh').hidden = standalone && view !== 'terminal';
   document.querySelectorAll('.nav-button').forEach((button) => {
     button.classList.toggle('selected', button.dataset.view === view);
@@ -147,6 +152,9 @@ function updateControls() {
   $('#connect').disabled = busy;
   $('#address').disabled = busy;
   $('#tv-profile').disabled = busy;
+  $('#saved-tvs').querySelectorAll('button').forEach(button => {
+    button.disabled = busy;
+  });
   $('#manage-profiles').disabled = busy;
   $('#profile-form').querySelectorAll('button, input, select').forEach(control => {
     control.disabled = busy;
@@ -340,7 +348,10 @@ function render() {
     : 'No TV connected';
   $('#device-summary').textContent = state
     ? `${state.device.model} at ${state.device.ip}`
-    : "Use the IP address shown in your TV's network settings.";
+    : activeProfileId
+      ? 'Choose Connect to read this TV’s settings.'
+      : "Use the IP address shown in your TV's network settings.";
+  renderSavedTVs();
   if (state) {
     $('#model').textContent = state.device.model;
     $('#device-details').textContent =
@@ -371,6 +382,27 @@ function render() {
   renderSourceUi();
   navigate(selectedView);
   updateControls();
+}
+
+function renderSavedTVs() {
+  const list = $('#tv-list');
+  list.replaceChildren();
+  for (const profile of savedProfiles) {
+    const selected = profile.id === activeProfileId;
+    const connected = profile.ip === state?.device.ip;
+    const button = element('button', 'saved-tv');
+    button.type = 'button';
+    button.setAttribute('aria-pressed', String(selected));
+    button.append(
+      element('span', 'tv-name', profile.name),
+      element('span', 'tv-ip', profile.ip),
+    );
+    if (selected) {
+      button.append(element('span', 'tv-status', connected ? 'Connected' : 'Selected'));
+    }
+    button.addEventListener('click', () => selectProfile(profile.id));
+    list.append(button);
+  }
 }
 
 function renderProfiles(result) {
@@ -412,10 +444,19 @@ async function changeProfiles(request, message, close = false) {
   }
 }
 
-$('#tv-profile').addEventListener('change', () => changeProfiles(
-  { operation: 'select', id: $('#tv-profile').value },
-  'TV selected. Choose Connect to read its settings.',
-));
+async function selectProfile(id) {
+  if (busy || id === activeProfileId) return;
+  await changeProfiles(
+    { operation: 'select', id },
+    id ? 'TV selected. Choose Connect to read its settings.' : 'Enter the TV address.',
+  );
+  if (selectedView === 'overview' && activeProfileId === id) {
+    (id ? $('#tv-list [aria-pressed="true"]') : $('#address')).focus();
+  }
+}
+
+$('#tv-profile').addEventListener('change', () => selectProfile($('#tv-profile').value));
+$('#manual-address').addEventListener('click', () => selectProfile(''));
 $('#manage-profiles').addEventListener('click', () => {
   const selector = $('#profile-edit');
   selector.replaceChildren(element('option', '', 'Add a TV'));

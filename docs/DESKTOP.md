@@ -6,7 +6,7 @@ The Fire TV tools manage screensavers, home screens, OwnTV, Alexa wake, idle tim
 
 ## Saved TVs
 
-Open a TV tools page and choose **Manage TVs** to save a name and IPv4 address for each TV. Use **TV to edit** to add another TV, rename one or update its address. Choose a saved TV beside **Connect**, then connect to read that TV's settings. Selecting or saving an address does not contact or wake the TV.
+Open a TV tools page and choose **Manage TVs** to save a name and IPv4 address for each TV. Use **TV to edit** to add another TV, rename one or update its address. **Overview** shows every saved TV by name and IP address. Select a TV and choose **Connect** to read its settings. The label changes from **Selected** to **Connected** after a successful connection. For a temporary address, choose **Enter another address**. Other TV tools keep the **Saved TV** menu. Selecting or saving an address does not contact or wake the TV.
 
 The connection status shows the connected TV's name and address. Switching to another address clears the previous connection from the controls, so actions cannot continue against the previous TV. Wait for a running task to finish before switching. Each TV keeps its existing settings history under its hardware identity; names and address changes do not copy settings between TVs.
 
@@ -30,7 +30,7 @@ Connect your TV, then open Setup assistant. Choose a screensaver, a home screen 
 
 Open Guided updater to select supported apps already installed on the TV and revisit timer, Alexa, optimization or protection settings. Choices start unchanged. It downloads supported GitHub releases and verifies each APK against a published or pinned SHA-256. Apps pinned to a specific version require a toolkit update to change that version; other supported apps use their latest published release. App data is retained where Android permits. The desktop releases button opens GitHub so you can download a newer toolkit version.
 
-![Toolkit 4.22.0 guided updater on macOS](../art/screenshots/desktop-4.22.0-macos-update.png)
+![Toolkit 4.23.0 guided updater on macOS](../art/screenshots/desktop-4.23.0-macos-update.png)
 
 ## Advanced settings
 

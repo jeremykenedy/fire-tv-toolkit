@@ -28,6 +28,7 @@ test('native desktop source setup follows saved TV selection and preserves Home'
       secure: { ...fake.readState().secure, enabled_accessibility_services: HOME_REDIRECT.service, accessibility_enabled: '1' } });
     const profiles = { version: 1, activeId: 'living', profiles: [
       { id: 'living', name: 'Living room', ip: '192.0.2.4' }, { id: 'bedroom', name: 'Bedroom', ip: '192.0.2.5' },
+      { id: 'family', name: 'Family room', ip: '192.0.2.6' }, { id: 'office', name: 'Office', ip: '192.0.2.7' },
     ] };
     const profileFile = path.join(data, 'tv-profiles.json');
     fs.writeFileSync(profileFile, JSON.stringify(profiles));
@@ -48,6 +49,17 @@ test('native desktop source setup follows saved TV selection and preserves Home'
     const page = await application.firstWindow();
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
+    const overview = page.locator('[data-view="overview"]');
+    await overview.click();
+    const tvs = page.getByRole('region', { name: 'Saved TVs', exact: true });
+    for (const profile of profiles.profiles) {
+      const tv = tvs.getByRole('button').filter({ hasText: profile.name });
+      await tv.getByText(profile.ip, { exact: true }).waitFor();
+    }
+    await tvs.getByRole('button', { name: 'Enter another address' }).click();
+    await page.locator('#address:read-write').waitFor();
+    await tvs.getByRole('button', { name: /Living room/ }).click();
+    await tvs.getByRole('button', { name: /Living room.*Selected/, pressed: true }).waitFor();
     await page.locator('[data-view="home"]').click();
     await page.locator('#connect').click();
     await page.waitForFunction(() => !document.body.classList.contains('busy'));
@@ -90,6 +102,12 @@ test('native desktop source setup follows saved TV selection and preserves Home'
       await page.screenshot({ path: path.join(output, 'source-ui-terminal.png') });
       fs.writeFileSync(path.join(output, 'source-ui-runtime.json'), JSON.stringify(runtime, null, 2));
     }
+    await overview.click();
+    await tvs.getByRole('button', { name: /Bedroom.*Connected/, pressed: true }).waitFor();
+    await tvs.getByRole('button', { name: /Family room/ }).click();
+    await tvs.getByRole('button', { name: /Family room.*Selected/, pressed: true }).waitFor();
+    assert.equal(await page.locator('#connection-label').innerText(), 'No TV connected');
+    assert.equal(await page.locator('#address').inputValue(), '192.0.2.6');
     assert.deepEqual(errors, []);
     assert.equal(fake.readState().guard.home, 'ltv');
     assert.equal(fake.readState().lastInstallPath, undefined);

@@ -399,6 +399,15 @@ export const SCREENSAVERS = [
     blurb: 'Watch layers of lacquer curl around fine seams of gold.',
   },
   {
+    id: 'cobalt-dust',
+    name: 'Cobalt Dust',
+    pkg: 'com.jeremykenedy.cobaltdust',
+    dreamComponent: 'com.jeremykenedy.cobaltdust/.CobaltDreamService',
+    repo: 'jeremykenedy/cobalt-dust',
+    asset: 'cobalt-dust.apk',
+    blurb: 'Follow drifting flares through layers of soft light.',
+  },
+  {
     id: 'alloy-tide',
     name: 'Alloy Tide',
     pkg: 'com.jeremykenedy.alloytide',

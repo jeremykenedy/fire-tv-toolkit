@@ -328,7 +328,72 @@ header {
   max-width: 290px;
 }
 
-.connection-bar > div:first-child {
+#saved-tvs {
+  flex: 0 0 100%;
+  min-width: 0;
+  margin-bottom: 6px;
+}
+
+.saved-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.saved-heading h2 {
+  font-size: 16px;
+  margin: 0;
+}
+
+#manual-address {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+#tv-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 8px;
+}
+
+.saved-tv {
+  display: grid;
+  grid-template-rows: auto auto 16px;
+  gap: 3px;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  padding: 11px 13px;
+  border-color: var(--line);
+  background: var(--sidebar);
+  color: var(--text);
+}
+
+.saved-tv:hover {
+  background: var(--base);
+  border-color: var(--muted);
+}
+
+.saved-tv[aria-pressed="true"] {
+  background: #173d58;
+  border-color: var(--focus);
+}
+
+.tv-ip {
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+}
+
+.tv-status {
+  color: var(--focus);
+  font-size: 12px;
+}
+
+#tv-picker {
   flex: 1 1 190px;
   min-width: 0;
 }

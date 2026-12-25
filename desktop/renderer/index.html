@@ -125,13 +125,20 @@
         <button id="refresh" class="quiet" disabled hidden>Refresh TV</button>
       </header>
       <form id="connection-form" class="connection-bar" hidden>
-        <div>
+        <section id="saved-tvs" aria-labelledby="saved-heading" hidden>
+          <div class="saved-heading">
+            <h2 id="saved-heading">Saved TVs</h2>
+            <button id="manual-address" type="button" class="quiet">Enter another address</button>
+          </div>
+          <div id="tv-list"></div>
+        </section>
+        <div id="tv-picker">
           <label for="tv-profile">Saved TV</label>
           <select id="tv-profile" aria-label="Saved TV">
             <option value="">Enter another address</option>
           </select>
         </div>
-        <div>
+        <div id="address-field">
           <label for="address">Fire TV address</label
           ><input
             id="address"
@@ -263,8 +270,7 @@
         </div>
         <h2>Connect your Fire TV</h2>
         <p>
-          Keep your computer and TV on the same network. Then enter the TV's IP
-          address above.
+          Keep both devices on the same network. Choose a saved TV or enter its IP address, then select Connect.
         </p>
         <ol>
           <li>Enable Developer options on the TV.</li>

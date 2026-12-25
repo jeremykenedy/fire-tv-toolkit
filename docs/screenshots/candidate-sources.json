@@ -1,4 +1,15 @@
 {
+  "cobalt-dust": {
+    "capture": "Cobalt Dust 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 using the default settings. The render surface is limited to 1600 pixels on the long edge.",
+    "source_sha256": "e9f383601744fead5a4a5ca2e808a2cd691ab148fd46bf687a2971f8a4db7f05",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "a0e0c3e89001e4a7a7172a97e05f5df390cd7874d0d1c4f9dd08d2e652305016",
+    "source_repository": "https://github.com/jeremykenedy/cobalt-dust/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/cobalt-dust/releases/tag/v1.0.0",
+    "apk_sha256": "eec32755d4b312d2f70327890237a816bc8c84faa34db288aa2571d9883fe64d",
+    "apk_bytes": 70565,
+    "state": "Signed public release verified on Fire TV."
+  },
   "enamel-bloom": {
     "capture": "Enamel Bloom 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 using the default settings. The render surface is limited to 1280 pixels on the long edge.",
     "source_sha256": "9b84781b7fd32d3b4cdbbe3460b853357f3f2a3ad10dfe2ccfbacda22fbb8d74",
