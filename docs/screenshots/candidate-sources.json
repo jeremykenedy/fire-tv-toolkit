@@ -1,4 +1,48 @@
 {
+  "lagoon-glass": {
+    "capture": "Lagoon Glass 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales the 1280x720 render to 1920x1080.",
+    "source_sha256": "6049f6db3b04f88946d107855f1c41f6a0a28fdf99b5fc8d074dbea644d982ec",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "7e47e8d44cf20adf346d9fe088814f8785230eb5270164d2f103ad523941d882",
+    "source_repository": "https://github.com/jeremykenedy/lagoon-glass/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/lagoon-glass/releases/tag/v1.0.0",
+    "apk_sha256": "2a96e31c179fe1d363c975af2864c731bf6653a73dcec8327875a6f84b118c4e",
+    "apk_bytes": 78757,
+    "state": "Signed public release verified on Fire TV."
+  },
+  "ion-vault": {
+    "capture": "Ion Vault 1.0.0 on a physical Fire TV AFTALMO API 28. The TV scales the 1280x720 render to 1920x1080.",
+    "source_sha256": "2cec313dd6873110285fd3382138d31e1cc3d7983b7263980a125709b3686089",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "f2d680af615df2788a374e11005b9920fd772a22883d7e51dc4c7ad3f689b320",
+    "source_repository": "https://github.com/jeremykenedy/ion-vault/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/ion-vault/releases/tag/v1.0.0",
+    "apk_sha256": "b8a9b092b1958438a5ae7aa59d175155aac6eaf3fa98ccc8e92c46fc948e0e8e",
+    "apk_bytes": 91108,
+    "state": "Signed public release verified on Fire TV."
+  },
+  "harbor-lights": {
+    "capture": "Harbor Lights 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales the 1280x720 render to 1920x1080.",
+    "source_sha256": "5744693e4facd624b13554389471eb059870b9992e5c191a1c95daaa159fe9fe",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "7ce4caaa0cbf22016f7a17800e3f28481cb4f8cfbf8c1f5c6288f002215e4a1b",
+    "source_repository": "https://github.com/jeremykenedy/harbor-lights/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/harbor-lights/releases/tag/v1.0.0",
+    "apk_sha256": "525f8f7b3f7523493ba7dff4f705ba8d941dba81f7f7dd0562443e36d621804d",
+    "apk_bytes": 66532,
+    "state": "Signed public release verified on Fire TV."
+  },
+  "ember-bed": {
+    "capture": "Ember Bed 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales the 1280x720 render to 1920x1080.",
+    "source_sha256": "e5e0313fba97aa136d96b50337299ff2bfbc335675537844a00aef2f29dfb502",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "ce5653f0b37916ad67c6c4541c3e0091a4f2ffb39087f1308924c24e73d92e27",
+    "source_repository": "https://github.com/jeremykenedy/ember-bed/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/ember-bed/releases/tag/v1.0.0",
+    "apk_sha256": "a05c33fd1d54d0c0f49a928a00624660178254fdd8f7e8aa3e119acb07d92da5",
+    "apk_bytes": 82916,
+    "state": "Signed public release verified on Fire TV."
+  },
   "molten-marble": {
     "capture": "Molten Marble 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales the 1280x720 render to 1920x1080.",
     "source_sha256": "7607689f954fa084bfd98b6ffd359a3670ee4053df7cf86e90928ded719758ae",

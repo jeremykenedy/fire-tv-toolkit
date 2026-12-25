@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.11.0] - 2026-12-24
+
+### Added
+
+- Install Lagoon Glass, Ion Vault, Harbor Lights and Ember Bed from the desktop app or CLI.
+
+See the [4.11.0 upgrade guide](docs/RELEASE-4.11.0.md).
+
 ## [4.10.0] - 2026-12-24
 
 ### Added

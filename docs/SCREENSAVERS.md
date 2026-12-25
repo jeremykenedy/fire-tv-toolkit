@@ -29,6 +29,10 @@
 | `thin-film-drift` | Thin Film | `com.jeremykenedy.thinfilmdrift` | [jeremykenedy/thin-film-drift](https://github.com/jeremykenedy/thin-film-drift) | Light breaks into moving bands on floating soap films. |
 | `spectral-silk` | Spectral Silk | `com.jeremykenedy.spectralsilk` | [jeremykenedy/spectral-silk](https://github.com/jeremykenedy/spectral-silk) | Bands of light flow along a twisting weave. |
 | `chromatic-plumes` | Chromatic Plumes | `com.jeremykenedy.chromaticplumes` | [jeremykenedy/chromatic-plumes](https://github.com/jeremykenedy/chromatic-plumes) | Two streams of dye curl into one another. |
+| `lagoon-glass` | Lagoon Glass | `com.jeremykenedy.lagoonglass` | [jeremykenedy/lagoon-glass](https://github.com/jeremykenedy/lagoon-glass) | Sunlight dances across blue mosaic tiles beneath moving water. |
+| `ion-vault` | Ion Vault | `com.jeremykenedy.ionvault` | [jeremykenedy/ion-vault](https://github.com/jeremykenedy/ion-vault) | Light travels along a machined tunnel of polished metal. |
+| `harbor-lights` | Harbor Lights | `com.jeremykenedy.harborlights` | [jeremykenedy/harbor-lights](https://github.com/jeremykenedy/harbor-lights) | Out-of-focus city lights shimmer across the water. |
+| `ember-bed` | Ember Bed | `com.jeremykenedy.emberbed` | [jeremykenedy/ember-bed](https://github.com/jeremykenedy/ember-bed) | Hot embers glow under dancing flames and drifting sparks. |
 | `alloy-tide` | Alloy Tide | `com.jeremykenedy.alloytide` | [jeremykenedy/alloy-tide](https://github.com/jeremykenedy/alloy-tide) | Beveled tiles rise and tilt in waves with reflective metal or recessed neon lighting. |
 | `slot-vision` | Slot Vision | `com.jeremykenedy.reelatrium` | [jeremykenedy/slot-vision](https://github.com/jeremykenedy/slot-vision) | Classic and multi-row reels with cabinet or fullscreen views, seasonal themes and payout coin showers |
 | `hearth-presence` | Hearth Presence | `com.jeremykenedy.hearthpresence` | [jeremykenedy/hearth-presence](https://github.com/jeremykenedy/hearth-presence) | Recorded wood and traditional gas, fixed-log wood heights, surrounds and a linear-fire composite |

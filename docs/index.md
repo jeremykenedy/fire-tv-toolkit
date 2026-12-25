@@ -23,6 +23,7 @@
 | [Troubleshooting](TROUBLESHOOTING.md) | Connection and settings problems. |
 | [Development](DEVELOPMENT.md) | Source builds, tests and releasing. |
 | [Signing installers](SIGNING.md) | Signing and notarization. |
+| [4.11.0 release](RELEASE-4.11.0.md) | Install Lagoon Glass, Ion Vault, Harbor Lights and Ember Bed from the desktop app or CLI. |
 | [4.10.0 release](RELEASE-4.10.0.md) | Install Molten Marble, Thin Film, Spectral Silk and Chromatic Plumes from the desktop app or CLI. |
 | [4.9.0 release](RELEASE-4.9.0.md) | Install Alloy Tide from the desktop app or CLI. |
 | [4.8.2 release](RELEASE-4.8.2.md) | APK signer verification and source UI installation limits. |

@@ -265,8 +265,8 @@ test('the installed app browses IPTV, plays HLS and retains favorites', async (t
   await page.getByRole('button', { name: 'Connect', exact: true }).click();
   await page.locator('#connection-label').filter({ hasText: 'Living room / 192.0.2.10' }).waitFor();
   await page.locator('[data-view="screensavers"]').click();
-  assert.equal(await page.locator('#saver-list .app-row').count(), 41);
-  for (const [name, id] of [['Molten Marble', 'molten-marble'], ['Thin Film', 'thin-film-drift'], ['Spectral Silk', 'spectral-silk'], ['Chromatic Plumes', 'chromatic-plumes'], ['Alloy Tide', 'alloy-tide'], ['Nibbles HD', 'nibbles-hd'], ['Lumen Breaker', 'lumen-breaker']]) {
+  assert.equal(await page.locator('#saver-list .app-row').count(), 45);
+  for (const [name, id] of [['Molten Marble', 'molten-marble'], ['Thin Film', 'thin-film-drift'], ['Spectral Silk', 'spectral-silk'], ['Chromatic Plumes', 'chromatic-plumes'], ['Lagoon Glass', 'lagoon-glass'], ['Ion Vault', 'ion-vault'], ['Harbor Lights', 'harbor-lights'], ['Ember Bed', 'ember-bed'], ['Alloy Tide', 'alloy-tide'], ['Nibbles HD', 'nibbles-hd'], ['Lumen Breaker', 'lumen-breaker']]) {
     await page.locator('#saver-search').fill(name);
     const row = page.locator('#saver-list .app-row');
     assert.equal(await row.count(), 1);
