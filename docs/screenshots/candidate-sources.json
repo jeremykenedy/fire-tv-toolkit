@@ -1,4 +1,15 @@
 {
+  "fireworks-bay": {
+    "capture": "Fireworks Bay 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with the Harbor festival scene. Footage adapted from yamayamaworld, CC BY 3.0. https://github.com/jeremykenedy/fireworks-bay/blob/v1.0.0/NOTICE",
+    "source_sha256": "6e552a2d236ed2312928a6331c173c3b238d38955414476aa1c889e0f61377e7",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "6c5be80132fb8f5b57c998092600c7c692cfe0a3065abbad5790df94968bae1c",
+    "source_repository": "https://github.com/jeremykenedy/fireworks-bay/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/fireworks-bay/releases/tag/v1.0.0",
+    "apk_sha256": "3a17f8c9be83d0e26c32ca15809ac9b79f9d5877ea945d17cdc45a9ea4b6ec58",
+    "apk_bytes": 29082662,
+    "state": "Signed public release verified on Fire TV."
+  },
   "jellyfish-tides": {
     "capture": "Jellyfish Tides 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with the Scarlet and pearl scene. Footage adapted from FASTILY, CC BY-SA 4.0. https://github.com/jeremykenedy/jellyfish-tides/blob/v1.0.0/NOTICE",
     "source_sha256": "c5d03659c63a1926b481b202e3f91cb2c87f1c4a06be57dc528825145b90c963",

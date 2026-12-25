@@ -381,6 +381,15 @@ export const SCREENSAVERS = [
     blurb: 'Watch jellyfish drift in midnight, lagoon or daylight water.',
   },
   {
+    id: 'fireworks-bay',
+    name: 'Fireworks Bay',
+    pkg: 'com.jeremykenedy.fireworksbay',
+    dreamComponent: 'com.jeremykenedy.fireworksbay/.BayDreamService',
+    repo: 'jeremykenedy/fireworks-bay',
+    asset: 'fireworks-bay.apk',
+    blurb: 'Watch fireworks above a dark bay with moving reflections.',
+  },
+  {
     id: 'alloy-tide',
     name: 'Alloy Tide',
     pkg: 'com.jeremykenedy.alloytide',
