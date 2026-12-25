@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.24.0] - 2026-12-25
+
+### Added
+
+- Install Glass Cadence from the desktop app or CLI.
+
+See the [4.24.0 upgrade guide](docs/RELEASE-4.24.0.md).
+
 ## [4.23.0] - 2026-12-25
 
 ### Added

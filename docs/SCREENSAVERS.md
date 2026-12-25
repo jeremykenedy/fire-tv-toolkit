@@ -47,6 +47,7 @@
 | `fireworks-bay` | Fireworks Bay | `com.jeremykenedy.fireworksbay` | [jeremykenedy/fireworks-bay](https://github.com/jeremykenedy/fireworks-bay) | Watch fireworks above a dark bay with moving reflections. |
 | `enamel-bloom` | Enamel Bloom | `com.jeremykenedy.enamelbloom` | [jeremykenedy/enamel-bloom](https://github.com/jeremykenedy/enamel-bloom) | Watch layers of lacquer curl around fine seams of gold. |
 | `cobalt-dust` | Cobalt Dust | `com.jeremykenedy.cobaltdust` | [jeremykenedy/cobalt-dust](https://github.com/jeremykenedy/cobalt-dust) | Follow drifting flares through layers of soft light. |
+| `glass-cadence` | Glass Cadence | `com.jeremykenedy.glasscadence` | [jeremykenedy/glass-cadence](https://github.com/jeremykenedy/glass-cadence) | Watch waves roll across a skyline of luminous glass. |
 | `alloy-tide` | Alloy Tide | `com.jeremykenedy.alloytide` | [jeremykenedy/alloy-tide](https://github.com/jeremykenedy/alloy-tide) | Beveled tiles rise and tilt in waves with reflective metal or recessed neon lighting. |
 | `slot-vision` | Slot Vision | `com.jeremykenedy.reelatrium` | [jeremykenedy/slot-vision](https://github.com/jeremykenedy/slot-vision) | Classic and multi-row reels with cabinet or fullscreen views, seasonal themes and payout coin showers |
 | `hearth-presence` | Hearth Presence | `com.jeremykenedy.hearthpresence` | [jeremykenedy/hearth-presence](https://github.com/jeremykenedy/hearth-presence) | Recorded wood and traditional gas, fixed-log wood heights, surrounds and a linear-fire composite |

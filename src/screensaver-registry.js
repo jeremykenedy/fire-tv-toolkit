@@ -408,6 +408,15 @@ export const SCREENSAVERS = [
     blurb: 'Follow drifting flares through layers of soft light.',
   },
   {
+    id: 'glass-cadence',
+    name: 'Glass Cadence',
+    pkg: 'com.jeremykenedy.glasscadence',
+    dreamComponent: 'com.jeremykenedy.glasscadence/.CadenceDreamService',
+    repo: 'jeremykenedy/glass-cadence',
+    asset: 'glass-cadence.apk',
+    blurb: 'Watch waves roll across a skyline of luminous glass.',
+  },
+  {
     id: 'alloy-tide',
     name: 'Alloy Tide',
     pkg: 'com.jeremykenedy.alloytide',

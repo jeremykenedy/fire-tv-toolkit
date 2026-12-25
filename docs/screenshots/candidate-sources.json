@@ -1,4 +1,15 @@
 {
+  "glass-cadence": {
+    "capture": "Glass Cadence 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 using the default settings. The render surface is limited to 1600 pixels on the long edge.",
+    "source_sha256": "3d92642a73f0ac22d0559602717b31258fad0fa64ba5bc0e0723f212c28c704b",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "cf613ca74137ee791213d721b7020d5289159d207b44ceb88d4c0c9307fcd14a",
+    "source_repository": "https://github.com/jeremykenedy/glass-cadence/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/glass-cadence/releases/tag/v1.0.0",
+    "apk_sha256": "06d8e28226052def844103ae71564d126bc6c29925d3c0436283502b2ac032a0",
+    "apk_bytes": 74661,
+    "state": "Signed public release verified on Fire TV."
+  },
   "cobalt-dust": {
     "capture": "Cobalt Dust 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 using the default settings. The render surface is limited to 1600 pixels on the long edge.",
     "source_sha256": "e9f383601744fead5a4a5ca2e808a2cd691ab148fd46bf687a2971f8a4db7f05",
