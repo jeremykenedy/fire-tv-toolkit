@@ -578,6 +578,10 @@ export function createController({
   }
 
   function assistantActions(request, state) {
+    if (request?.mode === 'install-screensavers')
+      return state.screensavers
+        .filter((entry) => entry.downloadable && !entry.installed)
+        .map(({ id }) => validate({ type: 'install-screensaver', id }));
     if (!request || !['setup', 'update'].includes(request.mode))
       throw new Error('Choose setup or update.');
     const actions =
@@ -678,34 +682,37 @@ export function createController({
         const state = await readState();
         const ip = state.device.ip;
         const actions = assistantActions(request, state);
-        const proposals = [];
-        for (const action of actions) proposals.push(await plan(action, ip));
+        const installAll = request.mode === 'install-screensavers';
         if (!actions.length)
           return {
-            message: 'No changes are needed for these selections.',
+            message: installAll
+              ? 'All available screensavers are installed.'
+              : 'No changes are needed for these selections.',
             state,
           };
-        if (
-          !(await confirm({
-            title:
-              request.mode === 'update'
-                ? 'Apply selected app updates'
-                : 'Apply guided setup',
-            ip,
-            detail: proposals
-              .map(
-                (proposal, index) =>
-                  `${index + 1}. ${proposal.title}\n${proposal.detail}`,
-              )
-              .join('\n\n'),
-          }))
-        )
-          return { cancelled: true };
+        const proposals = [];
+        for (const action of actions) proposals.push(await plan(action, ip));
+        const review = installAll
+          ? {
+              title: `Install ${actions.length} missing screensaver${actions.length === 1 ? '' : 's'}?`,
+              detail: 'Install every missing screensaver in the catalog, including those hidden by search. Each download is verified. Installed apps and the active screensaver stay unchanged.',
+            }
+          : {
+              title: request.mode === 'update' ? 'Apply selected app updates' : 'Apply guided setup',
+              detail: proposals
+                .map((proposal, index) => `${index + 1}. ${proposal.title}\n${proposal.detail}`)
+                .join('\n\n'),
+            };
+        if (!(await confirm({ ...review, ip }))) return { cancelled: true };
         for (const [index, action] of actions.entries()) {
           const title = proposals[index].title;
           onProgress(`${index + 1} of ${actions.length}: ${title}...`);
           try {
             await requireConnection();
+            if (installAll && (await api.listPackages(ip)).includes(action.entry.pkg)) {
+              onProgress(`${action.entry.name} is already installed. Skipping.`);
+              continue;
+            }
             await apply(action, ip);
             const updated = await readState();
             verifyState(action, updated);
@@ -721,7 +728,9 @@ export function createController({
           onProgress(`${title}: complete.`);
         }
         return {
-          message: `${request.mode === 'update' ? 'Guided update' : 'Guided setup'} complete. ${actions.length} ${actions.length === 1 ? 'change' : 'changes'} verified.`,
+          message: installAll
+            ? 'All available screensavers are installed.'
+            : `${request.mode === 'update' ? 'Guided update' : 'Guided setup'} complete. ${actions.length} ${actions.length === 1 ? 'change' : 'changes'} verified.`,
           state: await readState(),
         };
       });

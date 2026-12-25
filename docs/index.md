@@ -23,6 +23,7 @@
 | [Troubleshooting](TROUBLESHOOTING.md) | Connection and settings problems. |
 | [Development](DEVELOPMENT.md) | Source builds, tests and releasing. |
 | [Signing installers](SIGNING.md) | Signing and notarization. |
+| [4.12.0 release](RELEASE-4.12.0.md) | Install every missing screensaver on one TV from the desktop app. |
 | [4.11.0 release](RELEASE-4.11.0.md) | Install Lagoon Glass, Ion Vault, Harbor Lights and Ember Bed from the desktop app or CLI. |
 | [4.10.0 release](RELEASE-4.10.0.md) | Install Molten Marble, Thin Film, Spectral Silk and Chromatic Plumes from the desktop app or CLI. |
 | [4.9.0 release](RELEASE-4.9.0.md) | Install Alloy Tide from the desktop app or CLI. |

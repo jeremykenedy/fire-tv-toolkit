@@ -152,6 +152,7 @@ function updateControls() {
     control.disabled = busy;
   });
   $('#refresh').disabled = busy || !state;
+  $('#install-all-savers').disabled = busy || !state || !missingSavers();
   $('#source-ui-check').disabled = busy || !state;
   $('#advanced-toggle').disabled = busy;
   $('#run-shell').disabled = busy || !advanced || !state;
@@ -227,8 +228,14 @@ function appRow(name, description, badge, active) {
   return { row, actions };
 }
 
+function missingSavers() {
+  return state.screensavers.filter((entry) => entry.downloadable && !entry.installed).length;
+}
+
 function renderSavers() {
   if (!state) return;
+  const missing = missingSavers();
+  $('#install-all-savers').textContent = missing ? `Install all (${missing})` : 'All installed';
   const query = $('#saver-search').value.trim().toLowerCase();
   const entries = state.screensavers.filter((entry) =>
     entry.name.toLowerCase().includes(query),
@@ -444,9 +451,13 @@ $('#address').addEventListener('input', () => {
   }
 });
 
+$('#install-all-savers').addEventListener('click', () =>
+  action({ mode: 'install-screensavers' }),
+);
+
 async function action(request) {
   await run(
-    () => bridge.action(request),
+    () => request.mode === 'install-screensavers' ? bridge.assistant(request) : bridge.action(request),
     (result) => {
       if (result.cancelled) {
         showNotice('Task cancelled.');

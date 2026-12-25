@@ -12,6 +12,12 @@ The connection status shows the connected TV's name and address. Switching to an
 
 The previous saved address becomes the first profile on upgrade. Successful connections remember new addresses automatically. **Remove saved TV** removes only its address entry; its installed apps, TV settings and saved restoration data stay intact. Desktop profiles are local to this app. The CLI retains its separate saved address.
 
+## Install all screensavers
+
+Connect to one TV and open **Screensavers**. **Install all** shows how many downloads are missing from the entire catalog, even when you filter the list. Check the TV address and count before choosing **Continue**.
+
+Toolkit verifies each download and checks the installation on the TV. It skips installed apps and keeps the current selection. If a step fails, fix the reported issue and choose **Install all** again to finish the remaining downloads. Use **Update** for an installed app or **Use** to change which screensaver runs.
+
 ## Guided setup and updates
 
 Fire TV UI is the recommended custom home screen and appears first in the home-screen choices. A TV with only its factory launcher starts guided setup with Fire TV UI selected for review. TVs with an installed custom launcher keep their current choice. Nothing changes until the setup confirmation is accepted.
@@ -22,7 +28,7 @@ Connect your TV, then open Setup assistant. Choose a screensaver, a home screen 
 
 Open Guided updater to select supported apps already installed on the TV and revisit timer, Alexa, optimization or protection settings. Choices start unchanged. It downloads supported GitHub releases and verifies each APK against a published or pinned SHA-256. Apps pinned to a specific version require a toolkit update to change that version; other supported apps use their latest published release. App data is retained where Android permits. The desktop releases button opens GitHub so you can download a newer toolkit version.
 
-![Toolkit 4.11.0 guided updater on macOS](../art/screenshots/desktop-4.11.0-macos-update.png)
+![Toolkit 4.12.0 guided updater on macOS](../art/screenshots/desktop-4.12.0-macos-update.png)
 
 ## Advanced settings
 

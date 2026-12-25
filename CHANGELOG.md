@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.12.0] - 2026-12-24
+
+### Added
+
+- Choose **Install all** in the desktop Screensavers tab to install missing apps on the connected TV and keep its active screensaver.
+
+See the [4.12.0 upgrade guide](docs/RELEASE-4.12.0.md).
+
 ## [4.11.0] - 2026-12-24
 
 ### Added

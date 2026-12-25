@@ -807,3 +807,32 @@ test('source UI preflight holds the existing task lock and rejects disconnected 
   await assert.rejects(h.controller.sourceUiPreflight(), /disconnected/);
   assert.deepEqual(h.writes, []);
 });
+
+test('Install all skips installed screensavers and retries only unfinished installs', async (t) => {
+  const h = harness(t);
+  const [first, second] = SCREENSAVERS.filter((entry) => entry !== aerial);
+  const installed = new Set(SCREENSAVERS.map((entry) => entry.pkg));
+  installed.delete(first.pkg);
+  installed.delete(second.pkg);
+  h.api.listPackages = async () => [...installed];
+  h.api.downloadApk = async (entry) => entry.pkg;
+  h.api.removeDownload = () => {};
+  h.api.installApk = async (ip, pkg) => {
+    h.writes.push(pkg);
+    if (h.writes.length !== 2) installed.add(pkg);
+  };
+  await h.controller.connect('192.168.1.10');
+  const install = (confirm) => h.controller.assistant({ mode: 'install-screensavers' }, confirm);
+  assert.ok((await install(({ title, ip }) => {
+    assert.match(title, /2 missing/);
+    assert.equal(ip, '192.168.1.10');
+    return false;
+  })).cancelled);
+  assert.deepEqual(h.writes, []);
+  await assert.rejects(install(() => true), /1 of 2 changes completed/);
+  const result = await install(() => true);
+  assert.ok(result.state.screensavers.every((entry) => !entry.downloadable || entry.installed));
+  assert.ok(result.state.screensavers.find((entry) => entry.id === aerial.id).active);
+  await install(() => assert.fail('No installs left to confirm'));
+  assert.deepEqual(h.writes, [first.pkg, second.pkg, second.pkg]);
+});
