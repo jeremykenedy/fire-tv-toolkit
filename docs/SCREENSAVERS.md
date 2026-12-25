@@ -33,6 +33,8 @@
 | `ion-vault` | Ion Vault | `com.jeremykenedy.ionvault` | [jeremykenedy/ion-vault](https://github.com/jeremykenedy/ion-vault) | Light travels along a machined tunnel of polished metal. |
 | `harbor-lights` | Harbor Lights | `com.jeremykenedy.harborlights` | [jeremykenedy/harbor-lights](https://github.com/jeremykenedy/harbor-lights) | Out-of-focus city lights shimmer across the water. |
 | `ember-bed` | Ember Bed | `com.jeremykenedy.emberbed` | [jeremykenedy/ember-bed](https://github.com/jeremykenedy/ember-bed) | Hot embers glow under dancing flames and drifting sparks. |
+| `orbital-console` | Orbital Console | `com.jeremykenedy.orbitalconsole` | [jeremykenedy/orbital-console](https://github.com/jeremykenedy/orbital-console) | Watch the stars through a spacecraft cockpit with working instruments. |
+| `night-gallery` | Night Gallery | `com.jeremykenedy.nightgallery` | [jeremykenedy/night-gallery](https://github.com/jeremykenedy/night-gallery) | Travel through a rotating collection of animated night scenes. |
 | `alloy-tide` | Alloy Tide | `com.jeremykenedy.alloytide` | [jeremykenedy/alloy-tide](https://github.com/jeremykenedy/alloy-tide) | Beveled tiles rise and tilt in waves with reflective metal or recessed neon lighting. |
 | `slot-vision` | Slot Vision | `com.jeremykenedy.reelatrium` | [jeremykenedy/slot-vision](https://github.com/jeremykenedy/slot-vision) | Classic and multi-row reels with cabinet or fullscreen views, seasonal themes and payout coin showers |
 | `hearth-presence` | Hearth Presence | `com.jeremykenedy.hearthpresence` | [jeremykenedy/hearth-presence](https://github.com/jeremykenedy/hearth-presence) | Recorded wood and traditional gas, fixed-log wood heights, surrounds and a linear-fire composite |

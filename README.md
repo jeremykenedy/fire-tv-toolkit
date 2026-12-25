@@ -38,7 +38,7 @@
 Browse live channels, save favorites and named TVs, and manage screensavers, Home screens and TV settings.
 
 <p align="center">
-  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.12.0-macos-about.png" alt="Toolkit 4.12.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
+  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.13.0-macos-about.png" alt="Toolkit 4.13.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
 </p>
 
 | macOS | Windows | Linux |
@@ -88,7 +88,7 @@ See [TV setup](docs/SETUP.md) for ADB debugging and upgrades, or the [command re
 
 See the [feature guide](docs/FEATURES.md) for behavior and limits, or browse the [screenshot gallery](docs/SCREENSHOTS.md).
 
-<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.12.0-macos-preflight.png" alt="Fire TV Toolkit 4.12.0 native macOS source UI setup and recovery checks" width="900"></a></p>
+<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.13.0-macos-preflight.png" alt="Fire TV Toolkit 4.13.0 native macOS source UI setup and recovery checks" width="900"></a></p>
 
 <table>
   <tr><td><a href="docs/screenshots/screensaver-molten-marble.jpg"><img src="docs/screenshots/screensaver-molten-marble.jpg" alt="Molten Marble on Fire TV"></a><br>Molten Marble</td><td><a href="docs/screenshots/screensaver-thin-film.jpg"><img src="docs/screenshots/screensaver-thin-film.jpg" alt="Thin Film on Fire TV"></a><br>Thin Film</td></tr>
@@ -98,6 +98,10 @@ See the [feature guide](docs/FEATURES.md) for behavior and limits, or browse the
 <table>
   <tr><td><a href="docs/screenshots/screensaver-lagoon-glass.jpg"><img src="docs/screenshots/screensaver-lagoon-glass.jpg" alt="Lagoon Glass on Fire TV"></a><br>Lagoon Glass</td><td><a href="docs/screenshots/screensaver-ion-vault.jpg"><img src="docs/screenshots/screensaver-ion-vault.jpg" alt="Ion Vault on Fire TV"></a><br>Ion Vault</td></tr>
   <tr><td><a href="docs/screenshots/screensaver-harbor-lights.jpg"><img src="docs/screenshots/screensaver-harbor-lights.jpg" alt="Harbor Lights on Fire TV"></a><br>Harbor Lights</td><td><a href="docs/screenshots/screensaver-ember-bed.jpg"><img src="docs/screenshots/screensaver-ember-bed.jpg" alt="Ember Bed on Fire TV"></a><br>Ember Bed</td></tr>
+</table>
+
+<table>
+  <tr><td><a href="docs/screenshots/screensaver-orbital-console.jpg"><img src="docs/screenshots/screensaver-orbital-console.jpg" alt="Orbital Console on Fire TV"></a><br>Orbital Console</td><td><a href="docs/screenshots/screensaver-night-gallery.jpg"><img src="docs/screenshots/screensaver-night-gallery.jpg" alt="Night Gallery on Fire TV"></a><br>Night Gallery</td></tr>
 </table>
 
 <p align="center"><a href="docs/SCREENSAVERS.md#alloy-tide"><img src="docs/screenshots/screensaver-alloy-tide.jpg" alt="Alloy Tide in Metal mode on Fire TV" width="640"></a></p>
