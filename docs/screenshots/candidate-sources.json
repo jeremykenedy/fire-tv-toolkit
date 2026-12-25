@@ -1,4 +1,26 @@
 {
+  "crown-orbit": {
+    "capture": "Crown Orbit 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales a 1600x900 surface to 1920x1080.",
+    "source_sha256": "51dd4b1aba7535787f956ddd77a0bc236d44aaf8e52d0261eb7ee413ecd92dae",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "b325c0e43ebf24e7346493a63ae300ac5dcd6753e9735ae42d2bc71654aacbcc",
+    "source_repository": "https://github.com/jeremykenedy/crown-orbit/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/crown-orbit/releases/tag/v1.0.0",
+    "apk_sha256": "cefe43e1b0c7657d25a027250925415f2d43e1aa5c6d1fcdc3a9902783d9b9d9",
+    "apk_bytes": 70565,
+    "state": "Signed public release verified on Fire TV."
+  },
+  "prism-dial": {
+    "capture": "Prism Dial 1.0.0 on a physical Fire TV AFTALMO API 28. The TV scales a 1600x900 surface to 1920x1080.",
+    "source_sha256": "5e91326053300b735b81bc0dc0958d129d9d6d7823aff15816e0a9997e3e7160",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "79dca351ed930a40666968bbacca6ac9e5fb6a1d72ab7d183029b2d1e75e3baf",
+    "source_repository": "https://github.com/jeremykenedy/prism-dial/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/prism-dial/releases/tag/v1.0.0",
+    "apk_sha256": "24c7231a5bd132f46c2fe1bfc27ce4394569c25c1b4944ff4eee070190a83db1",
+    "apk_bytes": 62373,
+    "state": "Signed public release verified on Fire TV."
+  },
   "solar-atlas": {
     "capture": "Solar Atlas 1.0.0 on a physical Fire TV AFTDEC012E API 30. 1920x1080 map.",
     "source_sha256": "c35cb63b57a3bb4e2d154b8978ace05a1885ee8c08624fef6b82f72208c76e22",

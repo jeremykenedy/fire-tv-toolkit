@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.15.0] - 2026-12-25
+
+### Added
+
+- Install Crown Orbit and Prism Dial from the desktop app or CLI.
+
+See the [4.15.0 upgrade guide](docs/RELEASE-4.15.0.md).
+
 ## [4.14.0] - 2026-12-25
 
 ### Added

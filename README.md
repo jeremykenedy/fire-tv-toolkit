@@ -38,7 +38,7 @@
 Browse live channels, save favorites and named TVs, and manage screensavers, Home screens and TV settings.
 
 <p align="center">
-  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.14.0-macos-about.png" alt="Toolkit 4.14.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
+  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.15.0-macos-about.png" alt="Toolkit 4.15.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
 </p>
 
 | macOS | Windows | Linux |
@@ -88,7 +88,7 @@ See [TV setup](docs/SETUP.md) for ADB debugging and upgrades, or the [command re
 
 See the [feature guide](docs/FEATURES.md) for behavior and limits, or browse the [screenshot gallery](docs/SCREENSHOTS.md).
 
-<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.14.0-macos-preflight.png" alt="Fire TV Toolkit 4.14.0 native macOS source UI setup and recovery checks" width="900"></a></p>
+<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.15.0-macos-preflight.png" alt="Fire TV Toolkit 4.15.0 native macOS source UI setup and recovery checks" width="900"></a></p>
 
 <table>
   <tr><td><a href="docs/screenshots/screensaver-molten-marble.jpg"><img src="docs/screenshots/screensaver-molten-marble.jpg" alt="Molten Marble on Fire TV"></a><br>Molten Marble</td><td><a href="docs/screenshots/screensaver-thin-film.jpg"><img src="docs/screenshots/screensaver-thin-film.jpg" alt="Thin Film on Fire TV"></a><br>Thin Film</td></tr>
@@ -106,6 +106,10 @@ See the [feature guide](docs/FEATURES.md) for behavior and limits, or browse the
 
 <table>
   <tr><td><a href="docs/screenshots/screensaver-solar-atlas.jpg"><img src="docs/screenshots/screensaver-solar-atlas.jpg" alt="Solar Atlas on Fire TV"></a><br>Solar Atlas</td><td><a href="docs/screenshots/screensaver-cloud-passage.jpg"><img src="docs/screenshots/screensaver-cloud-passage.jpg" alt="Cloud Passage on Fire TV"></a><br>Cloud Passage</td></tr>
+</table>
+
+<table>
+  <tr><td><a href="docs/screenshots/screensaver-crown-orbit.jpg"><img src="docs/screenshots/screensaver-crown-orbit.jpg" alt="Crown Orbit on Fire TV"></a><br>Crown Orbit</td><td><a href="docs/screenshots/screensaver-prism-dial.jpg"><img src="docs/screenshots/screensaver-prism-dial.jpg" alt="Prism Dial on Fire TV"></a><br>Prism Dial</td></tr>
 </table>
 
 <p align="center"><a href="docs/SCREENSAVERS.md#alloy-tide"><img src="docs/screenshots/screensaver-alloy-tide.jpg" alt="Alloy Tide in Metal mode on Fire TV" width="640"></a></p>
