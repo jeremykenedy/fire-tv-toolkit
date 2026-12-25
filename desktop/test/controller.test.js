@@ -810,8 +810,9 @@ test('source UI preflight holds the existing task lock and rejects disconnected 
 
 test('Install all skips installed screensavers and retries only unfinished installs', async (t) => {
   const h = harness(t);
-  const [first, second] = SCREENSAVERS.filter((entry) => entry !== aerial);
+  const [first, second] = SCREENSAVERS.filter((entry) => entry !== aerial && !entry.installWarning);
   const installed = new Set(SCREENSAVERS.map((entry) => entry.pkg));
+  installed.delete('com.androsaver');
   installed.delete(first.pkg);
   installed.delete(second.pkg);
   h.api.listPackages = async () => [...installed];

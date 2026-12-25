@@ -24,6 +24,8 @@ Connect to your TV and open **Screensavers**. Choose **Install all**, check the 
 
 ## Minor changes and fixes
 
+Install all skips the current AndroSaver mirror because Google Play Protect flagged that build. Existing copies stay in the list. Toolkit also checks downloads against the two flagged APK checksums documented in [Fire TV UI](https://github.com/jeremykenedy/fire-tv-ui/blob/v1.149.0/docs/updates.md).
+
 Toolkit verifies each download and checks for the installed package after each step. If a step fails, correct the error and choose **Install all** again. Completed installs stay on the TV.
 
 ## Verification and rollback

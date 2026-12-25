@@ -37,6 +37,7 @@ export const SCREENSAVERS = [
     pkg: 'com.androsaver',
     dreamComponent: 'com.androsaver/.ScreensaverService',
     repo: 'jeremykenedy/androsaver',
+    installWarning: 'Download unavailable after a Google Play Protect warning for the current mirror.',
     blurb: 'Photo slideshow or music visualizer. No ads.',
   },
   {

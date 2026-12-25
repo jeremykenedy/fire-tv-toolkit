@@ -134,7 +134,8 @@ export function createController({
         description: entry.blurb || '',
         installed: installed.includes(entry.pkg),
         active: sameComponent(entry.dreamComponent, active),
-        downloadable: SCREENSAVERS.includes(entry),
+        downloadable: SCREENSAVERS.includes(entry) && !entry.installWarning,
+        installWarning: entry.installWarning,
       })),
       launchers: HOME_LAUNCHERS.map((entry) => ({
         id: entry.id,
@@ -167,6 +168,8 @@ export function createController({
           (type !== 'activate-screensaver' && !SCREENSAVERS.includes(entry))
         )
           throw new Error('Choose a supported screensaver.');
+        if (type === 'install-screensaver' && entry.installWarning)
+          throw new Error(entry.installWarning);
         return { type, entry };
       }
       case 'home':

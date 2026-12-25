@@ -16,6 +16,8 @@ The previous saved address becomes the first profile on upgrade. Successful conn
 
 Connect to one TV and open **Screensavers**. **Install all** shows how many downloads are missing from the entire catalog, even when you filter the list. Check the TV address and count before choosing **Continue**.
 
+Install all skips the current AndroSaver mirror because Google Play Protect flagged that build. Existing copies stay in the list. Toolkit also checks downloads against the two flagged APK checksums documented in [Fire TV UI](https://github.com/jeremykenedy/fire-tv-ui/blob/v1.149.0/docs/updates.md).
+
 Toolkit verifies each download and checks the installation on the TV. It skips installed apps and keeps the current selection. If a step fails, fix the reported issue and choose **Install all** again to finish the remaining downloads. Use **Update** for an installed app or **Use** to change which screensaver runs.
 
 ## Guided setup and updates

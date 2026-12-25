@@ -235,7 +235,7 @@ function missingSavers() {
 function renderSavers() {
   if (!state) return;
   const missing = missingSavers();
-  $('#install-all-savers').textContent = missing ? `Install all (${missing})` : 'All installed';
+  $('#install-all-savers').textContent = missing ? `Install all (${missing})` : 'All available installed';
   const query = $('#saver-search').value.trim().toLowerCase();
   const entries = state.screensavers.filter((entry) =>
     entry.name.toLowerCase().includes(query),
@@ -245,8 +245,8 @@ function renderSavers() {
   for (const entry of entries) {
     const { row, actions } = appRow(
       entry.name,
-      entry.description,
-      entry.active ? 'Active' : entry.installed ? 'Installed' : 'Available',
+      entry.installWarning || entry.description,
+      entry.active ? 'Active' : entry.installed ? 'Installed' : entry.installWarning ? 'Unavailable' : 'Available',
       entry.active,
     );
     if (entry.installed) {
@@ -256,11 +256,11 @@ function renderSavers() {
         actions.append(
           taskButton('Update', 'install-screensaver', entry.id, 'secondary'),
         );
-        if (!entry.active)
-          actions.append(
-            taskButton('Remove', 'remove-screensaver', entry.id, 'quiet'),
-          );
       }
+      if (!entry.active && (entry.downloadable || entry.installWarning))
+        actions.append(
+          taskButton('Remove', 'remove-screensaver', entry.id, 'quiet'),
+        );
     } else if (entry.downloadable)
       actions.append(taskButton('Install', 'install-screensaver', entry.id));
     list.append(row);

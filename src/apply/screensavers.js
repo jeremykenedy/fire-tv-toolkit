@@ -317,6 +317,11 @@ export async function downloadApk(entry) {
     throw new Error(`Checksum mismatch for ${entry.name}: the download does not match the SHA-256 published with the release, so it was not installed`);
   }
 
+  if (actual === '2a1230dce85938b482a31ad9fe8f6589d05aa2018e9a1f2bba4e407f8f990370'
+    || actual === '4fd6d949f2a6090787b00b1584510307260133361248fbfb77ada01b5841db4a') {
+    throw new Error(`Google Play Protect flagged this build of ${entry.name}. Installation stopped.`);
+  }
+
   // A fresh private (0700) directory per download: no predictable path for
   // another local user to pre-create or swap between the checksum and install.
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firetv-apk-'));
