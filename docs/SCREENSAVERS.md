@@ -25,6 +25,7 @@
 | `signal-rain` | Signal Rain | `com.jeremykenedy.signalrain` | [jeremykenedy/signal-rain](https://github.com/jeremykenedy/signal-rain) | Luminous abstract digital rain with adjustable streams, colors and motion |
 | `retro-flight` | Retro Flight | `com.jeremykenedy.retroflight` | [jeremykenedy/retro-flight](https://github.com/jeremykenedy/retro-flight) | Continuous perspective flight through an original procedural star field |
 | `pipeworks-dream` | Pipeworks Dream | `com.jeremykenedy.pipeworksdream` | [jeremykenedy/pipeworks-dream](https://github.com/jeremykenedy/pipeworks-dream) | Growing 3D pipes with rounded bends, configurable colors, tube shapes, thickness and delayed following tails |
+| `alloy-tide` | Alloy Tide | `com.jeremykenedy.alloytide` | [jeremykenedy/alloy-tide](https://github.com/jeremykenedy/alloy-tide) | Beveled tiles rise and tilt in waves with reflective metal or recessed neon lighting. |
 | `slot-vision` | Slot Vision | `com.jeremykenedy.reelatrium` | [jeremykenedy/slot-vision](https://github.com/jeremykenedy/slot-vision) | Classic and multi-row reels with cabinet or fullscreen views, seasonal themes and payout coin showers |
 | `hearth-presence` | Hearth Presence | `com.jeremykenedy.hearthpresence` | [jeremykenedy/hearth-presence](https://github.com/jeremykenedy/hearth-presence) | Recorded wood and traditional gas, fixed-log wood heights, surrounds and a linear-fire composite |
 | `aqua-surface` | Aqua Surface Drift | `com.jeremykenedy.aquasurfacedrift` | [jeremykenedy/aqua-surface-drift](https://github.com/jeremykenedy/aqua-surface-drift) | Animated water with adjustable environment, lighting, ripples, motion and view |
@@ -41,7 +42,7 @@
 
 Aerial Views installs from its author's own release, pinned by tag and SHA-256
 because its releases publish no checksum. AndroSaver and Snoozy are forks of
-third-party projects (see [upstream sources](INTEGRATIONS.md#upstream-sources)). Aquarium Live, Aquarium 4K, Cloud Drift Clock, Jellyfish Drift, Firefly Grove, Neon Corridor, Starfield Drift, Rain on Glass, Rainforest Cascade, Blue Meridian, Twilight Hearth, Nebula Drift, Vortex Spiral, Signal Rain, Retro Flight, Pipeworks Dream, Aqua Surface Drift, Earthbound Orbit, Perseid Passage, Split-Flap Drift, Canopy Drift, Contour Flow, Skyburst Nocturne, Pulse Circuit, Helios Lightfield, Slot Vision, Hearth Presence and Prism Clock are original projects.
+third-party projects (see [upstream sources](INTEGRATIONS.md#upstream-sources)). Aquarium Live, Aquarium 4K, Cloud Drift Clock, Jellyfish Drift, Firefly Grove, Neon Corridor, Starfield Drift, Rain on Glass, Rainforest Cascade, Blue Meridian, Twilight Hearth, Nebula Drift, Vortex Spiral, Signal Rain, Retro Flight, Pipeworks Dream, Aqua Surface Drift, Earthbound Orbit, Perseid Passage, Split-Flap Drift, Canopy Drift, Contour Flow, Skyburst Nocturne, Pulse Circuit, Helios Lightfield, Alloy Tide, Slot Vision, Hearth Presence and Prism Clock are original projects.
 
 Aerial Views is the default: on a TV with none of these installed it starts
 checked in `firetv-screensavers`, and `screensaver --yes` picks it whenever it
@@ -206,6 +207,17 @@ Native settings control speed, snake count, palette, stage, board scale, effects
 Install with `firetv-screensavers --install=lumen-breaker` and select separately with `screensaver --set=lumen-breaker`. The reviewed public 1.0.0/code 3 APK is 74,551 bytes, SHA-256 `fc0513f85fc8563cd8463546108bbf5ea9c459ab72465c669b126fcc6c14269c`. Its certificate is `d3404786108a0b54fab7bedb1119d3851bd688cdea9c4712155a9582852182e4`, with minimum/target SDK 23/36 and no requested permissions.
 
 The local provider at `content://com.jeremykenedy.lumenbreaker.settings/settings` has nine keys: speed, palette, layout, density, balls, effects, brightness, drift and randomize_all. The first eight support Random; randomize_all is a strict boolean defaulting false. Native controls retain their own validation and persistent state. The gallery uses the exact public code 3 API 34 native screenshot without scene edits. Physical API 30 Preview and normal five-minute Dream evidence belongs to runtime-equivalent code 2; all seven runtime Java files and fifteen non-resource compiled classes match code 3. No physical API 28, 4K or universal frame-rate claim is made. See the [tagged verification](https://github.com/jeremykenedy/lumen-breaker/blob/v1.0.0/docs/verification.md) and [preview provenance](https://github.com/jeremykenedy/lumen-breaker/blob/v1.0.0/art/screenshots/provenance.json).
+
+## Alloy Tide
+
+Open **Screensavers**, search for **Alloy Tide**, and choose **Install**. Choose it separately to change what plays at idle. From the CLI, the two commands are
+
+```sh
+firetv-screensavers --install=alloy-tide
+screensaver --set=alloy-tide
+```
+
+Use the TV app to choose Metal or Neon, change the lighting and adjust the wave speed. The [integration guide](https://github.com/jeremykenedy/alloy-tide/blob/v1.0.0/docs/INTEGRATION.md) lists the settings provider, component names and release checksum.
 
 ## Black Screen brightness
 

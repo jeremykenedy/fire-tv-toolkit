@@ -38,7 +38,7 @@
 Browse live channels, save favorites and named TVs, and manage screensavers, Home screens and TV settings.
 
 <p align="center">
-  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.8.2-macos-about.png" alt="Toolkit 4.8.2 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
+  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.9.0-macos-about.png" alt="Toolkit 4.9.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
 </p>
 
 | macOS | Windows | Linux |
@@ -74,7 +74,7 @@ See [TV setup](docs/SETUP.md) for ADB debugging and upgrades, or the [command re
 |---------|--------------|
 | [Desktop live TV](docs/DESKTOP.md#watch-iptv) | Browse worldwide IPTV channels, filter sources and save favorites. |
 | [TV guide and sports](docs/IPTV.md) | Install fire-iptv or OwnTV on your TV. |
-| [Screensavers](docs/SCREENSAVERS.md) | Install ad-free screensavers and choose one from your computer or TV. |
+| [Screensavers](docs/SCREENSAVERS.md) | Install [Alloy Tide](docs/screenshots/screensaver-alloy-tide.jpg) or another ad-free screensaver and choose one from your computer or TV. |
 | [Saved TVs](docs/DESKTOP.md#saved-tvs) | Name, edit and switch TV addresses before connecting. |
 | [Home screens](docs/LAUNCHER.md) | Choose Fire TV UI, AT4K, LTvLauncher or Amazon Home. |
 | [Shared HD icons](docs/LAUNCHER.md#how-it-works) | Send matching input icons with UI installs and updates. |
@@ -88,7 +88,9 @@ See [TV setup](docs/SETUP.md) for ADB debugging and upgrades, or the [command re
 
 See the [feature guide](docs/FEATURES.md) for behavior and limits, or browse the [screenshot gallery](docs/SCREENSHOTS.md).
 
-<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.8.2-macos-preflight.png" alt="Fire TV Toolkit 4.8.2 native macOS source UI setup and recovery checks" width="900"></a></p>
+<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.9.0-macos-preflight.png" alt="Fire TV Toolkit 4.9.0 native macOS source UI setup and recovery checks" width="900"></a></p>
+
+<p align="center"><a href="docs/SCREENSAVERS.md#alloy-tide"><img src="docs/screenshots/screensaver-alloy-tide.jpg" alt="Alloy Tide in Metal mode on Fire TV" width="640"></a></p>
 
 ## Platform support
 

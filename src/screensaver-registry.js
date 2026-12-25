@@ -209,6 +209,15 @@ export const SCREENSAVERS = [
     blurb: 'Growing 3D pipes with rounded bends, configurable colors, tube shapes, thickness and delayed following tails.',
   },
   {
+    id: 'alloy-tide',
+    name: 'Alloy Tide',
+    pkg: 'com.jeremykenedy.alloytide',
+    dreamComponent: 'com.jeremykenedy.alloytide/.AlloyDreamService',
+    repo: 'jeremykenedy/alloy-tide',
+    asset: 'alloy-tide.apk',
+    blurb: 'Beveled tiles rise and tilt in waves with reflective metal or recessed neon lighting.',
+  },
+  {
     id: 'slot-vision',
     name: 'Slot Vision',
     pkg: 'com.jeremykenedy.reelatrium',

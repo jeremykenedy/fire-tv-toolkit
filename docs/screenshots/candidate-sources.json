@@ -1,4 +1,15 @@
 {
+  "alloy-tide": {
+    "capture": "Metal mode on a physical Fire TV AFTDEC012E, 1920x1080 display and 1600x900 render surface.",
+    "source_sha256": "e86ecd06dccec2331244b60aebaaac899c58482badcbda272efb2ec9a5e19e6c",
+    "raw_source": "art/screenshots/metal-firetv.png",
+    "thumbnail_sha256": "a0c22afd444d00cf5eff031282026ee4282c5cd55b3af0de6fdee2a2798b33ac",
+    "source_repository": "https://github.com/jeremykenedy/alloy-tide/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/alloy-tide/releases/tag/v1.0.0",
+    "apk_sha256": "5d1dd2bb24dc8319861772c75e2a5fe64f31ebbc3c1b6eaddce075d80a809cd9",
+    "apk_bytes": 394422,
+    "state": "Signed public release verified on Fire TV."
+  },
   "slot-vision": {
     "capture": "Native Google TV API34 emulator1920x1080display1280x720internal; classic casino jackpot",
     "source_sha256": "7ed36dfe88e85d04e809505a62b2008cb3ae2f7a1325b614652a54550126c95d",

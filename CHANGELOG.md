@@ -1,5 +1,11 @@
 # Changelog
 
+## [4.9.0] - 2026-12-24
+
+### Added
+
+- Install Alloy Tide from the desktop screensaver catalog or the CLI. Activation remains a separate choice.
+
 ## [4.8.2] - 2026-11-02
 
 ### Fixed
