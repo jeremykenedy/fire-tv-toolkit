@@ -41,7 +41,7 @@
 Browse live channels, save favorites and named TVs, and manage screensavers, Home screens and TV settings.
 
 <p align="center">
-  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.19.0-macos-about.png" alt="Toolkit 4.19.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
+  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.20.0-macos-about.png" alt="Toolkit 4.20.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
 </p>
 
 | macOS | Windows | Linux |
@@ -91,7 +91,7 @@ See [TV setup](docs/SETUP.md) for ADB debugging and upgrades, or the [command re
 
 See the [feature guide](docs/FEATURES.md) for behavior and limits, or browse the [screenshot gallery](docs/SCREENSHOTS.md).
 
-<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.19.0-macos-preflight.png" alt="Fire TV Toolkit 4.19.0 native macOS source UI setup and recovery checks" width="900"></a></p>
+<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.20.0-macos-preflight.png" alt="Fire TV Toolkit 4.20.0 native macOS source UI setup and recovery checks" width="900"></a></p>
 
 ## Screensavers
 
@@ -143,58 +143,61 @@ Open a screenshot or name to visit the screensaver’s repository. **Install all
   </tr>
   <tr>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/jellyfish-drift-v2"><img src="docs/screenshots/screensaver-jellyfish-drift-v2.jpg" alt="Jellyfish Drift V2 preview"><br>Jellyfish Drift V2</a></td>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/jellyfish-tides"><img src="docs/screenshots/screensaver-jellyfish-tides.jpg" alt="Jellyfish Tides preview"><br>Jellyfish Tides</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/lagoon-glass"><img src="docs/screenshots/screensaver-lagoon-glass.jpg" alt="Lagoon Glass preview"><br>Lagoon Glass</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/lumen-breaker"><img src="docs/screenshots/screensaver-lumen-breaker.jpg" alt="Lumen Breaker preview"><br>Lumen Breaker</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/lumen-breaker"><img src="docs/screenshots/screensaver-lumen-breaker.jpg" alt="Lumen Breaker preview"><br>Lumen Breaker</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/molten-marble"><img src="docs/screenshots/screensaver-molten-marble.jpg" alt="Molten Marble preview"><br>Molten Marble</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/nebula-drift"><img src="docs/screenshots/screensaver-nebula-drift.jpg" alt="Nebula Drift preview"><br>Nebula Drift</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/neon-corridor"><img src="docs/screenshots/screensaver-neon-corridor.jpg" alt="Neon Corridor preview"><br>Neon Corridor</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/neon-corridor"><img src="docs/screenshots/screensaver-neon-corridor.jpg" alt="Neon Corridor preview"><br>Neon Corridor</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/nibbles-hd"><img src="docs/screenshots/screensaver-nibbles-hd.jpg" alt="Nibbles HD preview"><br>Nibbles HD</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/night-gallery"><img src="docs/screenshots/screensaver-night-gallery.jpg" alt="Night Gallery preview"><br>Night Gallery</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/orbital-console"><img src="docs/screenshots/screensaver-orbital-console.jpg" alt="Orbital Console preview"><br>Orbital Console</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/orbital-console"><img src="docs/screenshots/screensaver-orbital-console.jpg" alt="Orbital Console preview"><br>Orbital Console</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/perseid-passage"><img src="docs/screenshots/screensaver-perseid-passage.jpg" alt="Perseid Passage preview"><br>Perseid Passage</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/pipe-foundry"><img src="docs/screenshots/screensaver-pipe-foundry.jpg" alt="Pipe Foundry preview"><br>Pipe Foundry</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/pipeworks-dream"><img src="docs/screenshots/screensaver-pipeworks-dream.jpg" alt="Pipeworks Dream preview"><br>Pipeworks Dream</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/pipeworks-dream"><img src="docs/screenshots/screensaver-pipeworks-dream.jpg" alt="Pipeworks Dream preview"><br>Pipeworks Dream</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/prism-clock"><img src="docs/screenshots/screensaver-prism-clock.jpg" alt="Prism Clock preview"><br>Prism Clock</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/prism-dial"><img src="docs/screenshots/screensaver-prism-dial.jpg" alt="Prism Dial preview"><br>Prism Dial</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/pulse-circuit"><img src="docs/screenshots/screensaver-pulse-circuit.jpg" alt="Pulse Circuit preview"><br>Pulse Circuit</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/pulse-circuit"><img src="docs/screenshots/screensaver-pulse-circuit.jpg" alt="Pulse Circuit preview"><br>Pulse Circuit</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/rain-on-glass"><img src="docs/screenshots/screensaver-rain-on-glass.jpg" alt="Rain on Glass preview"><br>Rain on Glass</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/rainforest-cascade"><img src="docs/screenshots/screensaver-rainforest-cascade.jpg" alt="Rainforest Cascade preview"><br>Rainforest Cascade</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/retro-flight"><img src="docs/screenshots/screensaver-retro-flight.jpg" alt="Retro Flight preview"><br>Retro Flight</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/retro-flight"><img src="docs/screenshots/screensaver-retro-flight.jpg" alt="Retro Flight preview"><br>Retro Flight</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/shark-passage"><img src="docs/screenshots/screensaver-shark-passage.jpg" alt="Shark Passage preview"><br>Shark Passage</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/signal-rain"><img src="docs/screenshots/screensaver-signal-rain.jpg" alt="Signal Rain preview"><br>Signal Rain</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/skyburst-nocturne"><img src="docs/screenshots/screensaver-skyburst-nocturne.jpg" alt="Skyburst Nocturne preview"><br>Skyburst Nocturne</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/skyburst-nocturne"><img src="docs/screenshots/screensaver-skyburst-nocturne.jpg" alt="Skyburst Nocturne preview"><br>Skyburst Nocturne</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/skycast-weather"><img src="docs/screenshots/screensaver-skycast-weather.jpg" alt="Skycast Weather preview"><br>Skycast Weather</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/slot-vision"><img src="docs/screenshots/screensaver-slot-vision.jpg" alt="Slot Vision preview"><br>Slot Vision</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/Snoozy"><img src="docs/screenshots/screensaver-snoozy.jpg" alt="Snoozy preview"><br>Snoozy</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/Snoozy"><img src="docs/screenshots/screensaver-snoozy.jpg" alt="Snoozy preview"><br>Snoozy</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/solar-atlas"><img src="docs/screenshots/screensaver-solar-atlas.jpg" alt="Solar Atlas preview"><br>Solar Atlas</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/spectral-silk"><img src="docs/screenshots/screensaver-spectral-silk.jpg" alt="Spectral Silk preview"><br>Spectral Silk</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/split-flap-drift"><img src="docs/screenshots/screensaver-split-flap-drift.jpg" alt="Split-Flap Drift preview"><br>Split-Flap Drift</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/split-flap-drift"><img src="docs/screenshots/screensaver-split-flap-drift.jpg" alt="Split-Flap Drift preview"><br>Split-Flap Drift</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/starfield-drift"><img src="docs/screenshots/screensaver-starfield-drift.jpg" alt="Starfield Drift preview"><br>Starfield Drift</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/thin-film-drift"><img src="docs/screenshots/screensaver-thin-film.jpg" alt="Thin Film preview"><br>Thin Film</a></td>
-    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/twilight-hearth"><img src="docs/screenshots/screensaver-twilight-hearth.jpg" alt="Twilight Hearth preview"><br>Twilight Hearth</a></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/jeremykenedy/twilight-hearth"><img src="docs/screenshots/screensaver-twilight-hearth.jpg" alt="Twilight Hearth preview"><br>Twilight Hearth</a></td>
     <td align="center" width="33%"><a href="https://github.com/jeremykenedy/vortex-spiral"><img src="docs/screenshots/screensaver-vortex-spiral.jpg" alt="Vortex Spiral preview"><br>Vortex Spiral</a></td>
   </tr>
 </table>
+
+Jellyfish Tides previews use [footage by FASTILY](https://github.com/jeremykenedy/jellyfish-tides/blob/v1.0.0/NOTICE), adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 <!-- screensavers:end -->
 
 ## Platform support

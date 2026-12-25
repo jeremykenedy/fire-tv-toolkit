@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.20.0] - 2026-12-25
+
+### Added
+
+- Install Jellyfish Tides from the desktop app or CLI.
+
+See the [4.20.0 upgrade guide](docs/RELEASE-4.20.0.md).
+
 ## [4.19.0] - 2026-12-25
 
 ### Added

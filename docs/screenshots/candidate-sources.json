@@ -1,4 +1,15 @@
 {
+  "jellyfish-tides": {
+    "capture": "Jellyfish Tides 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with the Scarlet and pearl scene. Footage adapted from FASTILY, CC BY-SA 4.0. https://github.com/jeremykenedy/jellyfish-tides/blob/v1.0.0/NOTICE",
+    "source_sha256": "c5d03659c63a1926b481b202e3f91cb2c87f1c4a06be57dc528825145b90c963",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "880c36457c3795995f00a7479dd68cbb36f297f3bb03f3d8a44456d867d212ef",
+    "source_repository": "https://github.com/jeremykenedy/jellyfish-tides/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/jellyfish-tides/releases/tag/v1.0.0",
+    "apk_sha256": "26f5b7539da83266e75eb0374fd0fab9b725aad1ccf5227f3423dc905b6822d6",
+    "apk_bytes": 31712290,
+    "state": "Signed public release verified on Fire TV."
+  },
   "shark-passage": {
     "capture": "Shark Passage 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with the whale shark scene.",
     "source_sha256": "c7dacad4c2ae78b5ab01fb7cc8bc834cdcb1986c856cfab87f85fea4b1ac63a9",

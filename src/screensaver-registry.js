@@ -372,6 +372,15 @@ export const SCREENSAVERS = [
     blurb: 'Watch a whale shark glide past a ray, follow a hammerhead or visit a Bahamian reef.',
   },
   {
+    id: 'jellyfish-tides',
+    name: 'Jellyfish Tides',
+    pkg: 'com.jeremykenedy.jellyfishtides',
+    dreamComponent: 'com.jeremykenedy.jellyfishtides/.TidesDreamService',
+    repo: 'jeremykenedy/jellyfish-tides',
+    asset: 'jellyfish-tides.apk',
+    blurb: 'Watch jellyfish drift in midnight, lagoon or daylight water.',
+  },
+  {
     id: 'alloy-tide',
     name: 'Alloy Tide',
     pkg: 'com.jeremykenedy.alloytide',

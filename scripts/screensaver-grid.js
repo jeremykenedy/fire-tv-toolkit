@@ -15,7 +15,8 @@ export function screensaverGrid(prefix = '') {
     }
     rows.push('  </tr>');
   }
-  return [...rows, '</table>'].join('\n');
+  return [...rows, '</table>', '',
+    'Jellyfish Tides previews use [footage by FASTILY](https://github.com/jeremykenedy/jellyfish-tides/blob/v1.0.0/NOTICE), adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).'].join('\n');
 }
 
 export function galleryPage() {
