@@ -1,4 +1,15 @@
 {
+  "pipe-foundry": {
+    "capture": "Pipe Foundry 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with four pipes.",
+    "source_sha256": "70080ddc6011d43c528272848e2ecfd10ae07f52f5feb07abf36f1496c8458f1",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "64e63b8bfc4d9bd399ee68e970083730a57e88464c3cdd92fb381400ed8df99d",
+    "source_repository": "https://github.com/jeremykenedy/pipe-foundry/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/pipe-foundry/releases/tag/v1.0.0",
+    "apk_sha256": "0956af89f11f8564da816f0cc0f3f266c85d19a0ce5306bbbf5f5fa500175919",
+    "apk_bytes": 58277,
+    "state": "Signed public release verified on Fire TV."
+  },
   "heart-voyage": {
     "capture": "Heart Voyage 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales a 1440x810 surface to 1920x1080.",
     "source_sha256": "9442c4d0d1dd2451dd579e65193064472a03786d49f6b3dfafc38fb52ee5fcd8",

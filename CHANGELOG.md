@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.17.0] - 2026-12-25
+
+### Added
+
+- Install Pipe Foundry from the desktop app or CLI.
+
+See the [4.17.0 upgrade guide](docs/RELEASE-4.17.0.md).
+
 ## [4.16.0] - 2026-12-25
 
 ### Added

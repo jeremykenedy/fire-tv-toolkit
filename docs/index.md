@@ -23,6 +23,7 @@
 | [Troubleshooting](TROUBLESHOOTING.md) | Connection and settings problems. |
 | [Development](DEVELOPMENT.md) | Source builds, tests and releasing. |
 | [Signing installers](SIGNING.md) | Signing and notarization. |
+| [4.17.0 release](RELEASE-4.17.0.md) | Install Pipe Foundry from the desktop app or CLI. |
 | [4.16.0 release](RELEASE-4.16.0.md) | Install Heart Voyage from the desktop app or CLI. |
 | [4.15.0 release](RELEASE-4.15.0.md) | Install Crown Orbit and Prism Dial from the desktop app or CLI. |
 | [4.14.0 release](RELEASE-4.14.0.md) | Install Solar Atlas and Cloud Passage from the desktop app or CLI. |

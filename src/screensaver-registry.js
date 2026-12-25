@@ -345,6 +345,15 @@ export const SCREENSAVERS = [
     blurb: 'Fly through illuminated glass hearts and streams of drifting sparks.',
   },
   {
+    id: 'pipe-foundry',
+    name: 'Pipe Foundry',
+    pkg: 'com.jeremykenedy.pipefoundry',
+    dreamComponent: 'com.jeremykenedy.pipefoundry/.FoundryDreamService',
+    repo: 'jeremykenedy/pipe-foundry',
+    asset: 'pipe-foundry.apk',
+    blurb: 'Watch polished pipes wind through a three-dimensional lattice.',
+  },
+  {
     id: 'alloy-tide',
     name: 'Alloy Tide',
     pkg: 'com.jeremykenedy.alloytide',
