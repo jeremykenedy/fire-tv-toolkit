@@ -1,4 +1,15 @@
 {
+  "enamel-bloom": {
+    "capture": "Enamel Bloom 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 using the default settings. The render surface is limited to 1280 pixels on the long edge.",
+    "source_sha256": "9b84781b7fd32d3b4cdbbe3460b853357f3f2a3ad10dfe2ccfbacda22fbb8d74",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "1a89b40c4509773894eb6e3a723dd4086131cd2e68876ae94d59f5cd4d5bda21",
+    "source_repository": "https://github.com/jeremykenedy/enamel-bloom/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/enamel-bloom/releases/tag/v1.0.0",
+    "apk_sha256": "9acaf8137b27a7f3a0fefaa245514962d339bad64507c4cfc8885a33a08b690b",
+    "apk_bytes": 95141,
+    "state": "Signed public release verified on Fire TV."
+  },
   "fireworks-bay": {
     "capture": "Fireworks Bay 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with the Harbor festival scene. Footage adapted from yamayamaworld, CC BY 3.0. https://github.com/jeremykenedy/fireworks-bay/blob/v1.0.0/NOTICE",
     "source_sha256": "6e552a2d236ed2312928a6331c173c3b238d38955414476aa1c889e0f61377e7",

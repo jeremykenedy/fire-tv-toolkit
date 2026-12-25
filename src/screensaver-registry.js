@@ -390,6 +390,15 @@ export const SCREENSAVERS = [
     blurb: 'Watch fireworks above a dark bay with moving reflections.',
   },
   {
+    id: 'enamel-bloom',
+    name: 'Enamel Bloom',
+    pkg: 'com.jeremykenedy.enamelbloom',
+    dreamComponent: 'com.jeremykenedy.enamelbloom/.BloomDreamService',
+    repo: 'jeremykenedy/enamel-bloom',
+    asset: 'enamel-bloom.apk',
+    blurb: 'Watch layers of lacquer curl around fine seams of gold.',
+  },
+  {
     id: 'alloy-tide',
     name: 'Alloy Tide',
     pkg: 'com.jeremykenedy.alloytide',

@@ -1,0 +1,95 @@
+{
+  "version": "4.22.0",
+  "sourceBaseCommit": "86f4f499bf39a967ab6f20f14ad46cfe2afabeb4",
+  "platform": "macOS arm64",
+  "runtime": {
+    "packaged": true,
+    "version": "4.22.0",
+    "electron": "44.9.3"
+  },
+  "capture": "Actual packaged native Electron application",
+  "command": "TOOLKIT_SOURCE_UI_PACKAGED=1 TOOLKIT_SOURCE_UI_CAPTURE_ALL=1 node --test test/e2e/source-ui.test.js",
+  "fixture": "Temporary app data, reserved 192.0.2.x addresses, fake ADB, no physical TV or APK installation; LTvLauncher choice retained",
+  "sourceHashes": {
+    "desktop/controller.js": "17238a27c14129349bf8121bbf6018fd8c0f79898a3843790c719cb0144f179d",
+    "desktop/main.js": "ace99e05bf2bb508c1ab51704aa016977ee0a9fbd5679df05271b4143d1e153c",
+    "desktop/preload.cjs": "9b6ddac23fb5b5f384f436a0613c61754d4d45d641f9b717e16d5e16f5362f4f",
+    "desktop/renderer/app.js": "8a754924fbb486da6b5c4679ef902b60ddd27064e9a05f1b7bb67e2e0a179e35",
+    "desktop/renderer/index.html": "0cf4e07180f82ee2e88a1265b9829b2f9b7b00b39ca9af441fc8c83d6e8187b2",
+    "desktop/renderer/style.css": "8971eeb6c8d2f4242a6718b0cdaddfea4e35c53afac65e4b9a259e723bfc888a",
+    "desktop/package.json": "426315bad4fa4ca257d088235dbe94e012a3e61579d0aff0b74861e5b7be0934",
+    "src/independent-ui-setup.js": "88a94a9acae2229bab6e6d27db0bc32021ef8767bd8fdc3b817a864df518b270",
+    "src/apk-manifest.js": "84070557b44c9010b98bcd8b9b54f8006b58c8416e1574dc311054686c1e75a3",
+    "src/apply/launcher.js": "2b31943bbfc786e77c700a463c4833432fbded7dc253b33cfd358283a408e1f1",
+    "src/apk-signature.js": "923cc905b9bbb4ecbc6d382e3dd5b3b11b014f25b5c6d3346f86faf2e61413e1",
+    "src/screensaver-registry.js": "8cb38b33d70d57a8ed822adc99fc97349b7462e40fa538b655485a1a56a5e050"
+  },
+  "packagedAsarSha256": "7597bf3409786f2547b8430716606b32681c0642afa6e8c20eb4ace3a413c4bf",
+  "images": [
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-about.png",
+      "sha256": "8c87525086e14e4bcba8d91be8a433c490d2f8b7ecef371a8ad3444597596886",
+      "bytes": 321764
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-advanced.png",
+      "sha256": "f69cd9fdd5a8f355287307dd761d163514876676dc9ecde775baf0c962ce0da3",
+      "bytes": 184912
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-live.png",
+      "sha256": "d0426a51b2c93d168d4a4ec00c263fb2405dd5337aef75bdf2f4f35779a5673e",
+      "bytes": 199865
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-overview.png",
+      "sha256": "40fb158830a8e162d7ce8f030177cd864e93e8939701826ae6d8e0261745a5e3",
+      "bytes": 233160
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-preflight.png",
+      "sha256": "f0e5c9f546db715314a3504719ef1f72e5be46668d164484fa5031a25152276a",
+      "bytes": 372490
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-profiles.png",
+      "sha256": "143ea2a9f847029afafb8ce669eefe87a6baed34b70a7024ba5a001e59008f78",
+      "bytes": 220186
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-published.png",
+      "sha256": "5afd7a0368c0da68b8181ae30f31da8563a7b1785652afadebb034a665ebbe2a",
+      "bytes": 187469
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-recovery.png",
+      "sha256": "e452d8f0a6f1b0d865fc8cfb2ec7036c2a12362a0217f90087822d18bf467ab3",
+      "bytes": 359339
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-screensavers.png",
+      "sha256": "f0057523d8f401a89fd23c14190cdb4ce7490b69053c3f00432b4cdaeff06ad1",
+      "bytes": 250897
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-settings.png",
+      "sha256": "5882baf2e5ea42e91d8a52e7c8fabcaeaa88bc92263b0f77e4d5c6f038370df0",
+      "bytes": 234589
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-setup.png",
+      "sha256": "bdd04812088679746ead3c62d0052f869af15536de38a2004169cd38753cd587",
+      "bytes": 212800
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-terminal.png",
+      "sha256": "6b9f01d2957ec2a67b279865e106cf5876848a4fe1a89f78855db185a1f4765f",
+      "bytes": 167482
+    },
+    {
+      "file": "art/screenshots/desktop-4.22.0-macos-update.png",
+      "sha256": "a3cd8d075b4cc0645c7070c1a3854d2c9ec7749d71f8ee7d2484b4438d88c3c0",
+      "bytes": 219483
+    }
+  ]
+}

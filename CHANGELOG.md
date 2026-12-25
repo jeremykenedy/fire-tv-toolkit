@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.22.0] - 2026-12-25
+
+### Added
+
+- Install Enamel Bloom from the desktop app or CLI.
+
+See the [4.22.0 upgrade guide](docs/RELEASE-4.22.0.md).
+
 ## [4.21.0] - 2026-12-25
 
 ### Added
