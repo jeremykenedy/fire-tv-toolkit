@@ -1,4 +1,48 @@
 {
+  "molten-marble": {
+    "capture": "Molten Marble 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales the 1280x720 render to 1920x1080.",
+    "source_sha256": "7607689f954fa084bfd98b6ffd359a3670ee4053df7cf86e90928ded719758ae",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "dd7dc4de046467d38344abd5a2b3b9ab16fd1a5960dc7cb50579dc2218e09743",
+    "source_repository": "https://github.com/jeremykenedy/molten-marble/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/molten-marble/releases/tag/v1.0.0",
+    "apk_sha256": "d2179122e5830901d3cb7abc1d81df52fc8ecd7940771b5d342234db858fc83f",
+    "apk_bytes": 119717,
+    "state": "Signed public release verified on Fire TV."
+  },
+  "thin-film-drift": {
+    "capture": "Thin Film 1.0.0 on a physical Fire TV AFTALMO API 28. The TV scales the 1280x720 render to 1920x1080.",
+    "source_sha256": "7ca748bf70f85d64d96a4107fb40f68aa51b582e740ff07f23a188f11ebeff17",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "73c54977da87d93cad0dae4439a30510a9771c87c99a83cf3c03dc3bc250359e",
+    "source_repository": "https://github.com/jeremykenedy/thin-film-drift/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/thin-film-drift/releases/tag/v1.0.0",
+    "apk_sha256": "88e01dede32f6963f6528121d8f042b71b8881cc96aa2ec2de0fd142d2769bd5",
+    "apk_bytes": 54181,
+    "state": "Signed public release verified on Fire TV."
+  },
+  "spectral-silk": {
+    "capture": "Spectral Silk 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales the 1600x900 render to 1920x1080.",
+    "source_sha256": "825bc51fad445bc00b51352e9f88662f0336f54c1883c41fcdfacac6c1628849",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "faea28770cd86b1a28e823b630fb32a1600cb397bfb7ef503448149dbf66fade",
+    "source_repository": "https://github.com/jeremykenedy/spectral-silk/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/spectral-silk/releases/tag/v1.0.0",
+    "apk_sha256": "f00392b035583efd799e31e712dda1f32dc6b01e885e19e5750b36bbac34007c",
+    "apk_bytes": 50085,
+    "state": "Signed public release verified on Fire TV."
+  },
+  "chromatic-plumes": {
+    "capture": "Chromatic Plumes 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales the 1280x720 render to 1920x1080.",
+    "source_sha256": "29b26240d3aaccc4270e18b3ec6f5bc6237c827f98edecca91415f7deb045c5e",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "39e1372512e3820857e639433841de8d68abd0b098effecd13421129df338679",
+    "source_repository": "https://github.com/jeremykenedy/chromatic-plumes/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/chromatic-plumes/releases/tag/v1.0.0",
+    "apk_sha256": "3874d96cbba9058002ee31fea7c0003c3cf8aa93aa89a29f9493d2b3d68cb09c",
+    "apk_bytes": 58406,
+    "state": "Signed public release verified on Fire TV."
+  },
   "alloy-tide": {
     "capture": "Metal mode on a physical Fire TV AFTDEC012E, 1920x1080 display and 1600x900 render surface.",
     "source_sha256": "e86ecd06dccec2331244b60aebaaac899c58482badcbda272efb2ec9a5e19e6c",

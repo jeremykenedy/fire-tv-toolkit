@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.10.0] - 2026-12-24
+
+### Added
+
+- Install Molten Marble, Thin Film, Spectral Silk and Chromatic Plumes from the desktop app or CLI.
+
+See the [4.10.0 upgrade guide](docs/RELEASE-4.10.0.md).
+
 ## [4.9.0] - 2026-12-24
 
 ### Added

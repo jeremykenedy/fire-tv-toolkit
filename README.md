@@ -38,7 +38,7 @@
 Browse live channels, save favorites and named TVs, and manage screensavers, Home screens and TV settings.
 
 <p align="center">
-  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.9.0-macos-about.png" alt="Toolkit 4.9.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
+  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.10.0-macos-about.png" alt="Toolkit 4.10.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
 </p>
 
 | macOS | Windows | Linux |
@@ -74,7 +74,7 @@ See [TV setup](docs/SETUP.md) for ADB debugging and upgrades, or the [command re
 |---------|--------------|
 | [Desktop live TV](docs/DESKTOP.md#watch-iptv) | Browse worldwide IPTV channels, filter sources and save favorites. |
 | [TV guide and sports](docs/IPTV.md) | Install fire-iptv or OwnTV on your TV. |
-| [Screensavers](docs/SCREENSAVERS.md) | Install [Alloy Tide](docs/screenshots/screensaver-alloy-tide.jpg) or another ad-free screensaver and choose one from your computer or TV. |
+| [Screensavers](docs/SCREENSAVERS.md) | Install Molten Marble, Thin Film, Spectral Silk and Chromatic Plumes. Choose your active screensaver separately. |
 | [Saved TVs](docs/DESKTOP.md#saved-tvs) | Name, edit and switch TV addresses before connecting. |
 | [Home screens](docs/LAUNCHER.md) | Choose Fire TV UI, AT4K, LTvLauncher or Amazon Home. |
 | [Shared HD icons](docs/LAUNCHER.md#how-it-works) | Send matching input icons with UI installs and updates. |
@@ -88,7 +88,12 @@ See [TV setup](docs/SETUP.md) for ADB debugging and upgrades, or the [command re
 
 See the [feature guide](docs/FEATURES.md) for behavior and limits, or browse the [screenshot gallery](docs/SCREENSHOTS.md).
 
-<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.9.0-macos-preflight.png" alt="Fire TV Toolkit 4.9.0 native macOS source UI setup and recovery checks" width="900"></a></p>
+<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.10.0-macos-preflight.png" alt="Fire TV Toolkit 4.10.0 native macOS source UI setup and recovery checks" width="900"></a></p>
+
+<table>
+  <tr><td><a href="docs/screenshots/screensaver-molten-marble.jpg"><img src="docs/screenshots/screensaver-molten-marble.jpg" alt="Molten Marble on Fire TV"></a><br>Molten Marble</td><td><a href="docs/screenshots/screensaver-thin-film.jpg"><img src="docs/screenshots/screensaver-thin-film.jpg" alt="Thin Film on Fire TV"></a><br>Thin Film</td></tr>
+  <tr><td><a href="docs/screenshots/screensaver-spectral-silk.jpg"><img src="docs/screenshots/screensaver-spectral-silk.jpg" alt="Spectral Silk on Fire TV"></a><br>Spectral Silk</td><td><a href="docs/screenshots/screensaver-chromatic-plumes.jpg"><img src="docs/screenshots/screensaver-chromatic-plumes.jpg" alt="Chromatic Plumes on Fire TV"></a><br>Chromatic Plumes</td></tr>
+</table>
 
 <p align="center"><a href="docs/SCREENSAVERS.md#alloy-tide"><img src="docs/screenshots/screensaver-alloy-tide.jpg" alt="Alloy Tide in Metal mode on Fire TV" width="640"></a></p>
 
