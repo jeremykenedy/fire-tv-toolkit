@@ -1,4 +1,15 @@
 {
+  "grand-hearth": {
+    "capture": "Grand Hearth 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with the Gothic mantel.",
+    "source_sha256": "fc48e7197c0b89779f3d1ef65d0d2e31e293611b8c9a46648d625b75cd963586",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "71fbf21ed24d5d8041e96401c291502fda7865383ae3fab6f8396b0532aaec70",
+    "source_repository": "https://github.com/jeremykenedy/grand-hearth/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/grand-hearth/releases/tag/v1.0.0",
+    "apk_sha256": "9a9f48b032dee08ee23ad61cb23eab307b3c4a6eb26ba5c8bac921c4324b1823",
+    "apk_bytes": 45442403,
+    "state": "Signed public release verified on Fire TV."
+  },
   "pipe-foundry": {
     "capture": "Pipe Foundry 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with four pipes.",
     "source_sha256": "70080ddc6011d43c528272848e2ecfd10ae07f52f5feb07abf36f1496c8458f1",

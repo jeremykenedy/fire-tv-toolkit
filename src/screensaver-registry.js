@@ -354,6 +354,15 @@ export const SCREENSAVERS = [
     blurb: 'Watch polished pipes wind through a three-dimensional lattice.',
   },
   {
+    id: 'grand-hearth',
+    name: 'Grand Hearth',
+    pkg: 'com.jeremykenedy.grandhearth',
+    dreamComponent: 'com.jeremykenedy.grandhearth/.GrandDreamService',
+    repo: 'jeremykenedy/grand-hearth',
+    asset: 'grand-hearth.apk',
+    blurb: 'Set the fire in a carved hearth, a modern room or beside a mountain lake.',
+  },
+  {
     id: 'alloy-tide',
     name: 'Alloy Tide',
     pkg: 'com.jeremykenedy.alloytide',
