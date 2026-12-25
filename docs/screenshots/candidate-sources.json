@@ -1,4 +1,15 @@
 {
+  "heart-voyage": {
+    "capture": "Heart Voyage 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales a 1440x810 surface to 1920x1080.",
+    "source_sha256": "9442c4d0d1dd2451dd579e65193064472a03786d49f6b3dfafc38fb52ee5fcd8",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "1a6789bc09679fdf671465a291a277847b2c113708600ddb3d3a1d602a1e1f38",
+    "source_repository": "https://github.com/jeremykenedy/heart-voyage/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/heart-voyage/releases/tag/v1.0.0",
+    "apk_sha256": "27e2c8c3913102833d49c2feb18ceb966133266182b213972884c76cc941d569",
+    "apk_bytes": 95141,
+    "state": "Signed public release verified on Fire TV."
+  },
   "crown-orbit": {
     "capture": "Crown Orbit 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales a 1600x900 surface to 1920x1080.",
     "source_sha256": "51dd4b1aba7535787f956ddd77a0bc236d44aaf8e52d0261eb7ee413ecd92dae",

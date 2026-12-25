@@ -336,6 +336,15 @@ export const SCREENSAVERS = [
     blurb: 'A curved digital watch with live time and a moving seconds light.',
   },
   {
+    id: 'heart-voyage',
+    name: 'Heart Voyage',
+    pkg: 'com.jeremykenedy.heartvoyage',
+    dreamComponent: 'com.jeremykenedy.heartvoyage/.VoyageDreamService',
+    repo: 'jeremykenedy/heart-voyage',
+    asset: 'heart-voyage.apk',
+    blurb: 'Fly through illuminated glass hearts and streams of drifting sparks.',
+  },
+  {
     id: 'alloy-tide',
     name: 'Alloy Tide',
     pkg: 'com.jeremykenedy.alloytide',

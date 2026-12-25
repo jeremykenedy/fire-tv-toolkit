@@ -39,6 +39,7 @@
 | `cloud-passage` | Cloud Passage | `com.jeremykenedy.cloudpassage` | [jeremykenedy/cloud-passage](https://github.com/jeremykenedy/cloud-passage) | Fly through sunlit clouds with moving shadows and passing mist. |
 | `crown-orbit` | Crown Orbit | `com.jeremykenedy.crownorbit` | [jeremykenedy/crown-orbit](https://github.com/jeremykenedy/crown-orbit) | A floating mechanical watch with a live date and moving hands. |
 | `prism-dial` | Prism Dial | `com.jeremykenedy.prismdial` | [jeremykenedy/prism-dial](https://github.com/jeremykenedy/prism-dial) | A curved digital watch with live time and a moving seconds light. |
+| `heart-voyage` | Heart Voyage | `com.jeremykenedy.heartvoyage` | [jeremykenedy/heart-voyage](https://github.com/jeremykenedy/heart-voyage) | Fly through illuminated glass hearts and streams of drifting sparks. |
 | `alloy-tide` | Alloy Tide | `com.jeremykenedy.alloytide` | [jeremykenedy/alloy-tide](https://github.com/jeremykenedy/alloy-tide) | Beveled tiles rise and tilt in waves with reflective metal or recessed neon lighting. |
 | `slot-vision` | Slot Vision | `com.jeremykenedy.reelatrium` | [jeremykenedy/slot-vision](https://github.com/jeremykenedy/slot-vision) | Classic and multi-row reels with cabinet or fullscreen views, seasonal themes and payout coin showers |
 | `hearth-presence` | Hearth Presence | `com.jeremykenedy.hearthpresence` | [jeremykenedy/hearth-presence](https://github.com/jeremykenedy/hearth-presence) | Recorded wood and traditional gas, fixed-log wood heights, surrounds and a linear-fire composite |
