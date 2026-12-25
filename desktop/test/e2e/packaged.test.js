@@ -172,6 +172,11 @@ test('the installed app browses IPTV, plays HLS and retains favorites', async (t
     .locator('#player-status')
     .filter({ hasText: 'Playback stopped' })
     .waitFor();
+  await page.getByRole('button', { name: 'Preview gallery' }).click();
+  await page.locator('#gallery-search').fill('Glass Cadence');
+  await page.locator('.preview-tile').click();
+  await page.waitForFunction(() => document.querySelector('#preview-video').currentTime > 0);
+  await page.locator('#preview-close').click();
   await page.getByRole('button', { name: 'Overview', exact: true }).click();
   await page.getByRole('heading', { name: 'Connect your Fire TV' }).waitFor();
   await page.screenshot({

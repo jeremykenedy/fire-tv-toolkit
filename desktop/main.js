@@ -15,6 +15,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { spawn } from 'node:child_process';
 import { setAdbExecutable } from 'fire-tv-toolkit/src/adb.js';
 import { checkToolkitUpdate, downloadDesktopUpdate } from 'fire-tv-toolkit/src/self-update.js';
+import { SCREENSAVERS } from 'fire-tv-toolkit/src/screensaver-registry.js';
 import { createController } from './controller.js';
 import { createIptvCatalog, streamUrl } from './iptv.js';
 import { configurePlayerNetwork } from './player-network.js';
@@ -22,6 +23,18 @@ import { runTvShell } from './tv-shell.js';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
 const pageUrl = 'app://toolkit/index.html';
+const screenshots = app.isPackaged
+  ? path.join(process.resourcesPath, 'previews')
+  : path.join(directory, '../docs/screenshots');
+const previewFiles = new Map();
+const gallery = SCREENSAVERS.filter(entry => !entry.private).map(({ id, name, blurb }) => {
+  const image = `screensaver-${name.toLowerCase().replaceAll(' ', '-')}.jpg`;
+  const clip = path.join(directory, 'renderer/previews', `${id}.webm`);
+  const motion = fs.existsSync(clip);
+  previewFiles.set(`previews/${id}.jpg`, path.join(screenshots, image));
+  if (motion) previewFiles.set(`previews/${id}.webm`, clip);
+  return { id, name, description: blurb, motion };
+}).sort((a, b) => Number(b.motion) - Number(a.motion) || a.name.localeCompare(b.name, 'en'));
 protocol.registerSchemesAsPrivileged([
   {
     scheme: 'app',
@@ -189,6 +202,8 @@ if (!app.requestSingleInstanceLock()) {
       protocol.handle('app', (request) => {
         const url = new URL(request.url);
         const name = url.pathname.slice(1);
+        if (url.hostname === 'toolkit' && previewFiles.has(name))
+          return net.fetch(pathToFileURL(previewFiles.get(name)).href);
         if (url.hostname === 'toolkit' && name === 'hls.min.js')
           return net.fetch(
             pathToFileURL(
@@ -258,6 +273,7 @@ if (!app.requestSingleInstanceLock()) {
       });
       handle('toolkit:initial', () => ({
         ...controller.initial(),
+        gallery,
         version: app.getVersion(),
         platform: process.platform,
       }));

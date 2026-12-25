@@ -38,3 +38,122 @@ Native settings, build and DreamService scaffolding adapted from Cloud Drift Clo
 by Jeremy Kenedy, Apache License 2.0. Modified for the original Prism Clock scene.
 Native screenshot resized without scene changes.
 Tagged notice: https://github.com/jeremykenedy/prism-clock/blob/v1.1.0/NOTICE
+
+Desktop screensaver previews
+
+The gallery includes resized TV captures and silent eight-second excerpts from Fire TV recordings, converted to WebM. Each source retains its own license. The Jellyfish Tides preview is distributed under CC BY-SA 4.0.
+
+Solar Atlas
+Copyright 2026 Jeremy Kenedy
+
+The Android service, settings and installer adapt Alloy Tide by Jeremy Kenedy, Copyright 2026, Apache License 2.0. This edition uses its own renderer and controls.
+
+Day map: NASA/Goddard Space Flight Center Scientific Visualization Studio, Equirectangular Projected Earth for LARGEST, https://svs.gsfc.nasa.gov/3615/. Blue Marble Next Generation data courtesy of Reto Stockli (NASA/GSFC) and NASA Earth Observatory.
+Night map: NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Roman, NASA GSFC. Black Marble 2016, resized. https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+These historical composites do not show current weather or outages. NASA does not endorse this app.
+Solar calculations follow NOAA Global Monitoring Laboratory, General Solar Position Calculations, https://gml.noaa.gov/grad/solcalc/solareqns.PDF.
+
+Grand Hearth
+Copyright 2026 Jeremy Kenedy
+
+The Android service, settings and installer adapt Alloy Tide by Jeremy Kenedy, Copyright 2026, Apache License 2.0. This edition uses its own renderer and controls.
+Media playback adapts Hearth Presence by Jeremy Kenedy under Apache 2.0.
+Grand Hearth adds five scenic backgrounds, adjustable architecture and
+live shading. The outdoor scene isolates the flames over a lakeside fire pit.
+
+Bundled wood footage: Fantastic-fireplace-fire-chimney-hearth- background -
+texture - motion graphics - free video library.webm by free video library (2018).
+Creative Commons Attribution 3.0 Unported (CC BY 3.0).
+https://commons.wikimedia.org/wiki/File:Fantastic-fireplace-fire-chimney-hearth-_background_-_texture_-_motion_graphics_-_free_video_library.webm
+https://creativecommons.org/licenses/by/3.0/
+Adapted by slight desaturation, H.264 transcoding and loop-boundary blending.
+
+The modern linear scene combines isolated flame emission from the wood source
+above (CC BY 3.0) with an original rendered black-steel burner and glass bed
+(Apache-2.0). Changes include temporal background subtraction, removal of fuel
+and room pixels, independent time offsets, additive compositing and loop blending.
+It depicts a modern burner; its recorded flame source is wood combustion.
+Original authors do not endorse this application.
+
+Crackle audio is original synthesized audio, Apache-2.0.
+
+Shark Passage
+Copyright 2026 Jeremy Kenedy
+
+The Android service, settings and installer adapt Alloy Tide by Jeremy Kenedy, Copyright 2026, Apache License 2.0. This edition uses its own renderer and controls.
+
+Playback adapts Grand Hearth by Jeremy Kenedy, Apache License 2.0.
+The following films retain their Creative Commons licenses. Changes include
+selecting excerpts, removing audio where present, adjusting color, contrast
+and sharpness, blending the loop boundary and converting to H.264. The
+player can also adjust speed, framing, brightness, color and shading.
+No endorsement by the original filmmakers is implied.
+
+Whale shark
+Chimelong Ocean Kingdom.webm by Jeremy Thompson
+https://commons.wikimedia.org/wiki/File:Chimelong_Ocean_Kingdom.webm
+CC BY 2.0
+https://creativecommons.org/licenses/by/2.0
+
+Scalloped hammerhead
+Scalloped hammerhead-tokyosealifepark-2019-1-8.webm by Nesnad
+https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead-tokyosealifepark-2019-1-8.webm
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0
+
+Lemon sharks
+Lemon sharks in the Bahamas.webm by Diver Jackie
+https://commons.wikimedia.org/wiki/File:Lemon_sharks_in_the_Bahamas.webm
+CC BY 3.0
+https://creativecommons.org/licenses/by/3.0
+
+Jellyfish Tides
+Copyright 2026 Jeremy Kenedy
+
+The Android code adapts Alloy Tide, Grand Hearth and Shark Passage by
+Jeremy Kenedy under the Apache License 2.0.
+
+Footage by FASTILY, Monterey Bay Aquarium, 2017. The video excerpts,
+their adaptations, screenshots and previews containing this footage
+are licensed under Creative Commons Attribution-ShareAlike 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes include trimming, omitting audio, slowing playback, sharpening,
+crossfading loop boundaries and encoding in H.264. The player can
+change background colors, framing, speed, shading and brightness.
+
+Scarlet and pearl
+Jellyfish at Monterey Bay Aquarium 12 2017-11-21 by FASTILY
+https://commons.wikimedia.org/wiki/File:Jellyfish_at_Monterey_Bay_Aquarium_12_2017-11-21.webm
+
+Golden bloom
+Jellyfish at Monterey Bay Aquarium 3 2017-11-21 by FASTILY
+https://commons.wikimedia.org/wiki/File:Jellyfish_at_Monterey_Bay_Aquarium_3_2017-11-21.webm
+
+Amber close-up
+Jellyfish at Monterey Bay Aquarium 4 2017-11-21 by FASTILY
+https://commons.wikimedia.org/wiki/File:Jellyfish_at_Monterey_Bay_Aquarium_4_2017-11-21.webm
+
+Fireworks Bay
+Copyright 2026 Jeremy Kenedy
+
+The Android service, settings, video player and installer adapt Alloy Tide,
+Grand Hearth, Shark Passage and Jellyfish Tides by Jeremy Kenedy under
+the Apache License 2.0.
+
+Fireworks footage by yamayamaworld, filmed at the 81st All Japan Fireworks
+Competition, Tsuchiura, Japan, October 6, 2012.
+https://www.youtube.com/user/yamayamaworld
+Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+These silent sequences combine selected bursts from both recordings.
+Edits include cropping, feathering, timing, color grading, overlapping
+exposures, H.264 encoding and real-time water reflections. The bay is
+a visual effect. The filmmakers do not sponsor this project.
+
+「昇り曲導付四重芯錦青紅光露」 by Chikuhoku-kakō-Horigome in 81st all Tsuchiura, -6 Oct. 2012 a
+https://commons.wikimedia.org/wiki/File:%E3%80%8C%E6%98%87%E3%82%8A%E6%9B%B2%E5%B0%8E%E4%BB%98%E5%9B%9B%E9%87%8D%E8%8A%AF%E9%8C%A6%E9%9D%92%E7%B4%85%E5%85%89%E9%9C%B2%E3%80%8D_by_Chikuhoku-kak%C5%8D-Horigome_in_81st_all_Tsuchiura,_-6_Oct._2012_a.webm
+
+「昇曲導付キラキラ大雄芯椰子菊先変化」 by Hokuriku-kakō in 81st all Tsuchiura, -6 Oct. 2012 b
+https://commons.wikimedia.org/wiki/File:%E3%80%8C%E6%98%87%E6%9B%B2%E5%B0%8E%E4%BB%98%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9%E5%A4%A7%E9%9B%84%E8%8A%AF%E6%A4%B0%E5%AD%90%E8%8F%8A%E5%85%88%E5%A4%89%E5%8C%96%E3%80%8D_by_Hokuriku-kak%C5%8D_in_81st_all_Tsuchiura,_-6_Oct._2012_b.webm

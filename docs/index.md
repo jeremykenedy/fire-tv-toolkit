@@ -23,6 +23,7 @@
 | [Troubleshooting](TROUBLESHOOTING.md) | Connection and settings problems. |
 | [Development](DEVELOPMENT.md) | Source builds, tests and releasing. |
 | [Signing installers](SIGNING.md) | Signing and notarization. |
+| [4.25.0 release](RELEASE-4.25.0.md) | Browse screensavers on your computer before installing them on a TV. |
 | [4.24.0 release](RELEASE-4.24.0.md) | Install Glass Cadence from the desktop app or CLI. |
 | [4.23.0 release](RELEASE-4.23.0.md) | Install Cobalt Dust from the desktop app or CLI. |
 | [4.22.0 release](RELEASE-4.22.0.md) | Install Enamel Bloom from the desktop app or CLI. |

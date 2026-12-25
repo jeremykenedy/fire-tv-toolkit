@@ -12,6 +12,14 @@ The connection status shows the connected TV's name and address. Switching to an
 
 The previous saved address becomes the first profile on upgrade. Successful connections remember new addresses automatically. **Remove saved TV** removes only its address entry; its installed apps, TV settings and saved restoration data stay intact. Desktop profiles are local to this app. The CLI retains its separate saved address.
 
+## Preview gallery
+
+Open **Preview gallery** below **Screensavers**. You can browse all 60 scenes without connecting a TV. Search by name or turn on **Motion only** to show 23 silent Fire TV recordings. Each recording loops for eight seconds. The other 37 entries show a still image. Fireworks Bay contains bright flashes and waits for you to press Play.
+
+Choose a scene, then use **Previous** and **Next** to move through the filtered results. Press Escape or choose **Close** to stop playback. When connected, **Preview** beside a catalog entry opens the same viewer. Previewing leaves the TV and its idle settings alone.
+
+![Preview gallery on macOS](../art/screenshots/desktop-4.25.0-macos-gallery.png)
+
 ## Install all screensavers
 
 Connect to one TV and open **Screensavers**. **Install all** shows how many downloads are missing from the entire catalog, even when you filter the list. Check the TV address and count before choosing **Continue**.
@@ -30,7 +38,7 @@ Connect your TV, then open Setup assistant. Choose a screensaver, a home screen 
 
 Open Guided updater to select supported apps already installed on the TV and revisit timer, Alexa, optimization or protection settings. Choices start unchanged. It downloads supported GitHub releases and verifies each APK against a published or pinned SHA-256. Apps pinned to a specific version require a toolkit update to change that version; other supported apps use their latest published release. App data is retained where Android permits. The desktop releases button opens GitHub so you can download a newer toolkit version.
 
-![Toolkit 4.24.0 guided updater on macOS](../art/screenshots/desktop-4.24.0-macos-update.png)
+![Toolkit 4.25.0 guided updater on macOS](../art/screenshots/desktop-4.25.0-macos-update.png)
 
 ## Advanced settings
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.25.0] - 2026-12-25
+
+### Added
+
+- Browse screensavers on your computer before installing them on a TV. The [preview gallery](docs/DESKTOP.md#preview-gallery) includes 60 stills and 23 motion clips.
+
+See the [4.25.0 upgrade guide](docs/RELEASE-4.25.0.md).
+
 ## [4.24.0] - 2026-12-25
 
 ### Added

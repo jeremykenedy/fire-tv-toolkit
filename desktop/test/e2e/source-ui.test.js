@@ -49,6 +49,24 @@ test('native desktop source setup follows saved TV selection and preserves Home'
     const page = await application.firstWindow();
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
+    await page.locator('[data-view="gallery"]').click();
+    const tiles = page.locator('.preview-tile');
+    await tiles.first().waitFor();
+    assert.equal(await tiles.count(), (await page.evaluate(() => window.toolkit.initial())).data.gallery.length);
+    await page.locator('#gallery-search').fill('Cobalt Dust');
+    await tiles.click();
+    await page.waitForFunction(() => {
+      const video = document.querySelector('#preview-video');
+      return video.currentTime > 0 && video.videoWidth > 0;
+    });
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(() => !document.querySelector('#preview-video').hasAttribute('src'));
+    await page.locator('#gallery-search').fill('Contour Flow');
+    await tiles.click();
+    await page.locator('#preview-image').evaluate(image => image.decode());
+    assert.equal(await page.locator('#preview-next').isDisabled(), true);
+    await page.locator('#preview-close').click();
+    await page.locator('#gallery-search').fill('');
     const overview = page.locator('[data-view="overview"]');
     await overview.click();
     const tvs = page.getByRole('region', { name: 'Saved TVs', exact: true });
@@ -86,7 +104,7 @@ test('native desktop source setup follows saved TV selection and preserves Home'
     await page.locator('#source-ui-recovery').scrollIntoViewIfNeeded();
     await page.screenshot({ path: path.join(output, 'source-ui-recovery.png') });
     if (process.env.TOOLKIT_SOURCE_UI_CAPTURE_ALL === '1') {
-      for (const view of ['live', 'overview', 'screensavers', 'settings', 'setup', 'update', 'about', 'published']) {
+      for (const view of ['live', 'overview', 'gallery', 'screensavers', 'settings', 'setup', 'update', 'about', 'published']) {
         await page.locator(`[data-view="${view}"]`).click();
         await page.screenshot({ path: path.join(output, `source-ui-${view}.png`) });
       }

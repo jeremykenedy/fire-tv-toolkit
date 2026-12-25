@@ -14,6 +14,7 @@ let sourceUiPlan = null;
 const titles = {
   live: 'Live TV',
   overview: 'Overview',
+  gallery: 'Preview gallery',
   screensavers: 'Screensavers',
   home: 'Home & live TV',
   settings: 'Device settings',
@@ -78,6 +79,7 @@ function navigate(view) {
   selectedView = view;
   const standalone = [
     'live',
+    'gallery',
     'activity',
     'advanced',
     'terminal',
@@ -106,6 +108,7 @@ function navigate(view) {
       section.id !== `view-${wizard ? 'assistant' : view}` ||
       (wizard && !state);
   });
+  if (view === 'gallery' && changed) renderGallery();
   if (changed) window.scrollTo(0, 0);
 }
 
@@ -123,7 +126,9 @@ function prepareWizard(view, changed) {
 function renderPageHeading(view, wizard) {
   $('#page-title').textContent = titles[view];
   $('#page-subtitle').textContent =
-    view === 'published'
+    view === 'gallery'
+      ? 'Browse screensavers on this computer. No TV connection required.'
+      : view === 'published'
       ? 'Published stable releases for Toolkit and your installed TV apps.'
       : view === 'live'
       ? 'Public IPTV channels from around the world.'
@@ -236,6 +241,85 @@ function appRow(name, description, badge, active) {
   return { row, actions };
 }
 
+let gallery = [];
+let previewQueue = [];
+let previewIndex = 0;
+const preview = $('#preview');
+const movie = $('#preview-video');
+
+function renderGallery() {
+  const query = $('#gallery-search').value.trim().toLowerCase();
+  const motion = $('#motion-only').checked;
+  const matches = gallery.filter(entry =>
+    (!motion || entry.motion) && entry.name.toLowerCase().includes(query),
+  );
+  $('#gallery-count').textContent = `${matches.length} of ${gallery.length}`;
+  $('#gallery-empty').hidden = matches.length > 0;
+  $('#gallery-items').replaceChildren(...matches.map(entry => {
+    const tile = element('button', 'preview-tile');
+    const image = element('img');
+    image.loading = 'lazy';
+    image.alt = '';
+    image.src = `previews/${entry.id}.jpg`;
+    tile.append(image, element('span', '', entry.name),
+      element('small', '', entry.motion ? 'Motion' : 'Still'));
+    tile.addEventListener('click', () => showPreview(matches, entry));
+    return tile;
+  }));
+}
+
+function stopPreview() {
+  movie.pause();
+  movie.removeAttribute('src');
+  movie.load();
+  movie.hidden = true;
+  $('#preview-image').hidden = false;
+}
+
+function showPreview(queue, entry) {
+  stopPreview();
+  previewQueue = queue;
+  previewIndex = queue.indexOf(entry);
+  $('#preview-name').textContent = entry.name;
+  $('#preview-description').textContent = entry.description || '';
+  $('#preview-image').src = `previews/${entry.id}.jpg`;
+  $('#preview-image').alt = entry.name;
+  $('#preview-kind').textContent = entry.motion ? 'Fire TV recording' : 'Still image';
+  $('#preview-previous').disabled = $('#preview-next').disabled = queue.length < 2;
+  if (!preview.open) preview.showModal();
+  if (entry.motion) {
+    movie.poster = $('#preview-image').src;
+    movie.src = `previews/${entry.id}.webm`;
+    movie.hidden = false;
+    $('#preview-image').hidden = true;
+    if (entry.id === 'fireworks-bay') {
+      $('#preview-kind').textContent = 'Bright flashes. Press Play to preview.';
+    } else {
+      movie.play().catch(() => {
+        if (movie.getAttribute('src') === `previews/${entry.id}.webm` && !movie.error)
+          $('#preview-kind').textContent = 'Press Play to preview.';
+      });
+    }
+  }
+}
+
+function stepPreview(direction) {
+  const next = (previewIndex + direction + previewQueue.length) % previewQueue.length;
+  showPreview(previewQueue, previewQueue[next]);
+}
+
+$('#gallery-search').addEventListener('input', renderGallery);
+$('#motion-only').addEventListener('change', renderGallery);
+$('#preview-close').addEventListener('click', () => preview.close());
+$('#preview-previous').addEventListener('click', () => stepPreview(-1));
+$('#preview-next').addEventListener('click', () => stepPreview(1));
+preview.addEventListener('close', stopPreview);
+movie.addEventListener('error', () => {
+  if (movie.hidden) return;
+  stopPreview();
+  $('#preview-kind').textContent = 'Recording unavailable. Showing the still image.';
+});
+
 function missingSavers() {
   return state.screensavers.filter((entry) => entry.downloadable && !entry.installed).length;
 }
@@ -257,6 +341,12 @@ function renderSavers() {
       entry.active ? 'Active' : entry.installed ? 'Installed' : entry.installWarning ? 'Unavailable' : 'Available',
       entry.active,
     );
+    const item = gallery.find(saver => saver.id === entry.id);
+    if (item) {
+      const button = element('button', 'quiet', 'Preview');
+      button.addEventListener('click', () => showPreview(gallery, item));
+      actions.append(button);
+    }
     if (entry.installed) {
       if (!entry.active)
         actions.append(taskButton('Use', 'activate-screensaver', entry.id));
@@ -903,7 +993,9 @@ if (bridge) {
         showNotice(result.error, true);
         return;
       }
+      gallery = result.data.gallery;
       renderProfiles(result.data);
+      if (selectedView === 'gallery') renderGallery();
       $('#version').textContent = `Desktop ${result.data.version}`;
       $('#about-version').textContent =
         `Desktop version ${result.data.version}`;
