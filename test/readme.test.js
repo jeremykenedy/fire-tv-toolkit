@@ -23,6 +23,9 @@ test('README links to a catalog with every screensaver and its repository', asyn
 test('README links to a gallery with a screenshot of every screensaver', async () => {
   assert.ok(readme.includes('(docs/SCREENSHOTS.md)'));
   const { SCREENSAVERS } = await import('../src/screensaver-registry.js');
+  const { screensaverGrid } = await import('../scripts/screensaver-grid.js');
+  assert.ok(readme.includes(`<!-- screensavers:start -->\n${screensaverGrid()}\n<!-- screensavers:end -->`),
+    'Run node scripts/screensaver-grid.js');
   const gallery = fs.readFileSync(new URL('../docs/SCREENSHOTS.md', import.meta.url), 'utf8');
   const missing = SCREENSAVERS.map((s) => `screenshots/screensaver-${s.name.toLowerCase().replaceAll(' ', '-')}.jpg`)
     .filter((file) => !gallery.includes(file) || !fs.existsSync(new URL(`../docs/${file}`, import.meta.url)));

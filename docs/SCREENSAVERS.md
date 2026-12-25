@@ -239,3 +239,7 @@ Use the TV app to choose Metal or Neon, change the lighting and adjust the wave 
 The reviewed [Black Screen Dream 1.0.1](https://github.com/jeremykenedy/black-screen-dream/releases/tag/v1.0.1) APK is pinned by tag, size and SHA-256. It keeps opaque RGB-zero rendering and requests minimum brightness only for its own preview or Dream window. Exiting restores the normal application brightness; it does not change global display settings or turn off TV power.
 
 Physical checks confirmed a lower brightness request on API 28 and API 30 Fire TVs. Panel luminance and an off-like appearance were not measured. LCD and QLED panels may retain backlight glow; installing this app does not guarantee that the screen looks powered off.
+
+## Updating the README grid
+
+After changing the catalog or screenshots, run `node scripts/screensaver-grid.js` from the repository root and commit the updated README.
