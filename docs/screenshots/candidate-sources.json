@@ -1,4 +1,26 @@
 {
+  "solar-atlas": {
+    "capture": "Solar Atlas 1.0.0 on a physical Fire TV AFTDEC012E API 30. 1920x1080 map.",
+    "source_sha256": "c35cb63b57a3bb4e2d154b8978ace05a1885ee8c08624fef6b82f72208c76e22",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "5040613a04193bcf877f20e1f61b2f22389eaaf32b653ac9243d9784332accb4",
+    "source_repository": "https://github.com/jeremykenedy/solar-atlas/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/solar-atlas/releases/tag/v1.0.0",
+    "apk_sha256": "976a6c147cfb5bb1cd007c96f43973f3ee0ca9c2dfd2c1dab0b394c1f7f6b78e",
+    "apk_bytes": 2102370,
+    "state": "Signed public release verified on Fire TV."
+  },
+  "cloud-passage": {
+    "capture": "Cloud Passage 1.0.0 on a physical Fire TV AFTALMO API 28. 736x414 volume resolved to 1280x720 on a 1920x1080 display.",
+    "source_sha256": "2b2e8ae1e0b42912a90e0cf87dc496b9a2ed14364758eb2a9998119e8c8a1ccb",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "825000072d1bf650164d3970cb2c85b0698f2a8c18d87493d81592b0dea901f6",
+    "source_repository": "https://github.com/jeremykenedy/cloud-passage/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/cloud-passage/releases/tag/v1.0.0",
+    "apk_sha256": "b6e2f42b45a99dd4c2d7561b8c8a9b2816669d98d1de0f78c050a21c3a6c7fb4",
+    "apk_bytes": 3949672,
+    "state": "Signed public release verified on Fire TV."
+  },
   "orbital-console": {
     "capture": "Orbital Console 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales the 1280x720 render to 1920x1080.",
     "source_sha256": "43925d5b5c1b8d2b40fdb7bf4a53a137b7e62586c5c6c39fd7db595b2ce037ff",

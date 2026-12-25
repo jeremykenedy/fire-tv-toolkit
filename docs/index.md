@@ -23,6 +23,7 @@
 | [Troubleshooting](TROUBLESHOOTING.md) | Connection and settings problems. |
 | [Development](DEVELOPMENT.md) | Source builds, tests and releasing. |
 | [Signing installers](SIGNING.md) | Signing and notarization. |
+| [4.14.0 release](RELEASE-4.14.0.md) | Install Solar Atlas and Cloud Passage from the desktop app or CLI. |
 | [4.13.0 release](RELEASE-4.13.0.md) | Install Orbital Console and Night Gallery from the desktop app or CLI. |
 | [4.12.0 release](RELEASE-4.12.0.md) | Install every missing screensaver on one TV from the desktop app. |
 | [4.11.0 release](RELEASE-4.11.0.md) | Install Lagoon Glass, Ion Vault, Harbor Lights and Ember Bed from the desktop app or CLI. |

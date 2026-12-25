@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.14.0] - 2026-12-25
+
+### Added
+
+- Install Solar Atlas and Cloud Passage from the desktop app or CLI.
+
+See the [4.14.0 upgrade guide](docs/RELEASE-4.14.0.md).
+
 ## [4.13.0] - 2026-12-25
 
 ### Added
