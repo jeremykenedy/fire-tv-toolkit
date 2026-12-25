@@ -242,4 +242,4 @@ Physical checks confirmed a lower brightness request on API 28 and API 30 Fire T
 
 ## Updating the README grid
 
-After changing the catalog or screenshots, run `node scripts/screensaver-grid.js` from the repository root and commit the updated README.
+After changing the catalog or screenshots, run `node scripts/screensaver-grid.js` from the repository root and commit the updated README and gallery.

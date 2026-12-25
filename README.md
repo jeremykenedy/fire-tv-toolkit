@@ -5,6 +5,8 @@
 
 <p align="center">Watch live TV and manage your Fire TV with a desktop app or CLI.</p>
 
+<p align="center"><strong><a href="docs/SCREENSAVER-GALLERY.md">Screensaver gallery</a></strong> with screenshots and repository links</p>
+
 <p align="center">
     <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases"><img src="https://img.shields.io/github/downloads/jeremykenedy/fire-tv-toolkit/total" alt="Total downloads"></a>
     <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest"><img src="https://img.shields.io/github/v/release/jeremykenedy/fire-tv-toolkit" alt="Latest release"></a>
@@ -92,6 +94,8 @@ See the [feature guide](docs/FEATURES.md) for behavior and limits, or browse the
 <p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.16.0-macos-preflight.png" alt="Fire TV Toolkit 4.16.0 native macOS source UI setup and recovery checks" width="900"></a></p>
 
 ## Screensavers
+
+[View all screenshots and repositories on a separate page](docs/SCREENSAVER-GALLERY.md).
 
 Open a screenshot or name to visit the screensaver’s repository. **Install all** adds eligible missing screensavers and keeps your active choice.
 

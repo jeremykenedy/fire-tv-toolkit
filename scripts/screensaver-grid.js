@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { SCREENSAVERS } from '../src/screensaver-registry.js';
 
-export function screensaverGrid() {
+export function screensaverGrid(prefix = '') {
   const catalog = [...SCREENSAVERS].sort((a, b) => a.name.localeCompare(b.name, 'en'));
   const rows = ['<table>'];
   for (let i = 0; i < catalog.length; i += 3) {
@@ -11,11 +11,16 @@ export function screensaverGrid() {
       const image = `docs/screenshots/screensaver-${name.toLowerCase().replaceAll(' ', '-')}.jpg`;
       const label = name.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
       rows.push(`    <td align="center" width="33%"><a href="https://github.com/${repo}">` +
-        `<img src="${image}" alt="${label} preview"><br>${label}</a></td>`);
+        `<img src="${prefix}${image}" alt="${label} preview"><br>${label}</a></td>`);
     }
     rows.push('  </tr>');
   }
   return [...rows, '</table>'].join('\n');
+}
+
+export function galleryPage() {
+  return '# Screensaver repositories\n\nSelect a screenshot or name to open the repository on GitHub.\n\n' +
+    screensaverGrid('../') + '\n';
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -24,4 +29,5 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const block = /<!-- screensavers:start -->\n[\s\S]*?\n<!-- screensavers:end -->/;
   if (!block.test(text)) throw new Error('Missing screensaver grid markers');
   fs.writeFileSync(readme, text.replace(block, `<!-- screensavers:start -->\n${screensaverGrid()}\n<!-- screensavers:end -->`));
+  fs.writeFileSync(new URL('../docs/SCREENSAVER-GALLERY.md', import.meta.url), galleryPage());
 }
