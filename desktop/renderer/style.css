@@ -1691,3 +1691,5 @@ select:focus-visible {
 #apps-status.error { color: var(--warning); }
 
 #apps-list .app-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; flex-shrink: 0; }
+
+#disconnect-tv { display: block; margin-top: 10px; padding: 6px 10px; font-size: 12px; }

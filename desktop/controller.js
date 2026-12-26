@@ -631,6 +631,8 @@ export function createController({
           throw new Error('Choose a supported TV profile action.');
         let result;
         if (request.operation === 'disconnect') {
+          if (request.ip !== undefined && request.ip !== device?.ip)
+            throw new Error('The selected TV changed. Check the current TV before disconnecting.');
           device = null;
           checkedUpdates = null;
           return { ...profiles.snapshot(), disconnected: true };

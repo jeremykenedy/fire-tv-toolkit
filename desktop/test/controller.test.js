@@ -914,3 +914,28 @@ test('installed apps bind reads and launches to the selected verified TV', async
   await assert.rejects(h.controller.apps({ ip: '192.0.2.11', operation: 'details', pkg: aerial.pkg }), /TV changed/);
   assert.equal(calls.length, 3);
 });
+
+test('explicit disconnect rejects a stale TV and preserves profiles and per-TV data', async t => {
+  const h = harness(t);
+  h.api.checkAppUpdates = async () => [{ id: 'player', name: 'Player' }];
+  h.api.installAppUpdate = async () => assert.fail('No update may run after disconnect');
+  await h.controller.connect('192.0.2.10');
+  await h.controller.checkUpdates();
+  const before = h.controller.initial();
+  const directory = h.state.directory;
+  const dataFile = path.join(directory, 'test-backup.txt');
+  fs.writeFileSync(dataFile, 'saved backup');
+  await assert.rejects(h.controller.profiles({ operation: 'disconnect', ip: '192.0.2.11' }), /selected TV changed/);
+  assert.equal(h.controller.isConnected(), true);
+  const result = await h.controller.profiles({ operation: 'disconnect', ip: '192.0.2.10' });
+  assert.equal(result.disconnected, true);
+  assert.equal(h.controller.isConnected(), false);
+  assert.deepEqual(h.controller.initial(), before);
+  assert.equal(fs.readFileSync(dataFile, 'utf8'), 'saved backup');
+  assert.deepEqual(h.writes, []);
+  await assert.rejects(h.controller.refresh(), /Connect/);
+  await assert.rejects(h.controller.apps({ ip: '192.0.2.10', operation: 'list' }), /selected TV/);
+  await assert.rejects(h.controller.installCheckedUpdate('player', async () => true), /Connect/);
+  await h.controller.connect('192.0.2.10');
+  await assert.rejects(h.controller.installCheckedUpdate('player', async () => true), /Check published updates/);
+});

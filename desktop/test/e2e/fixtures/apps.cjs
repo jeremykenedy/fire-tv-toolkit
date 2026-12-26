@@ -5,17 +5,19 @@ app.whenReady().then(async () => {
   const root = path.resolve(path.dirname(process.argv[1]), '../../..');
   const { createController } = await import(path.join(root, 'controller.js'));
   const { tvApps } = await import(path.join(root, 'tv-apps.js'));
-  globalThis.appFixture = { mode: 'normal', commands: [] };
+  globalThis.appFixture = { mode: 'normal', commands: [], connects: [] };
   const api = {
     isValidIp: value => /^192\.0\.2\.(10|11)$/.test(value),
     isAdbInstalled: async () => true,
-    connect: async () => {}, isReachable: async () => true,
+    connect: async ip => { globalThis.appFixture.connects.push(ip); }, isReachable: async () => true,
     deviceInfo: async ip => ({ model: 'Fixture TV', serial: ip, android: '11' }),
     setConfigDirectory: () => {}, saveIp: () => {}, listPackages: async () => [],
     getActiveScreensaver: async () => '', isAlexaFixEnabled: async () => false,
     TIMEOUTS: [{ id: 'sleep' }, { id: 'screensaver' }], getTimeoutMs: async () => 300000,
     hasFactoryBaseline: () => true, launcherState: async () => ({ home: 'amazon' }),
     guardState: () => ({ on: false }),
+    checkAppUpdates: async () => [{ id: 'fixture-player', name: 'Fixture player', installed: '1.0.0',
+      status: 'checked', comparison: 1, published: { tag: 'v1.1.0', checkedAt: Date.now(), sha256: '0'.repeat(64) } }],
   };
   const controller = createController({
     dataDir: app.getPath('userData'), api,
@@ -36,7 +38,7 @@ app.whenReady().then(async () => {
     webPreferences: { preload: path.join(root, 'preload.cjs'), contextIsolation: true, sandbox: true } });
   const handle = (channel, work) => ipcMain.handle('toolkit:' + channel, async (_, ...args) => {
     try { return { ok: true, data: await work(...args) }; }
-    catch (error) { return { ok: false, error: error.message, connected: true }; }
+    catch (error) { return { ok: false, error: error.message, connected: controller.isConnected() }; }
   });
   handle('initial', () => ({ ...controller.initial(), gallery: [], version: 'fixture' }));
   handle('channels', () => ({ countries: [], languages: [], categories: [], catalogTotal: 0,
@@ -44,6 +46,9 @@ app.whenReady().then(async () => {
   handle('connect', ip => controller.connect(ip));
   handle('profiles', request => controller.profiles(request));
   handle('apps', request => controller.apps(request));
+  handle('refresh', () => controller.refresh());
+  handle('updates', request => request.operation === 'check-apps' ? controller.checkUpdates()
+    : controller.installCheckedUpdate(request.id, async () => true));
   await window.loadFile(path.join(root, 'renderer/index.html'));
 });
 app.on('window-all-closed', () => app.quit());

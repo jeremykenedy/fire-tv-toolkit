@@ -24,13 +24,21 @@ The connection status shows the connected TV's name and address. Switching to an
 
 The previous saved address becomes the first profile on upgrade. Successful connections remember new addresses automatically. **Remove saved TV** removes only its address entry; its installed apps, TV settings and saved restoration data stay intact. Desktop profiles are local to this app. The CLI retains its separate saved address.
 
+## Disconnect TV
+
+The bottom of the sidebar shows the connected TV. Check its name and address and choose **Disconnect TV**. The status changes to **No TV connected**. Toolkit clears the previous device’s controls, terminal output, capture preview and TV update results. Saved profiles, backups and files on disk stay in place.
+
+To resume, select the TV in **Overview** and choose **Connect**. Run the update check again before installing anything. Disconnect ends the selection inside Toolkit. Other apps can still use their own ADB sessions. To revoke debugging authorization, use the TV’s developer settings.
+
+[See the connection states](SCREENSHOTS.md#disconnect-tv)
+
 ## Preview gallery
 
 Open **Preview gallery** below **Screensavers**. You can browse all 61 scenes without connecting a TV. Search by name or turn on **Motion only** to show 24 silent Fire TV recordings. Each recording loops for eight seconds. The other 37 entries show a still image. Fireworks Bay contains bright flashes and waits for you to press Play.
 
 Choose a scene, then use **Previous** and **Next** to move through the filtered results. Press Escape or choose **Close** to stop playback. When connected, **Preview** beside a catalog entry opens the same viewer. Previewing leaves the TV and its idle settings alone.
 
-![Preview gallery on macOS](../art/screenshots/desktop-4.31.0-macos-gallery.png)
+![Preview gallery on macOS](../art/screenshots/desktop-4.32.0-macos-gallery.png)
 
 ## Installed apps
 
@@ -87,7 +95,7 @@ Connect your TV, then open Setup assistant. Choose a screensaver, a home screen 
 
 Open Guided updater to select supported apps already installed on the TV and revisit timer, Alexa, optimization or protection settings. Choices start unchanged. It downloads supported GitHub releases and verifies each APK against a published or pinned SHA-256. Apps pinned to a specific version require a toolkit update to change that version; other supported apps use their latest published release. App data is retained where Android permits. The desktop releases button opens GitHub so you can download a newer toolkit version.
 
-![Toolkit 4.31.0 guided updater on macOS](../art/screenshots/desktop-4.31.0-macos-update.png)
+![Toolkit 4.32.0 guided updater on macOS](../art/screenshots/desktop-4.32.0-macos-update.png)
 
 ## Advanced settings
 

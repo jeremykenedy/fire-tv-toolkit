@@ -11,6 +11,7 @@ let wizardIdentity = '';
 let savedProfiles = [];
 let activeProfileId = '';
 let sourceUiPlan = null;
+let renderedTv = null;
 const titles = {
   live: 'Live TV',
   overview: 'Overview',
@@ -155,6 +156,8 @@ function updateControls() {
     .forEach((button) => {
       button.disabled = busy || !state || button.dataset.unavailable === 'true';
     });
+  $('#disconnect-tv').hidden = !state;
+  $('#disconnect-tv').disabled = busy || updateBusy || !state;
   $('#connect').disabled = busy;
   $('#address').disabled = busy;
   $('#tv-profile').disabled = busy;
@@ -679,7 +682,28 @@ $('#source-ui-check').addEventListener('click', () => {
   });
 });
 
+function clearTvTools() {
+  for (const dialog of [appsDialog, fileDialog, saverDialog]) dialog.close();
+  installedApps = [];
+  appsTv = fileTv = null;
+  fileFolder = null;
+  sourceUiPlan = null;
+  wizardIdentity = '';
+  wizardStep = 0;
+  for (const id of ['apps-list', 'files-list', 'saver-fields', 'published-app-updates', 'assistant-summary'])
+    $('#' + id).replaceChildren();
+  for (const id of ['apps-tv', 'apps-count', 'apps-status', 'files-tv', 'files-path', 'files-status',
+    'saver-device', 'saver-result', 'assistant-target', 'assistant-progress']) $('#' + id).textContent = '';
+  $('#app-updates-result').textContent = 'Connect a TV and check its installed apps.';
+  $('#terminal-command').value = '';
+  $('#terminal-output').textContent = 'Command output appears here.';
+  $('#terminal-status').textContent = 'Connect a TV to run commands.';
+  clearCapture();
+}
+
 function render() {
+  if (renderedTv && renderedTv !== state?.device.ip) clearTvTools();
+  renderedTv = state?.device.ip || null;
   if (captureTv && captureTv !== state?.device.ip) clearCapture();
   document.body.classList.toggle('connected', !!state);
   $('#connection-label').textContent = state
@@ -793,6 +817,15 @@ async function selectProfile(id) {
     (id ? $('#tv-list [aria-pressed="true"]') : $('#address')).focus();
   }
 }
+
+$('#disconnect-tv').addEventListener('click', () => {
+  if (busy || updateBusy || !state) return;
+  const ip = state.device.ip;
+  run(() => bridge.profiles({ operation: 'disconnect', ip }), result => {
+    renderProfiles(result);
+    showNotice('Disconnected from ' + ip + '. Saved TVs are retained. Choose Connect to use a TV again.');
+  });
+});
 
 $('#tv-profile').addEventListener('change', () => selectProfile($('#tv-profile').value));
 $('#manual-address').addEventListener('click', () => selectProfile(''));
@@ -1584,11 +1617,12 @@ let updateBusy = false;
 async function publishedRequest(request) {
   if (updateBusy) throw new Error('Wait for the update task to finish.');
   updateBusy = true;
+  updateControls();
   try {
     const result = await bridge.updates(request);
     if (!result.ok) throw new Error(result.error);
     return result.data;
-  } finally { updateBusy = false; }
+  } finally { updateBusy = false; updateControls(); }
 }
 
 $('#check-toolkit-update').addEventListener('click', async () => {

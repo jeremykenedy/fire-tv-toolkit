@@ -462,7 +462,7 @@ export const SCREENSAVERS = [
     dreamComponent: 'com.jeremykenedy.koipond/.PondDreamService',
     repo: 'jeremykenedy/koi-pond',
     asset: 'koi-pond.apk',
-    blurb: 'Watch individual koi swim below lotus flowers and send ripples across the pond.',
+    blurb: 'In Koi Pond 1.3.0 or later, move the feeding spot in Preview with the D-pad and press Select to call the koi.',
   },
   {
     id: 'alloy-tide',

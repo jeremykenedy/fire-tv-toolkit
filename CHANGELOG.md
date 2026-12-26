@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.32.0] - 2026-12-26
+
+- Disconnect the selected TV without removing saved profiles.
+- Clear the previous TV’s tool results and keep saved files.
+- Show Koi Pond feeding controls in the preview gallery.
+
+See the [4.32.0 upgrade guide](docs/RELEASE-4.32.0.md).
+
 ## [4.31.0] - 2026-12-26
 
 - Open Android App info for one installed app on the selected TV.
