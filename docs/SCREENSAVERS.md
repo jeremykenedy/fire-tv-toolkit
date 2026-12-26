@@ -1,6 +1,6 @@
 # Screensavers
 
-[Try Koi Pond live looks](#koi-pond-live-looks)
+[Feed the koi](#feed-the-koi) | [Connect a forecast](#koi-pond-weather) | [Try Koi Pond live looks](#koi-pond-live-looks)
 
 | Id | Name | Package | Source | What it is |
 |----|------|---------|--------|------------|
@@ -254,6 +254,16 @@ Physical checks confirmed a lower brightness request on API 28 and API 30 Fire T
 ## Updating the README grid
 
 After changing the catalog or screenshots, run `node scripts/screensaver-grid.js` from the repository root and commit the updated README and gallery.
+
+## Feed the koi
+
+Update [Koi Pond to 1.3.0](https://github.com/jeremykenedy/koi-pond/releases/tag/v1.3.0) or later. In **Overview > Installed apps**, find Koi Pond and select **Open on TV**. Choose **Preview animation** on the TV. Move the feeding spot with the D-pad and press Select. A small ripple marks each move when Ripples is on. Back returns to settings. Feeding in Preview keeps your idle screensaver schedule intact.
+
+[![Koi swimming toward the feeding spot on Google TV API 34](../art/screenshots/koi-pond-1.3-feeding-api34.png)](https://github.com/jeremykenedy/koi-pond/blob/v1.3.0/docs/CONFIGURATION.md#feed-the-koi)
+
+## Koi Pond weather
+
+Install [Koi Pond 1.2.0](https://github.com/jeremykenedy/koi-pond/releases/tag/v1.2.0) or later. Choose **Overview > Installed apps**, search for Koi Pond and select **Open on TV**. Turn on **Use local weather from Fire TV UI** in Koi Pond on the TV. Then choose **Hourly Forecast > Koi Pond weather > Use this forecast** in Fire TV UI 1.175.0 or later. [View the setup and drizzle preview](https://github.com/jeremykenedy/koi-pond/blob/v1.2.0/docs/CONFIGURATION.md#local-weather).
 
 ## Koi Pond live looks
 

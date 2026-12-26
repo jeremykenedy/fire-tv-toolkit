@@ -63,3 +63,38 @@ test('reports listing, connection and launch errors without claiming success', a
   await assert.rejects(apps(ip, { operation: 'open', pkg }), /could not open/);
   await assert.rejects(apps(ip, { operation: 'remove', pkg }), /supported app action/);
 });
+
+test('app info opens only the listed app settings URI after resolving support', async () => {
+  const calls = [];
+  const apps = tvApps('fixture', async (_, args) => {
+    calls.push(args.slice(3));
+    return { stdout: args[3] === 'pm' ? 'package:' + pkg
+      : args[3] === 'cmd' ? 'com.android.tv.settings/.Main' : 'Status: ok' };
+  });
+  assert.deepEqual(await apps(ip, { operation: 'details', pkg }), { details: pkg });
+  const intent = ['-a', 'android.settings.APPLICATION_DETAILS_SETTINGS', '-d', 'package:' + pkg];
+  assert.deepEqual(calls, [
+    ['pm', 'list', 'packages', '-3', '-e'],
+    ['cmd', 'package', 'resolve-activity', '--brief', ...intent],
+    ['am', 'start', '-W', ...intent],
+  ]);
+  calls.length = 0;
+  await assert.rejects(apps(ip, { operation: 'details', pkg: 'com.other' }), /no longer enabled/);
+  assert.deepEqual(calls, [['pm', 'list', 'packages', '-3', '-e']]);
+});
+
+test('app info reports unsupported or blocked settings screens and never starts a general settings fallback', async () => {
+  for (const failure of ['unresolved', 'blocked', 'missing-status', 'throws']) {
+    const calls = [];
+    const apps = tvApps('fixture', async (_, args) => {
+      calls.push(args.slice(3));
+      if (args[3] === 'pm') return { stdout: 'package:' + pkg };
+      if (args[3] === 'cmd') return { stdout: failure === 'unresolved' ? 'No activity found' : 'com.amazon.tv.settings/.Main' };
+      if (failure === 'throws') throw new Error('Activity not found');
+      return { stdout: failure === 'blocked' ? 'Status: ok\nSecurityException: Permission Denial' : 'Starting: Intent' };
+    });
+    await assert.rejects(apps(ip, { operation: 'details', pkg }), /App info is unavailable/);
+    assert.equal(calls.length, failure === 'unresolved' ? 2 : 3);
+    assert.equal(calls.some(args => args.includes('android.settings.SETTINGS')), false);
+  }
+});

@@ -345,7 +345,12 @@ function showApps() {
     const open = element('button', 'secondary', 'Open on TV');
     open.setAttribute('aria-label', 'Open ' + item.name + ' on TV');
     open.addEventListener('click', () => appAction('open', item.pkg));
-    row.append(info, open);
+    const details = element('button', 'secondary', 'App info');
+    details.setAttribute('aria-label', 'App info for ' + item.name);
+    details.addEventListener('click', () => appAction('details', item.pkg));
+    const actions = element('div', 'app-actions');
+    actions.append(open, details);
+    row.append(info, actions);
     list.append(row);
   }
   if (!matches.length) list.append(element('p', 'muted', query
@@ -356,7 +361,9 @@ function showApps() {
 async function appAction(operation, pkg) {
   const status = $('#apps-status');
   status.classList.remove('error');
-  status.textContent = operation === 'list' ? 'Reading installed apps...' : 'Opening app on ' + appsTv + '...';
+  status.textContent = operation === 'list' ? 'Reading installed apps...'
+    : operation === 'details' ? 'Opening app info for ' + pkg + ' on ' + appsTv + '...'
+    : 'Opening app on ' + appsTv + '...';
   appsDialog.querySelectorAll('button, input').forEach(el => { el.disabled = true; });
   await run(async () => {
     const result = await bridge.apps({ ip: appsTv, operation, pkg });
@@ -370,8 +377,9 @@ async function appAction(operation, pkg) {
     if (operation === 'list') {
       installedApps = result.items;
       showApps();
-      status.textContent = 'Select Open on TV to start an app on this television.';
-    } else status.textContent = 'Opened ' + result.opened + ' on ' + appsTv + '.';
+      status.textContent = 'Choose Open on TV to start an app or App info to view its settings on this television.';
+    } else if (operation === 'details') status.textContent = 'Opened app info for ' + result.details + ' on ' + appsTv + '. Check the TV screen.';
+    else status.textContent = 'Opened ' + result.opened + ' on ' + appsTv + '.';
   });
   appsDialog.querySelectorAll('button, input').forEach(el => { el.disabled = false; });
 }

@@ -1689,3 +1689,5 @@ select:focus-visible {
 #apps footer { min-height: 62px; padding-top: 14px; padding-bottom: 14px; }
 #apps-status { margin: 0; overflow-wrap: anywhere; }
 #apps-status.error { color: var(--warning); }
+
+#apps-list .app-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; flex-shrink: 0; }

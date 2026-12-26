@@ -26,6 +26,8 @@ app.whenReady().then(async () => {
       if (mode === 'offline') throw new Error('offline');
       if (args[3] === 'pm') return { stdout: mode === 'empty' ? ''
         : 'package:com.example.player\npackage:com.jeremykenedy.koipond\npackage:com.example.service' };
+      if (args[3] === 'cmd' && args.includes('android.settings.APPLICATION_DETAILS_SETTINGS'))
+        return { stdout: mode === 'details-unsupported' ? 'No activity found' : 'com.android.tv.settings/.Main' };
       if (args[3] === 'cmd') return { stdout: args.includes('com.example.service') ? 'No activity found' : 'com.example.player/.Main' };
       return { stdout: 'Status: ok' };
     }),

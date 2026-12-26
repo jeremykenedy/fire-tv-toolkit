@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.31.0] - 2026-12-26
+
+- Open Android App info for one installed app on the selected TV.
+- Show how to feed koi with the remote and connect Koi Pond to Hourly Forecast.
+
+See the [4.31.0 upgrade guide](docs/RELEASE-4.31.0.md).
+
 ## [4.30.0] - 2026-12-26
 
 - Search installed apps and open them on the selected TV from Overview.

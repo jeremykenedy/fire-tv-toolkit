@@ -27,10 +27,17 @@ test('native installed apps follow the selected TV, filter packages and recover 
     assert.equal(await page.locator('#apps-list .file-item').count(), 1);
     assert.match(await page.locator('#apps-list').innerText(), /Koi Pond/);
     await page.locator('#apps-search').fill('player');
-    await page.locator('#apps-list button').click();
+    await page.locator('#apps-list').getByRole('button', { name: /^Open / }).click();
     await page.getByText('Opened com.example.player on 192.0.2.10.', { exact: true }).waitFor();
+    await page.getByRole('button', { name: 'App info for com.example.player', exact: true }).click();
+    await page.getByText('Opened app info for com.example.player on 192.0.2.10. Check the TV screen.', { exact: true }).waitFor();
+    await app.evaluate(() => { globalThis.appFixture.mode = 'details-unsupported'; });
+    await page.getByRole('button', { name: 'App info for com.example.player', exact: true }).click();
+    await page.locator('#apps-status.error').waitFor();
+    assert.match(await page.locator('#apps-status').innerText(), /App info is unavailable/);
+    await app.evaluate(() => { globalThis.appFixture.mode = 'normal'; });
     await page.locator('#apps-search').fill('service');
-    await page.locator('#apps-list button').click();
+    await page.locator('#apps-list').getByRole('button', { name: /^Open / }).click();
     await page.locator('#apps-status.error').waitFor();
     assert.match(await page.locator('#apps-status').innerText(), /no TV or Android launcher/);
     await page.locator('#apps-search').fill('missing');
@@ -53,10 +60,14 @@ test('native installed apps follow the selected TV, filter packages and recover 
     await page.getByText('3 of 3 apps', { exact: true }).waitFor();
     assert.match(await page.locator('#apps-tv').innerText(), /192\.0\.2\.11/);
     await page.locator('#apps-search').fill('player');
-    await page.locator('#apps-list button').click();
+    await page.locator('#apps-list').getByRole('button', { name: /^Open / }).click();
     await page.getByText('Opened com.example.player on 192.0.2.11.', { exact: true }).waitFor();
+    await page.getByRole('button', { name: 'App info for com.example.player', exact: true }).click();
+    await page.getByText('Opened app info for com.example.player on 192.0.2.11. Check the TV screen.', { exact: true }).waitFor();
     const calls = await app.evaluate(() => globalThis.appFixture.commands);
-    assert.deepEqual(calls.filter(args => args[3] === 'am').map(args => args[1]), ['192.0.2.10:5555', '192.0.2.11:5555']);
+    assert.deepEqual(calls.filter(args => args[3] === 'am').map(args => args[1]), ['192.0.2.10:5555', '192.0.2.10:5555', '192.0.2.11:5555', '192.0.2.11:5555']);
+    assert.deepEqual(calls.filter(args => args[3] === 'am' && args.includes('android.settings.APPLICATION_DETAILS_SETTINGS'))
+      .map(args => args.at(-1)), ['package:com.example.player', 'package:com.example.player']);
     assert.deepEqual(errors, []);
     await page.locator('#apps-search').fill('');
     await page.setViewportSize({ width: 760, height: 700 });
