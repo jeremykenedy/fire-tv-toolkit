@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.33.0] - 2026-12-26
+
+- Install a local standalone APK from the desktop app browser after reviewing its identity and selected TV.
+- Check Android compatibility and installed versions before installing, then verify the result.
+- Explain signature conflicts, missing splits, processor incompatibility and storage failures. Keep the app closed after installation.
+
+See the [4.33.0 upgrade guide](docs/RELEASE-4.33.0.md).
+
 ## [4.32.0] - 2026-12-26
 
 - Disconnect the selected TV without removing saved profiles.

@@ -27,6 +27,7 @@ test('native Install APK follows the selected TV and reports progress, cancel an
     assert.equal(await page.locator('#apps-close').isDisabled(), true);
     await page.getByText('Installed com.example.sample 2.0 on 192.0.2.10. Refresh to update the list.', { exact: true }).waitFor();
     assert.equal(await page.locator('#apps-refresh').isEnabled(), true);
+    if (process.env.TOOLKIT_APK_SCREENSHOT) await page.screenshot({ path: process.env.TOOLKIT_APK_SCREENSHOT.replace('.png', '-installed.png') });
     await app.evaluate(() => { globalThis.appFixture.mode = 'apk-cancel'; });
     await page.locator('#apps-install').click();
     await page.getByText('Installation canceled.', { exact: true }).waitFor();
@@ -34,6 +35,7 @@ test('native Install APK follows the selected TV and reports progress, cancel an
     await page.locator('#apps-install').click();
     await page.locator('#apps-status.error').waitFor();
     assert.match(await page.locator('#apps-status').innerText(), /different signing certificate/);
+    if (process.env.TOOLKIT_APK_SCREENSHOT) await page.screenshot({ path: process.env.TOOLKIT_APK_SCREENSHOT.replace('.png', '-conflict.png') });
     assert.equal(await page.locator('#apps-install').isEnabled(), true);
     await page.locator('#apps-close').click();
     await page.getByRole('button', { name: 'Enter another address', exact: true }).click();

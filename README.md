@@ -38,10 +38,10 @@
 
 ## Desktop App
 
-[Disconnect a TV](docs/DESKTOP.md#disconnect-tv) while keeping your saved profiles. [Find and open installed apps](docs/DESKTOP.md#installed-apps) or view their Android settings on your selected TV. Try [feeding the koi](docs/SCREENSAVERS.md#feed-the-koi) with your remote. [Transfer files](docs/DESKTOP.md#tv-files) between your computer and TV. Browse live channels, save favorites and named TVs, and manage screensavers, Home screens and TV settings. [Capture a screenshot or record a short clip](docs/DESKTOP.md#capture-tv-screen) from the connected TV. [Configure 51 screensavers](docs/DESKTOP.md#configure-a-screensaver) without leaving your computer.
+[Install a local APK](docs/DESKTOP.md#install-a-local-apk) after reviewing its app version and target TV. [Disconnect a TV](docs/DESKTOP.md#disconnect-tv) while keeping your saved profiles. [Find and open installed apps](docs/DESKTOP.md#installed-apps) or view their Android settings on your selected TV. Try [feeding the koi](docs/SCREENSAVERS.md#feed-the-koi) with your remote. [Transfer files](docs/DESKTOP.md#tv-files) between your computer and TV. Browse live channels, save favorites and named TVs, and manage screensavers, Home screens and TV settings. [Capture a screenshot or record a short clip](docs/DESKTOP.md#capture-tv-screen) from the connected TV. [Configure 51 screensavers](docs/DESKTOP.md#configure-a-screensaver) without leaving your computer.
 
 <p align="center">
-  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.32.0-macos-about.png" alt="Toolkit 4.32.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
+  <a href="https://github.com/jeremykenedy/fire-tv-toolkit/releases/latest/download/Fire-TV-Toolkit-mac-arm64.dmg"><img src="art/screenshots/desktop-4.33.0-macos-about.png" alt="Toolkit 4.33.0 native macOS desktop app. Click to download for macOS Apple silicon." width="900"></a>
 </p>
 
 | macOS | Windows | Linux |
@@ -75,6 +75,7 @@ See [TV setup](docs/SETUP.md) for ADB debugging and upgrades, or the [command re
 
 | Feature | What it does |
 |---------|--------------|
+| [Local APK installer](docs/DESKTOP.md#install-a-local-apk) | Choose a standalone Android APK, review its identity and install it on the selected TV. |
 | [Desktop live TV](docs/DESKTOP.md#watch-iptv) | Browse worldwide IPTV channels, filter sources and save favorites. |
 | [TV guide and sports](docs/IPTV.md) | Install fire-iptv or OwnTV on your TV. |
 | [Preview gallery](docs/DESKTOP.md#preview-gallery) | Browse 61 screensavers offline, including 24 with motion previews. |
@@ -92,7 +93,7 @@ See [TV setup](docs/SETUP.md) for ADB debugging and upgrades, or the [command re
 
 See the [feature guide](docs/FEATURES.md) for behavior and limits, or browse the [screenshot gallery](docs/SCREENSHOTS.md).
 
-<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.32.0-macos-preflight.png" alt="Fire TV Toolkit 4.32.0 native macOS source UI setup and recovery checks" width="900"></a></p>
+<p align="center"><a href="docs/DESKTOP.md"><img src="art/screenshots/desktop-4.33.0-macos-preflight.png" alt="Fire TV Toolkit 4.33.0 native macOS source UI setup and recovery checks" width="900"></a></p>
 
 ## Screensavers
 

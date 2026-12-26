@@ -1,0 +1,147 @@
+{
+  "version": "4.33.0",
+  "sourceBaseCommit": "6bf5fc5856d9bd2a463f482d13c4298628fdba6b",
+  "platform": "macOS arm64",
+  "runtime": {
+    "packaged": false,
+    "version": "4.33.0",
+    "electron": "44.9.3"
+  },
+  "capture": "Native source application and isolated native Electron fixtures",
+  "fixture": "Temporary profiles, reserved 192.0.2.x addresses and simulated responses. No physical TV or real user profile access. APK results in gallery are simulated.",
+  "limits": "Cobalt Dust video stayed at readyState 0 in the existing source walkthrough. Remaining setup and profile capture steps passed with its video playback assertion omitted. These captures do not establish packaged behavior or Android installer behavior.",
+  "sourceHashes": {
+    "desktop/main.js": "d2f776ba1f2a463287368bf2c31de71f9173c046d983361b0858c54cbdce310f",
+    "desktop/preload.cjs": "8de0a15ee70c3d05e012dbbefead1ceb3e66fc5b38422be593bf95bf4edc929e",
+    "desktop/controller.js": "2805edc2c0bc166e126ec0ebac4323d9ec4b48b28362733a9b55884f07e95886",
+    "desktop/apk-install.js": "d1a88c43f498c7bf56ceab3eace5c446ecaaf98d6f9173c8c84751fe4ae8ecc3",
+    "desktop/renderer/app.js": "dadff6ddd7c210abd71aaeca168ba4265381544bd618442d38c52e7243709a25",
+    "desktop/renderer/index.html": "73f0cb7cad4df095d0052e76e8ef20afe8696df572a396a70f745bc3e7e8c00d",
+    "desktop/renderer/style.css": "2624a548429e28357c9a67bbc9df3b196273dee12a7107b55205d4027d037f73",
+    "desktop/package.json": "200e42acc70f6baf316d0b39138b706e8d302ced8533bc80503dd5905d94777b",
+    "src/apk-manifest.js": "a3efa8bec1a24a9d6db29c837e920097a1889c83e9388f6ab58a946ab0177b1f",
+    "desktop/test/e2e/fixtures/apps.cjs": "5bfb6312b99a4b0b34bb692869c1ac975b916bf495a58feb01badb97471d4a00"
+  },
+  "images": [
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-about.png",
+      "bytes": 332179,
+      "sha256": "c9ca62778dfc0f6e59cbdb50713128b41b59a7fa06918b488b0c145a38239872",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-advanced.png",
+      "bytes": 189218,
+      "sha256": "434438cfbbb746cb167899d7a84402d15f017fb0b4935a1d41fab7356237d9c0",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-gallery.png",
+      "bytes": 1978346,
+      "sha256": "1579da9c5267e83db7eb1d4cd4d4cb7b5f0f61005a1f45e4409889afba35b33d",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-live.png",
+      "bytes": 203808,
+      "sha256": "9ae4d71ad0c474f5ac2f41363f6f118b94d5e042101f8b5152b6e22e371d3163",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-overview.png",
+      "bytes": 253328,
+      "sha256": "48bf6a110a74178ed03d05dd06d54bcbab97810756165e11b8820226f9faed4e",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-preflight.png",
+      "bytes": 378849,
+      "sha256": "8d1879dc914730bcb8b9e11ba762aecebc102fba20d6b91fe626f548096f76b4",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-profiles.png",
+      "bytes": 226888,
+      "sha256": "2be40160cfe554521e82514d7a9ef3d50fd8777b682dec9f929a4f48640d0216",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-published.png",
+      "bytes": 199555,
+      "sha256": "d57af136d708011f627eff49afac4789a29a44a87c34dd5cb2cd13a7ee36fc37",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-recovery.png",
+      "bytes": 365884,
+      "sha256": "2fb481c16a968098b454b3a16504d5395ab7a7bf3b123e24242c380643def1cf",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-screensavers.png",
+      "bytes": 269207,
+      "sha256": "14fa6f7a673b617fe50882c3bb04c9434a3b9d02913b09fb130d89a22300458d",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-settings.png",
+      "bytes": 241024,
+      "sha256": "31ef8b4bf6a69826cb13d3f712792ae822c105ca948dd0d2036e5aa8ec049bc2",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-setup.png",
+      "bytes": 218459,
+      "sha256": "aeacf6ce41895e669e04d163c5ecb2393b1c8a3df15273851c8a707390023a09",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-terminal.png",
+      "bytes": 174997,
+      "sha256": "51c06c1fa7d3aa73ebe19c52b48dd1c148e49cce6e6bfa12bd9001ed4f531584",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-update.png",
+      "bytes": 225795,
+      "sha256": "96ea6ba92315125fe0333b5de7b47e53f9b5c63979defb6ef33a4b19aceffc98",
+      "source": "Native macOS source app with temporary profiles and fake device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-apps.png",
+      "bytes": 242511,
+      "sha256": "50b7a96fc37613d7f2467ba94fdadaf03b67241832a5153b5467eb510621872b",
+      "source": "Native macOS Electron fixture using the actual renderer and controller with simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-connected.png",
+      "bytes": 264474,
+      "sha256": "eec602f94872a668540739e287d8221e6af5c964e4674f15a800fd94c4405a1a",
+      "source": "Native macOS Electron fixture using the actual renderer and controller with simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-disconnected.png",
+      "bytes": 228707,
+      "sha256": "591145162808d2a04a54387877408ee8902c6dd96983be2e6c1023bf84773a41",
+      "source": "Native macOS Electron fixture using the actual renderer and controller with simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-apk-installed.png",
+      "bytes": 242511,
+      "sha256": "50b7a96fc37613d7f2467ba94fdadaf03b67241832a5153b5467eb510621872b",
+      "source": "Native macOS Electron fixture using the actual renderer and controller with simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-apk-conflict.png",
+      "bytes": 237510,
+      "sha256": "b335dc6b5dbc0d55f473c876db6b9ff932b2d920b41fe28b9a25035fe4bbc177",
+      "source": "Native macOS Electron fixture using the actual renderer and controller with simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.33.0-macos-apk-compact.png",
+      "bytes": 61885,
+      "sha256": "1c24380e78017207180441dff6fcd4452a77703a5d88314d671f2fc2183c6c44",
+      "source": "Native macOS Electron fixture using the actual renderer and controller with simulated device responses"
+    }
+  ]
+}

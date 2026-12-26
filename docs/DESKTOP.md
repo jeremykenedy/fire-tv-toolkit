@@ -38,7 +38,7 @@ Open **Preview gallery** below **Screensavers**. You can browse all 61 scenes wi
 
 Choose a scene, then use **Previous** and **Next** to move through the filtered results. Press Escape or choose **Close** to stop playback. When connected, **Preview** beside a catalog entry opens the same viewer. Previewing leaves the TV and its idle settings alone.
 
-![Preview gallery on macOS](../art/screenshots/desktop-4.32.0-macos-gallery.png)
+![Preview gallery on macOS](../art/screenshots/desktop-4.33.0-macos-gallery.png)
 
 ## Installed apps
 
@@ -52,6 +52,21 @@ Connect to a TV, then choose **Overview > Installed apps**. Check the TV name an
 The list includes enabled user-installed apps. It excludes system and disabled packages. Some apps only provide a background service. If an app has no launcher screen, Toolkit explains why it cannot open it.
 
 [View the app browser](SCREENSHOTS.md#installed-apps)
+
+## Install a local APK
+
+Connect to your TV, open **Overview > Installed apps** and choose **Install APK**. Nothing installs until you choose a file and confirm the review.
+
+1. Choose one standalone `.apk` file, up to 250 MB, from the app's publisher.
+2. Review the target TV address, filename, package name, version and size in the confirmation dialog.
+3. Choose **Continue** to install or update the app. Toolkit shows progress and checks the installed version when Android finishes.
+4. Choose **Refresh** to update the app list. Use **Open on TV** separately when you want to start the app.
+
+Toolkit rejects split APKs, `.apks` archives, app bundles, incompatible Android requirements and versions already installed or older than the TV's version. It uses a temporary copy of the selected file so the review and installation use the same bytes, even if the original file changes. Android checks signature compatibility during installation. If the signer differs, keep the installed app and get an update from its publisher. Toolkit does not uninstall the app to resolve a conflict.
+
+The installer keeps the app closed. It leaves Home, screensavers, profiles and device settings in place. **Cancel** in the picker or review makes no installation request. If the TV disconnects, reconnect and review the APK again. Free up TV storage if Android reports insufficient space. Some apps need a different processor build or a complete standalone APK from their publisher.
+
+[See the installer controls](SCREENSHOTS.md#install-a-local-apk)
 
 ## TV files
 
@@ -95,7 +110,7 @@ Connect your TV, then open Setup assistant. Choose a screensaver, a home screen 
 
 Open Guided updater to select supported apps already installed on the TV and revisit timer, Alexa, optimization or protection settings. Choices start unchanged. It downloads supported GitHub releases and verifies each APK against a published or pinned SHA-256. Apps pinned to a specific version require a toolkit update to change that version; other supported apps use their latest published release. App data is retained where Android permits. The desktop releases button opens GitHub so you can download a newer toolkit version.
 
-![Toolkit 4.32.0 guided updater on macOS](../art/screenshots/desktop-4.32.0-macos-update.png)
+![Toolkit 4.33.0 guided updater on macOS](../art/screenshots/desktop-4.33.0-macos-update.png)
 
 ## Advanced settings
 

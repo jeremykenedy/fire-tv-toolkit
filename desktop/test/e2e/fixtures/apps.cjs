@@ -1,5 +1,6 @@
 const { app, BrowserWindow, ipcMain } = require('electron');
 const path = require('node:path');
+const fs = require('node:fs');
 
 app.whenReady().then(async () => {
   const root = path.resolve(path.dirname(process.argv[1]), '../../..');
@@ -50,7 +51,7 @@ app.whenReady().then(async () => {
     try { return { ok: true, data: await work(...args) }; }
     catch (error) { return { ok: false, error: error.message, connected: controller.isConnected() }; }
   });
-  handle('initial', () => ({ ...controller.initial(), gallery: [], version: 'fixture' }));
+  handle('initial', () => ({ ...controller.initial(), gallery: [], version: JSON.parse(fs.readFileSync(path.join(root, 'package.json'))).version }));
   handle('channels', () => ({ countries: [], languages: [], categories: [], catalogTotal: 0,
     streamTotal: 0, channels: [], total: 0 }));
   handle('connect', ip => controller.connect(ip));

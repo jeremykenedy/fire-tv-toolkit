@@ -23,6 +23,7 @@
 | [Troubleshooting](TROUBLESHOOTING.md) | Connection and settings problems. |
 | [Development](DEVELOPMENT.md) | Source builds, tests and releasing. |
 | [Signing installers](SIGNING.md) | Signing and notarization. |
+| [4.33.0 release](RELEASE-4.33.0.md) | Review and install a local APK on the selected TV. |
 | [4.26.0 release](RELEASE-4.26.0.md) | Install Koi Pond from the desktop app or CLI. |
 | [4.25.0 release](RELEASE-4.25.0.md) | Browse screensavers on your computer before installing them on a TV. |
 | [4.24.0 release](RELEASE-4.24.0.md) | Install Glass Cadence from the desktop app or CLI. |
