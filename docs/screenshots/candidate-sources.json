@@ -1,4 +1,15 @@
 {
+  "koi-pond": {
+    "capture": "Koi Pond 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 using the default settings. The render surface is limited to 1600 pixels on the long edge.",
+    "source_sha256": "138bd4f5e6f4ae76e701c0152cc0d0c5ac654af60af63ce894db4bde026d7c56",
+    "raw_source": "art/screenshots/preview-firetv.png",
+    "thumbnail_sha256": "bdc9ff148e4bfa7a135d54834f5ec0d41594c28b14f251d26bf0227a84fb5888",
+    "source_repository": "https://github.com/jeremykenedy/koi-pond/tree/v1.0.0",
+    "release": "https://github.com/jeremykenedy/koi-pond/releases/tag/v1.0.0",
+    "apk_sha256": "f102ec715ebd0bde649b34c2ee6a59764441fe659aaeaa6b175a30f92bb5c85c",
+    "apk_bytes": 1193311,
+    "state": "Signed public release verified on Fire TV."
+  },
   "glass-cadence": {
     "capture": "Glass Cadence 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 using the default settings. The render surface is limited to 1600 pixels on the long edge.",
     "source_sha256": "3d92642a73f0ac22d0559602717b31258fad0fa64ba5bc0e0723f212c28c704b",

@@ -417,6 +417,15 @@ export const SCREENSAVERS = [
     blurb: 'Watch waves roll across a skyline of luminous glass.',
   },
   {
+    id: 'koi-pond',
+    name: 'Koi Pond',
+    pkg: 'com.jeremykenedy.koipond',
+    dreamComponent: 'com.jeremykenedy.koipond/.PondDreamService',
+    repo: 'jeremykenedy/koi-pond',
+    asset: 'koi-pond.apk',
+    blurb: 'Watch individual koi swim below lotus flowers and send ripples across the pond.',
+  },
+  {
     id: 'alloy-tide',
     name: 'Alloy Tide',
     pkg: 'com.jeremykenedy.alloytide',

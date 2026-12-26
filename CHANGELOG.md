@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.26.0] - 2026-12-26
+
+### Added
+
+- Install Koi Pond from the desktop app or CLI.
+
+See the [4.26.0 upgrade guide](docs/RELEASE-4.26.0.md).
+
 ## [4.25.0] - 2026-12-25
 
 ### Added
