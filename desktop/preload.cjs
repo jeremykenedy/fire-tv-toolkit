@@ -4,6 +4,8 @@ contextBridge.exposeInMainWorld('toolkit', {
   initial: () => ipcRenderer.invoke('toolkit:initial'),
   connect: (ip) => ipcRenderer.invoke('toolkit:connect', ip),
   profiles: (request) => ipcRenderer.invoke('toolkit:profiles', request),
+  capture: (seconds) => ipcRenderer.invoke('toolkit:capture', seconds),
+  revealCapture: (name) => ipcRenderer.invoke('toolkit:reveal-capture', name),
   refresh: () => ipcRenderer.invoke('toolkit:refresh'),
   sourceUiPreflight: () => ipcRenderer.invoke('toolkit:source-ui-preflight'),
   updates: (request) => ipcRenderer.invoke('toolkit:updates', request),

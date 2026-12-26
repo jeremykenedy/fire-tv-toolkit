@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.27.0] - 2026-12-26
+
+- Save a screenshot or silent MP4 from the selected TV in Overview. Preview the result and open its folder.
+- Verify the connected TV identity before capture and clean up the temporary recording after transfer.
+
+See the [4.27.0 upgrade guide](docs/RELEASE-4.27.0.md).
+
 ## [4.26.0] - 2026-12-26
 
 ### Added

@@ -76,6 +76,7 @@ function navigate(view) {
   if ((view === 'activity' || view === 'terminal') && !advanced)
     view = 'advanced';
   const changed = view !== selectedView;
+  if (changed) $('#capture-preview video')?.pause();
   selectedView = view;
   const standalone = [
     'live',
@@ -165,6 +166,8 @@ function updateControls() {
     control.disabled = busy;
   });
   $('#refresh').disabled = busy || !state;
+  for (const id of ['screenshot', 'record', 'clip-length', 'reveal-capture'])
+    $('#' + id).disabled = busy || !state;
   $('#install-all-savers').disabled = busy || !state || !missingSavers();
   $('#source-ui-check').disabled = busy || !state;
   $('#advanced-toggle').disabled = busy;
@@ -432,6 +435,7 @@ $('#source-ui-check').addEventListener('click', () => {
 });
 
 function render() {
+  if (captureTv && captureTv !== state?.device.ip) clearCapture();
   document.body.classList.toggle('connected', !!state);
   $('#connection-label').textContent = state
     ? `${savedProfiles.find(profile => profile.ip === state.device.ip)?.name || state.device.model} / ${state.device.ip}`
@@ -636,6 +640,51 @@ $('#connection-form').addEventListener('submit', (event) => {
     },
   );
 });
+let captureUrl;
+let captureName;
+let captureTv;
+
+function clearCapture() {
+  $('#capture-result').hidden = true;
+  $('#capture-preview').replaceChildren();
+  if (captureUrl) URL.revokeObjectURL(captureUrl);
+  captureUrl = captureName = captureTv = null;
+  $('#capture-status').textContent = captureHint;
+}
+
+const captureHint = $('#capture-status').textContent;
+function capture(seconds) {
+  return run(async () => {
+    clearCapture();
+    captureTv = state.device.ip;
+    $('#capture-status').textContent = seconds
+      ? 'Recording ' + seconds + ' seconds on ' + captureTv + '. The preview will appear after transfer.'
+      : 'Taking a screenshot on ' + captureTv + '...';
+    const result = await bridge.capture(seconds);
+    if (!result.ok) clearCapture();
+    return result;
+  }, ({ name, bytes }) => {
+    const media = document.createElement(seconds ? 'video' : 'img');
+    if (seconds) media.controls = true;
+    else media.alt = 'Screenshot from ' + captureTv;
+    captureUrl = URL.createObjectURL(new window.Blob([bytes], {
+      type: seconds ? 'video/mp4' : 'image/png',
+    }));
+    media.src = captureUrl;
+    captureName = name;
+    $('#capture-preview').replaceChildren(media);
+    $('#capture-result').hidden = false;
+    $('#capture-status').textContent = 'Saved to Pictures / Fire TV Toolkit / ' + name;
+    if (selectedView === 'overview') $('.capture').scrollIntoView({ block: 'nearest' });
+  });
+}
+
+$('#screenshot').addEventListener('click', () => capture(0));
+$('#record').addEventListener('click', () => capture(Number($('#clip-length').value)));
+$('#reveal-capture').addEventListener('click', () =>
+  run(() => bridge.revealCapture(captureName), () => {}),
+);
+
 $('#refresh').addEventListener('click', () =>
   run(
     () => bridge.refresh(),

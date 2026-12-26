@@ -61,6 +61,7 @@ export function createController({
   dataDir,
   api = toolkit,
   onProgress = () => {},
+  capture,
   executeShell,
   onShellOutput = () => {},
 }) {
@@ -778,6 +779,18 @@ export function createController({
     },
     refresh() {
       return exclusive(readState);
+    },
+    capture(seconds) {
+      return exclusive(async () => {
+        const ip = await requireConnection();
+        const info = await api.deviceInfo(ip);
+        if (device.serial ? info.serial !== device.serial : info.model !== device.model) {
+          device = null;
+          throw new Error('The TV changed. Reconnect before capturing the screen.');
+        }
+        onProgress(seconds ? 'Recording ' + seconds + ' seconds on ' + ip : 'Taking a screenshot on ' + ip);
+        return capture(ip, seconds);
+      });
     },
     sourceUiPreflight() {
       return exclusive(async () => {

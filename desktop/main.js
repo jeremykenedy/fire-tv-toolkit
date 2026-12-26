@@ -19,6 +19,7 @@ import { SCREENSAVERS } from 'fire-tv-toolkit/src/screensaver-registry.js';
 import { createController } from './controller.js';
 import { createIptvCatalog, streamUrl } from './iptv.js';
 import { configurePlayerNetwork } from './player-network.js';
+import { captureScreen } from './tv-capture.js';
 import { runTvShell } from './tv-shell.js';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
@@ -237,8 +238,15 @@ if (!app.requestSingleInstanceLock()) {
         process.platform === 'win32' ? 'adb.exe' : 'adb',
       );
       setAdbExecutable(adbExecutable, { rememberDeviceGuard: true });
+      const captures = path.join(app.getPath('pictures'), 'Fire TV Toolkit');
+      let lastCapture;
       controller = createController({
         dataDir: app.getPath('userData'),
+        capture: async (ip, seconds) => {
+          const result = await captureScreen(adbExecutable, ip, seconds, captures);
+          lastCapture = result.name;
+          return result;
+        },
         executeShell: (ip, command, options) =>
           runTvShell(adbExecutable, ip, command, options),
         onShellOutput: (output) => {
@@ -281,6 +289,11 @@ if (!app.requestSingleInstanceLock()) {
       handle('toolkit:profiles', (request) => {
         if (updatingToolkit) throw new Error('Wait for the current task to finish.');
         return controller.profiles(request);
+      });
+      handle('toolkit:capture', (seconds) => controller.capture(seconds));
+      handle('toolkit:reveal-capture', (name) => {
+        if (!lastCapture || name !== lastCapture) throw new Error('Take a new capture first.');
+        shell.showItemInFolder(path.join(captures, lastCapture));
       });
       handle('toolkit:refresh', () => controller.refresh());
       handle('toolkit:source-ui-preflight', () => {

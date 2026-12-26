@@ -4,6 +4,18 @@ The desktop app browses the worldwide [iptv-org](https://github.com/iptv-org/ipt
 
 The Fire TV tools manage screensavers, home screens, OwnTV, Alexa wake, idle timers and protection. Connect the TV over ADB to use these controls. Guided TV changes require native confirmation, and the app reads settings back before reporting completion. Advanced shell access has a separate enable warning.
 
+## Capture TV screen
+
+Connect to the intended TV. Open **Overview** and check the model and address before capturing anything personal.
+
+- Select **Take screenshot** to save the current screen as a PNG.
+- Choose 5, 10, 15 or 30 seconds and select **Record clip** to save a silent 720p MP4. Wait for the transfer, then press Play to review it.
+- Select **Show in folder** to locate the file in your computer's Pictures folder under Fire TV Toolkit. New files have unique names. Switching TVs clears the preview and keeps your files.
+
+The TV needs ADB authorization and recording support. Protected video can appear black. Try Home if the picture is blank. Recording needs temporary space on the TV. Keep it connected until cleanup finishes. If cleanup fails, the error identifies the temporary file. The app sends no captures to a server.
+
+[See the capture controls](SCREENSHOTS.md#capture-tv-screen).
+
 ## Saved TVs
 
 Open a TV tools page and choose **Manage TVs** to save a name and IPv4 address for each TV. Use **TV to edit** to add another TV, rename one or update its address. **Overview** shows every saved TV by name and IP address. Select a TV and choose **Connect** to read its settings. The label changes from **Selected** to **Connected** after a successful connection. For a temporary address, choose **Enter another address**. Other TV tools keep the **Saved TV** menu. Selecting or saving an address does not contact or wake the TV.
@@ -18,7 +30,7 @@ Open **Preview gallery** below **Screensavers**. You can browse all 61 scenes wi
 
 Choose a scene, then use **Previous** and **Next** to move through the filtered results. Press Escape or choose **Close** to stop playback. When connected, **Preview** beside a catalog entry opens the same viewer. Previewing leaves the TV and its idle settings alone.
 
-![Preview gallery on macOS](../art/screenshots/desktop-4.26.0-macos-gallery.png)
+![Preview gallery on macOS](../art/screenshots/desktop-4.27.0-macos-gallery.png)
 
 ## Install all screensavers
 
@@ -38,7 +50,7 @@ Connect your TV, then open Setup assistant. Choose a screensaver, a home screen 
 
 Open Guided updater to select supported apps already installed on the TV and revisit timer, Alexa, optimization or protection settings. Choices start unchanged. It downloads supported GitHub releases and verifies each APK against a published or pinned SHA-256. Apps pinned to a specific version require a toolkit update to change that version; other supported apps use their latest published release. App data is retained where Android permits. The desktop releases button opens GitHub so you can download a newer toolkit version.
 
-![Toolkit 4.26.0 guided updater on macOS](../art/screenshots/desktop-4.26.0-macos-update.png)
+![Toolkit 4.27.0 guided updater on macOS](../art/screenshots/desktop-4.27.0-macos-update.png)
 
 ## Advanced settings
 

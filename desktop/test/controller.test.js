@@ -85,6 +85,7 @@ function harness(t) {
     dataDir,
     api,
     onProgress: (text) => progress.push(text),
+    capture: (...args) => api.capture(...args),
     executeShell: (...args) => api.executeShell(...args),
   });
   return { controller, api, state, writes, progress, dataDir, baselines };
@@ -836,4 +837,15 @@ test('Install all skips installed screensavers and retries only unfinished insta
   assert.ok(result.state.screensavers.find((entry) => entry.id === aerial.id).active);
   await install(() => assert.fail('No installs left to confirm'));
   assert.deepEqual(h.writes, [first.pkg, second.pkg, second.pkg]);
+});
+
+test('only capture from the connected TV while its identity matches', async t => {
+  const { controller, api } = harness(t);
+  api.capture = async (ip, seconds) => ({ ip, seconds });
+  await assert.rejects(controller.capture(0), /Connect/);
+  await controller.connect('192.168.1.9');
+  assert.deepEqual(await controller.capture(5), { ip: '192.168.1.9', seconds: 5 });
+  api.deviceInfo = async () => ({ serial: 'another TV' });
+  await assert.rejects(controller.capture(0), /changed/);
+  assert.equal(controller.isConnected(), false);
 });

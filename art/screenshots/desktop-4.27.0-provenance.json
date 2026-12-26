@@ -1,0 +1,107 @@
+{
+  "version": "4.27.0",
+  "sourceBaseCommit": "5525058a65cf942c5da9be399d8b2dec23180385",
+  "platform": "macOS arm64",
+  "runtime": {
+    "packaged": true,
+    "version": "4.27.0",
+    "electron": "44.9.3"
+  },
+  "capture": "Actual packaged native Electron application",
+  "command": "TOOLKIT_SOURCE_UI_PACKAGED=1 TOOLKIT_SOURCE_UI_CAPTURE_ALL=1 node --test test/e2e/source-ui.test.js",
+  "fixture": "Temporary app data, reserved 192.0.2.x addresses, fake ADB, no physical TV or APK installation; LTvLauncher choice retained",
+  "sourceHashes": {
+    "desktop/controller.js": "a316967cba429436594e459d258598b4d837719238770cee3591109a296b947d",
+    "desktop/main.js": "9ba2c397eeafab47a6ecae0e531eba2a2c98d07d6d187f2725dee41430810d21",
+    "desktop/preload.cjs": "509e2e78f0af0ae78c1ca67aeeeb955bd4b38dd46478446f0fec5024877ae7e4",
+    "desktop/renderer/app.js": "c15eb2a503ab7e4b2f3be8d1dfb679e9fb04ee8fd2b0f41c25b21c57aa7f4467",
+    "desktop/renderer/index.html": "0dbc942481a046dd12276fd31966179ccf7af5dcdc73c7f668f57aa746ed2489",
+    "desktop/renderer/style.css": "f1d5939f7b9fd2db052a727e4a664ac5e3dbec46a06a3d1c90467ef3630215a2",
+    "desktop/package.json": "8cb18864e877207a223cdc27fefe302e89b8a8945d234dc7b2aba452335727db",
+    "src/independent-ui-setup.js": "88a94a9acae2229bab6e6d27db0bc32021ef8767bd8fdc3b817a864df518b270",
+    "src/apk-manifest.js": "84070557b44c9010b98bcd8b9b54f8006b58c8416e1574dc311054686c1e75a3",
+    "src/apply/launcher.js": "2b31943bbfc786e77c700a463c4833432fbded7dc253b33cfd358283a408e1f1",
+    "src/apk-signature.js": "923cc905b9bbb4ecbc6d382e3dd5b3b11b014f25b5c6d3346f86faf2e61413e1",
+    "src/screensaver-registry.js": "0ce2f329f6acf21002d54f9b8ca0977848b2d8781e1bbff9e67490cb037f066b",
+    "desktop/tv-capture.js": "1d1fd50bd146941a435d57ef0e970a18bdb2e1bd6d259b1e2b90f90e6896996a"
+  },
+  "packagedAsarSha256": "4ccef3f942cac0e8a0550cfdad6bde7c63745253558d1d2acb445b5efcf1eb8a",
+  "images": [
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-about.png",
+      "sha256": "002a6396628bd625c7163978caf817c2224ab359b0d77ac0693a1170a4449999",
+      "bytes": 327465
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-advanced.png",
+      "sha256": "4bf2f4a7d17313a5fb35f06d4844241d94f4671fc7337b1e706e8f0233af4afd",
+      "bytes": 185987
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-live.png",
+      "sha256": "4c6a0c3c2eb60ec3d30a201b3542fbba9b3ae802c6a042d0f5cd4a9212dabbcf",
+      "bytes": 204414
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-overview.png",
+      "sha256": "18ca9fd4e2211ff6e7912efe641480f35b3b34ebe518ceae91c57eb6c8d1bebf",
+      "bytes": 247428
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-preflight.png",
+      "sha256": "9eab1cc822977854189ee5185b3053dbf5147416a6e52aff4efcd2d6898a804b",
+      "bytes": 376908
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-profiles.png",
+      "sha256": "86810092ad3e8fc49bae4639dea1acd1b56511803c35fb2c7e06b4e64920997e",
+      "bytes": 224422
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-published.png",
+      "sha256": "7d0342e74445b87d7bf97832668ae12636656865a3a48068de76339a96f4ef2f",
+      "bytes": 192438
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-recovery.png",
+      "sha256": "3d0a1f81dae22cdae7580dac907ffc6ee13d6b2baa572e8f0483d2b85e0ab981",
+      "bytes": 364098
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-screensavers.png",
+      "sha256": "3c341c3eea761182bb896f978420571017a9ae5fd17e243b70938933bf12c57d",
+      "bytes": 267387
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-settings.png",
+      "sha256": "8141a7375b69cd555e71b055a4f38eb807081b9e528148e15dbbe9c7a19b69dc",
+      "bytes": 239116
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-setup.png",
+      "sha256": "de1e7c33c3514c6d8b54124097c7da335e89c390932dd91cc5093ff223f2c260",
+      "bytes": 216894
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-terminal.png",
+      "sha256": "13e7a7613c4d099657bf5869f5c06a6ecc62d79a39a1409a433907eb572776f0",
+      "bytes": 169742
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-update.png",
+      "sha256": "cd9e27bcbd612ef8104b46b41c52900f37f4a179f8540bb9e1f2f0de1aaeb8ab",
+      "bytes": 224193
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-gallery.png",
+      "sha256": "e58b35e71e5ffa0ea202c17ef4e3fbd51112125e20be74e35a2bf42043ce1a7b",
+      "bytes": 1976544
+    },
+    {
+      "file": "art/screenshots/desktop-4.27.0-macos-capture.png",
+      "sha256": "47a4abfdb5def39f287d66496c34746546ba5df18927f612589c9ba2d5b4cbfa",
+      "bytes": 1262679,
+      "source": "Overview detail with a live Fire TV screenshot of Grand Hearth"
+    }
+  ]
+}

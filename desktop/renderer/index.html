@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src http: https:; media-src 'self' http: https: blob:; base-uri 'none'; form-action 'none'"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src http: https:; media-src 'self' http: https: blob:; base-uri 'none'; form-action 'none'"
     />
     <title>Fire TV Toolkit</title>
     <link rel="stylesheet" href="style.css" />
@@ -332,6 +332,25 @@
               <button data-navigate="update" class="secondary">
                 Update TV apps
               </button>
+            </section>
+            <section class="capture" aria-labelledby="capture-title">
+              <div class="capture-actions">
+                <h3 id="capture-title">Capture TV screen</h3>
+                <button id="screenshot">Take screenshot</button>
+                <label for="clip-length">Clip length</label>
+                <select id="clip-length">
+                  <option value="5">5 seconds</option>
+                  <option value="10" selected>10 seconds</option>
+                  <option value="15">15 seconds</option>
+                  <option value="30">30 seconds</option>
+                </select>
+                <button class="secondary" id="record">Record clip</button>
+              </div>
+              <p class="muted" id="capture-status" role="status">Save a PNG or silent MP4 in Pictures / Fire TV Toolkit. Protected video may appear black.</p>
+              <div id="capture-result" hidden>
+                <div id="capture-preview"></div>
+                <button id="reveal-capture" class="secondary">Show in folder</button>
+              </div>
             </section>
             <section class="utility-panel">
               <h3>Your screensaver</h3>

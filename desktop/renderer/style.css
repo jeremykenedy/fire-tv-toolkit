@@ -1516,3 +1516,43 @@ select:focus-visible {
   gap: 16px;
   margin-top: 20px;
 }
+
+.capture {
+  grid-column: 1 / -1;
+  padding: 6px 0 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.capture-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.capture-actions h3 {
+  margin-right: auto;
+}
+
+.capture-actions select {
+  width: auto;
+}
+
+.capture-actions label {
+  margin-left: 12px;
+  color: var(--muted);
+}
+
+#capture-status {
+  margin: 10px 0 0;
+  overflow-wrap: anywhere;
+}
+
+#capture-preview :is(img, video) {
+  display: block;
+  width: min(100%, 680px);
+  max-height: 42vh;
+  object-fit: contain;
+  object-position: left;
+  margin: 14px 0;
+}
