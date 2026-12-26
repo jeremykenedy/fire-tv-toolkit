@@ -19,6 +19,7 @@ import { SCREENSAVERS } from 'fire-tv-toolkit/src/screensaver-registry.js';
 import { createController } from './controller.js';
 import { createIptvCatalog, streamUrl } from './iptv.js';
 import { configurePlayerNetwork } from './player-network.js';
+import { saverSettings } from './saver-settings.js';
 import { captureScreen } from './tv-capture.js';
 import { runTvShell } from './tv-shell.js';
 
@@ -242,6 +243,7 @@ if (!app.requestSingleInstanceLock()) {
       let lastCapture;
       controller = createController({
         dataDir: app.getPath('userData'),
+        saverControls: saverSettings(adbExecutable),
         capture: async (ip, seconds) => {
           const result = await captureScreen(adbExecutable, ip, seconds, captures);
           lastCapture = result.name;
@@ -290,6 +292,9 @@ if (!app.requestSingleInstanceLock()) {
         if (updatingToolkit) throw new Error('Wait for the current task to finish.');
         return controller.profiles(request);
       });
+      handle('toolkit:saver-options', request =>
+        controller.saverOptions(request, confirmChanges),
+      );
       handle('toolkit:capture', (seconds) => controller.capture(seconds));
       handle('toolkit:reveal-capture', (name) => {
         if (!lastCapture || name !== lastCapture) throw new Error('Take a new capture first.');

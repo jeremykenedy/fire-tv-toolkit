@@ -1556,3 +1556,67 @@ select:focus-visible {
   object-position: left;
   margin: 14px 0;
 }
+
+#saver-options {
+  width: min(710px, 94vw);
+  padding: 0;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+#saver-options::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+
+#saver-options header {
+  margin-bottom: 0;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 20px 24px;
+}
+
+#saver-image {
+  width: 130px;
+  aspect-ratio: 16 / 9;
+  border-radius: 5px;
+}
+
+#saver-close {
+  margin-left: auto;
+}
+
+#saver-fields {
+  scroll-padding-block: 10px;
+  max-height: calc(85vh - 190px);
+  overflow-y: auto;
+  padding: 0 24px;
+  background: var(--base);
+}
+
+.saver-field {
+  display: grid;
+  grid-template-columns: 1fr minmax(165px, 35%) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.saver-field select {
+  width: 100%;
+}
+
+#saver-result {
+  margin: 0;
+  padding: 16px 24px;
+  color: var(--focus);
+}
+
+#saver-list .actions {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: 62%;
+}

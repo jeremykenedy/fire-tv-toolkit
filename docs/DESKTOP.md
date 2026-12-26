@@ -30,7 +30,19 @@ Open **Preview gallery** below **Screensavers**. You can browse all 61 scenes wi
 
 Choose a scene, then use **Previous** and **Next** to move through the filtered results. Press Escape or choose **Close** to stop playback. When connected, **Preview** beside a catalog entry opens the same viewer. Previewing leaves the TV and its idle settings alone.
 
-![Preview gallery on macOS](../art/screenshots/desktop-4.27.0-macos-gallery.png)
+![Preview gallery on macOS](../art/screenshots/desktop-4.28.0-macos-gallery.png)
+
+## Configure a screensaver
+
+Connect to a TV, open **Screensavers**, find an installed scene such as Koi Pond and choose **Configure**. Check the TV shown beside the preview. The controls and their current values come from that installation.
+
+1. Choose a setting. For example, change **Sky** from **Local time** to **Night**.
+2. Select **Apply** beside that setting. Review the TV address, setting and change in the confirmation window. Cancel leaves the saved value alone.
+3. After Toolkit verifies the saved value, choose **Done**. The TV uses the change the next time the screensaver starts. To undo it, apply the previous value.
+
+If **Randomize all** is on, switch it off to use individual choices. **Preview** shows the catalog sample. Configure leaves the active screensaver and sleep timers alone. If a setting changed elsewhere, reopen Configure to load the current choices.
+
+51 of the 61 catalog entries support this control panel. Older builds may need an update. [See Koi Pond controls](SCREENSHOTS.md#screensaver-settings).
 
 ## Install all screensavers
 
@@ -50,7 +62,7 @@ Connect your TV, then open Setup assistant. Choose a screensaver, a home screen 
 
 Open Guided updater to select supported apps already installed on the TV and revisit timer, Alexa, optimization or protection settings. Choices start unchanged. It downloads supported GitHub releases and verifies each APK against a published or pinned SHA-256. Apps pinned to a specific version require a toolkit update to change that version; other supported apps use their latest published release. App data is retained where Android permits. The desktop releases button opens GitHub so you can download a newer toolkit version.
 
-![Toolkit 4.27.0 guided updater on macOS](../art/screenshots/desktop-4.27.0-macos-update.png)
+![Toolkit 4.28.0 guided updater on macOS](../art/screenshots/desktop-4.28.0-macos-update.png)
 
 ## Advanced settings
 

@@ -327,6 +327,84 @@ function missingSavers() {
   return state.screensavers.filter((entry) => entry.downloadable && !entry.installed).length;
 }
 
+const saverDialog = $('#saver-options');
+const saverHint = 'Changes apply when the screensaver next starts.';
+
+function optionName(value) {
+  if (value === 'true') return 'On';
+  if (value === 'false') return 'Off';
+  return value.charAt(0).toUpperCase() + value.slice(1).replaceAll('_', ' ');
+}
+
+function renderOptions(entry, options) {
+  const fields = $('#saver-fields');
+  const info = $('#saver-result');
+  const randomized = () => options.some(item => item.key === 'randomize_all' && item.value === 'true');
+  info.textContent = randomized() ? 'Randomize all is on. Turn it off to use your individual choices.' : saverHint;
+  fields.replaceChildren();
+  for (const option of options) {
+    const row = element('div', 'saver-field');
+    const label = element('label', '', option.title);
+    const select = element('select');
+    select.id = 'saver-' + option.key;
+    label.htmlFor = select.id;
+    for (const value of option.choices) {
+      const item = element('option', '', optionName(value));
+      item.value = value;
+      select.append(item);
+    }
+    select.value = option.value;
+    const save = element('button', '', 'Apply');
+    save.disabled = true;
+    save.setAttribute('aria-label', 'Apply ' + option.title);
+    select.addEventListener('change', () => {
+      save.disabled = select.value === option.value;
+    });
+    save.addEventListener('click', async () => {
+      fields.inert = true;
+      $('#saver-close').disabled = true;
+      info.textContent = 'Checking the current value on your TV...';
+      await run(() => bridge.saverOptions({
+        operation: 'set', id: entry.id, key: option.key,
+        previous: option.value, value: select.value,
+      }), result => {
+        if (result.cancelled) {
+          info.textContent = 'Cancelled. Nothing changed on the TV.';
+          return;
+        }
+        option.value = select.value;
+        save.disabled = true;
+        info.textContent = option.title + ' saved. ' +
+          (randomized()
+            ? 'Turn off Randomize all to use your individual choices.' : saverHint);
+      });
+      fields.inert = false;
+      $('#saver-close').disabled = false;
+      if (!$('#notice').hidden) info.textContent = $('#notice').textContent;
+      if (!state) saverDialog.close();
+      else select.focus();
+    });
+    row.append(label, select, save);
+    fields.append(row);
+  }
+}
+
+function configureSaver(entry) {
+  return run(() => bridge.saverOptions({ operation: 'read', id: entry.id }), result => {
+    $('#saver-image').src = 'previews/' + entry.id + '.jpg';
+    $('#saver-options-title').textContent = entry.name;
+    $('#saver-device').textContent = $('#connection-label').textContent;
+    renderOptions(entry, result.options);
+    saverDialog.showModal();
+    $('#saver-fields').scrollTop = 0;
+  });
+}
+
+$('#saver-close').addEventListener('click', () => saverDialog.close());
+saverDialog.addEventListener('cancel', event => {
+  if (busy) event.preventDefault();
+});
+
 function renderSavers() {
   if (!state) return;
   const missing = missingSavers();
@@ -351,6 +429,11 @@ function renderSavers() {
       actions.append(button);
     }
     if (entry.installed) {
+      if (entry.configurable) {
+        const configure = element('button', 'secondary', 'Configure');
+        configure.addEventListener('click', () => configureSaver(entry));
+        actions.append(configure);
+      }
       if (!entry.active)
         actions.append(taskButton('Use', 'activate-screensaver', entry.id));
       if (entry.downloadable) {

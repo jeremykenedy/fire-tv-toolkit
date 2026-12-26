@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.28.0] - 2026-12-26
+
+- Configure 51 compatible screensavers from the desktop app, including 20 Koi Pond controls and Randomize all.
+- Review each change, detect stale settings and read back the saved value on the selected TV.
+
+See the [4.28.0 upgrade guide](docs/RELEASE-4.28.0.md).
+
 ## [4.27.0] - 2026-12-26
 
 - Save a screenshot or silent MP4 from the selected TV in Overview. Preview the result and open its folder.

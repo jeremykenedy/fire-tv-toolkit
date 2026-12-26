@@ -62,6 +62,7 @@ export function createController({
   api = toolkit,
   onProgress = () => {},
   capture,
+  saverControls,
   executeShell,
   onShellOutput = () => {},
 }) {
@@ -101,6 +102,16 @@ export function createController({
     return device.ip;
   }
 
+  async function verifiedTv() {
+    const ip = await requireConnection();
+    const info = await api.deviceInfo(ip);
+    if (device.serial ? info.serial !== device.serial : info.model !== device.model) {
+      device = null;
+      throw new Error('The TV changed. Reconnect and check the selected TV.');
+    }
+    return ip;
+  }
+
   async function readState() {
     const ip = await requireConnection();
     const [installed, active, alexaEnabled, sleepMs, screensaverMs, launcher] =
@@ -132,6 +143,7 @@ export function createController({
       screensavers: savers.map((entry) => ({
         id: entry.id,
         name: entry.name,
+        configurable: entry.configurable === true,
         description: entry.blurb || '',
         installed: installed.includes(entry.pkg),
         active: sameComponent(entry.dreamComponent, active),
@@ -780,14 +792,38 @@ export function createController({
     refresh() {
       return exclusive(readState);
     },
+    saverOptions(request, confirm) {
+      return exclusive(async () => {
+        const entry = SCREENSAVERS.find(item => item.id === request?.id && item.configurable);
+        if (!entry) throw new Error('Choose a supported screensaver.');
+        const ip = await verifiedTv();
+        const read = () => saverControls.read(ip, entry.pkg);
+        const options = await read();
+        if (request.operation === 'read') return { options };
+        const { key, value, previous } = request;
+        const option = options.find(item => item.key === key);
+        if (request.operation !== 'set' || !option || !option.choices.includes(value))
+          throw new Error('Choose a listed setting and value.');
+        if (option.value !== previous) throw new Error('This setting changed on the TV. Reopen Configure.');
+        if (value === previous) return { options };
+        const accepted = await confirm({
+          ip, title: 'Change ' + entry.name + ' settings?',
+          detail: option.title + ': ' + previous + ' to ' + value + '. This applies the next time the screensaver starts.',
+        });
+        if (!accepted) return { cancelled: true };
+        await verifiedTv();
+        const latest = (await read()).find(item => item.key === key);
+        if (latest?.value !== previous) throw new Error('This setting changed on the TV. Reopen Configure.');
+        await saverControls.write(ip, entry.pkg, latest, value);
+        const updated = await read();
+        if (updated.find(item => item.key === key)?.value !== value)
+          throw new Error('The TV did not save this setting. Reopen Configure to check it.');
+        return { options: updated };
+      });
+    },
     capture(seconds) {
       return exclusive(async () => {
-        const ip = await requireConnection();
-        const info = await api.deviceInfo(ip);
-        if (device.serial ? info.serial !== device.serial : info.model !== device.model) {
-          device = null;
-          throw new Error('The TV changed. Reconnect before capturing the screen.');
-        }
+        const ip = await verifiedTv();
         onProgress(seconds ? 'Recording ' + seconds + ' seconds on ' + ip : 'Taking a screenshot on ' + ip);
         return capture(ip, seconds);
       });

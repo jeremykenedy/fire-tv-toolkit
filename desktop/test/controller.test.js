@@ -849,3 +849,30 @@ test('only capture from the connected TV while its identity matches', async t =>
   await assert.rejects(controller.capture(0), /changed/);
   assert.equal(controller.isConnected(), false);
 });
+
+test('confirm a saver change, reject stale values and verify the saved option', async t => {
+  const { api, dataDir } = harness(t);
+  let value = 'night';
+  const writes = [];
+  const controls = {
+    read: async () => [{ key:'sky', title:'Sky', value, choices:['local time','sun','night'] }],
+    write: async (ip, pkg, option, next) => {
+      writes.push([ip, pkg, option.key, next]);
+      value = next;
+    },
+  };
+  const controller = createController({ api, dataDir, saverControls: controls });
+  await controller.connect('192.0.2.10');
+  const request = { id:'koi-pond', operation:'set', key:'sky', previous:'night', value:'local time' };
+  await assert.rejects(controller.saverOptions({ ...request, id:'unknown' }, assert.fail), /supported/);
+  await assert.rejects(controller.saverOptions({ ...request, value:'custom' }, assert.fail), /listed/);
+  assert((await controller.saverOptions(request, () => false)).cancelled);
+  await assert.rejects(controller.saverOptions(request, () => { value = 'sun'; return true; }), /changed/);
+  assert.deepEqual(writes, []);
+  request.previous = 'sun';
+  const result = await controller.saverOptions(request, () => true);
+  assert.equal(result.options[0].value, 'local time');
+  assert.deepEqual(writes, [['192.0.2.10','com.jeremykenedy.koipond','sky','local time']]);
+  controls.write = async () => {};
+  await assert.rejects(controller.saverOptions({ ...request, previous:value, value:'sun' }, () => true), /did not save/);
+});
