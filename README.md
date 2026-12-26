@@ -98,6 +98,8 @@ See the [feature guide](docs/FEATURES.md) for behavior and limits, or browse the
 
 [View all screenshots and repositories on a separate page](docs/SCREENSAVER-GALLERY.md).
 
+[Try the six live Koi Pond looks](docs/SCREENSAVERS.md#koi-pond-live-looks) on your TV or [adjust individual settings](docs/DESKTOP.md#configure-a-screensaver) from your computer.
+
 Open a screenshot or name to visit the screensaver’s repository. **Install all** adds eligible missing screensavers and keeps your active choice.
 
 <!-- screensavers:start -->

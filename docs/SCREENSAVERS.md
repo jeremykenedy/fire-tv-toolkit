@@ -1,5 +1,7 @@
 # Screensavers
 
+[Try Koi Pond live looks](#koi-pond-live-looks)
+
 | Id | Name | Package | Source | What it is |
 |----|------|---------|--------|------------|
 | `black-screen-dream` | Black Screen Dream | `com.jeremykenedy.blackscreendream` | [jeremykenedy/black-screen-dream](https://github.com/jeremykenedy/black-screen-dream) | Plain black screen without a clock, imagery or animation |
@@ -252,3 +254,12 @@ Physical checks confirmed a lower brightness request on API 28 and API 30 Fire T
 ## Updating the README grid
 
 After changing the catalog or screenshots, run `node scripts/screensaver-grid.js` from the repository root and commit the updated README and gallery.
+
+## Koi Pond live looks
+
+1. Connect to the intended TV. Install **Koi Pond** from **Screensavers**. For an existing installation, use [Check for updates](UPDATES.md) to get [Koi Pond 1.1.0](https://github.com/jeremykenedy/koi-pond/releases/tag/v1.1.0) or later. **Install all** skips installed apps.
+2. On the TV, open Koi Pond and choose **Browse six live looks**. Use Left or Right to compare scenes in motion. Back cancels. If the controls disappear, press Select to bring them back.
+3. Press Select and confirm **Use look** to save the scene and turn off Randomize all. **Undo last look > Restore** restores the previous settings, replacing any edits made since.
+4. Reopen [Configure](DESKTOP.md#configure-a-screensaver) in Toolkit to reload the TV’s 21 settings and adjust individual options. The desktop **Preview** shows a catalog sample. The live preview runs on the TV.
+
+[![Maple rain in the live Koi Pond gallery on Fire TV](../art/screenshots/koi-pond-1.1-maple-firetv.png)](https://github.com/jeremykenedy/koi-pond/blob/v1.1.0/docs/CONFIGURATION.md#live-looks)
