@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.30.0] - 2026-12-26
+
+- Search installed apps and open them on the selected TV from Overview.
+- Recheck the TV and app before launch. Explain when an app has no launcher screen.
+
+See the [4.30.0 upgrade guide](docs/RELEASE-4.30.0.md).
+
 ## [4.29.0] - 2026-12-26
 
 - Browse shared media folders and send or save a file from Overview.

@@ -30,7 +30,19 @@ Open **Preview gallery** below **Screensavers**. You can browse all 61 scenes wi
 
 Choose a scene, then use **Previous** and **Next** to move through the filtered results. Press Escape or choose **Close** to stop playback. When connected, **Preview** beside a catalog entry opens the same viewer. Previewing leaves the TV and its idle settings alone.
 
-![Preview gallery on macOS](../art/screenshots/desktop-4.29.0-macos-gallery.png)
+![Preview gallery on macOS](../art/screenshots/desktop-4.30.0-macos-gallery.png)
+
+## Installed apps
+
+Connect to a TV, then choose **Overview > Installed apps**. Check the TV name and address above the search box before opening an app.
+
+1. Search by package name or by the name of an app in the Toolkit catalog. Other apps appear under their package names.
+2. Choose **Open on TV** to bring the app to the foreground. This can interrupt playback.
+3. Choose **Refresh** after installing or disabling an app. If the connection changes, reconnect to the intended TV and reopen the list.
+
+The list includes enabled user-installed apps. It excludes system and disabled packages. Some apps only provide a background service. If an app has no launcher screen, Toolkit explains why it cannot open it.
+
+[View the app browser](SCREENSHOTS.md#installed-apps)
 
 ## TV files
 
@@ -74,7 +86,7 @@ Connect your TV, then open Setup assistant. Choose a screensaver, a home screen 
 
 Open Guided updater to select supported apps already installed on the TV and revisit timer, Alexa, optimization or protection settings. Choices start unchanged. It downloads supported GitHub releases and verifies each APK against a published or pinned SHA-256. Apps pinned to a specific version require a toolkit update to change that version; other supported apps use their latest published release. App data is retained where Android permits. The desktop releases button opens GitHub so you can download a newer toolkit version.
 
-![Toolkit 4.29.0 guided updater on macOS](../art/screenshots/desktop-4.29.0-macos-update.png)
+![Toolkit 4.30.0 guided updater on macOS](../art/screenshots/desktop-4.30.0-macos-update.png)
 
 ## Advanced settings
 

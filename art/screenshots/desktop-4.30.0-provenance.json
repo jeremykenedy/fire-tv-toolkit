@@ -1,0 +1,110 @@
+{
+  "version": "4.30.0",
+  "sourceBaseCommit": "14210a15320dc281c842cd5d6787803119a41f13",
+  "platform": "macOS arm64",
+  "runtime": {
+    "packaged": true,
+    "version": "4.30.0",
+    "electron": "44.9.3"
+  },
+  "capture": "Actual packaged native Electron application",
+  "command": "TOOLKIT_SOURCE_UI_PACKAGED=1 TOOLKIT_SOURCE_UI_CAPTURE_ALL=1 node --test test/e2e/source-ui.test.js",
+  "fixture": "Temporary app data, reserved 192.0.2.x addresses, fake ADB, no physical TV or APK installation; LTvLauncher choice retained",
+  "sourceHashes": {
+    "desktop/controller.js": "636531f8fb4e055fae9872130b8635d1753a5213b4bb89c6b0ae095602724f42",
+    "desktop/main.js": "b1d471ab30fbc8369c3942fa3ff243567d7ff25e5ae9d2ec849c9823932b1053",
+    "desktop/preload.cjs": "3c914701870be27e81462f43a24b9c8710782cf9634a11eb47915c69caa471b0",
+    "desktop/renderer/app.js": "7754e809314f4aad8cffc6d98e7490606e7fa41e95a3e6153ceff3c16002d988",
+    "desktop/renderer/index.html": "a515056a51984394d20bc59bbfa1805ce388ec23427f2720573c216e10319c81",
+    "desktop/renderer/style.css": "d29a71d435a87b6bbcd271d92f967762592af73ffaefdc04dd98de52a4e789c4",
+    "desktop/package.json": "9cc4adbadc61b34a7563efaa5f5db1e8761eb7c8c8681ffe52f7a0f053220be6",
+    "src/independent-ui-setup.js": "88a94a9acae2229bab6e6d27db0bc32021ef8767bd8fdc3b817a864df518b270",
+    "src/apk-manifest.js": "84070557b44c9010b98bcd8b9b54f8006b58c8416e1574dc311054686c1e75a3",
+    "src/apply/launcher.js": "2b31943bbfc786e77c700a463c4833432fbded7dc253b33cfd358283a408e1f1",
+    "src/apk-signature.js": "923cc905b9bbb4ecbc6d382e3dd5b3b11b014f25b5c6d3346f86faf2e61413e1",
+    "src/screensaver-registry.js": "4619f2c42e6b24765483595be23a34a91c9a8f5c4bd9e4605fab527ae9e54c1a",
+    "desktop/tv-capture.js": "1d1fd50bd146941a435d57ef0e970a18bdb2e1bd6d259b1e2b90f90e6896996a",
+    "desktop/saver-settings.js": "72164180439ee67e63cc9fe2d6822c02521a20651cc6628288aebaa11f29967a",
+    "desktop/tv-files.js": "5e91a88f1424c687b4685a2d538558c3ed06a39190388e44e1c11aaac648fb0e",
+    "desktop/tv-apps.js": "753814fbb9f1936ba6c0cf57586b10475830365abea698df4d43d0629e3eedc4"
+  },
+  "packagedAsarSha256": "bd3ffbfabaa3275acfb36909ae0bf950f8ef389a8e9a2a9e66e40ff07f01a9fc",
+  "images": [
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-about.png",
+      "sha256": "9adaa4e3f4f57d7c9987eafc26f9ede31d4a343b1f8ba8f280b2ebf1e76923b6",
+      "bytes": 328031
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-advanced.png",
+      "sha256": "9dd39915593154b23cc09b3c3c4fb5d15cd6d468d35d76ca4f0b5e7f02a95a25",
+      "bytes": 186225
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-live.png",
+      "sha256": "d843e9f45d41f2cb39e07b54740ecc8d05779602c785d0ca5c8ae5629f59ee60",
+      "bytes": 204627
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-overview.png",
+      "sha256": "8017b0380a73e94a43671eba98fa32b3f1801810fa35fec21858d63f359c7c17",
+      "bytes": 251829
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-preflight.png",
+      "sha256": "4d18d1cdbcec64d628e461d044fb1d062b5095032553e5c330171db1dd8a3259",
+      "bytes": 377135
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-profiles.png",
+      "sha256": "766eebf3d0a962f373c1a7410aeb445ae5345616dbc0c2cbedb09e7aa2148710",
+      "bytes": 224690
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-published.png",
+      "sha256": "1000dfe49e7c0abf668c3db2b3f53f615e3dce645b0e3a63feed7c063f187573",
+      "bytes": 192669
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-recovery.png",
+      "sha256": "689f253775f17520c2da9ed551d5c8668bd93acdfe4e65e29ad7155e8ecbc559",
+      "bytes": 364314
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-screensavers.png",
+      "sha256": "9ee7b689f6c21a16fddb2bfad7d6ac5e5d92e50373b834ede29668ab538d5050",
+      "bytes": 267644
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-settings.png",
+      "sha256": "eaa57a95bf8b6466b27587523e3e93ef6d63ce15b78a22198766420b60cda078",
+      "bytes": 239580
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-setup.png",
+      "sha256": "f948f2b3f4372f6bd27f4ae1c8d03c0a857d0cc31ff863ada8a6826db371aff0",
+      "bytes": 216745
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-terminal.png",
+      "sha256": "9151113949c15221df8975ca14f2cff7f230d5c79e87745403f3ae14e5786fcd",
+      "bytes": 170031
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-update.png",
+      "sha256": "dfa4dee91b66f8568d9ddbe5135cd968c8c0a7a106dd438f2eff925f63d58945",
+      "bytes": 224458
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-gallery.png",
+      "sha256": "a8abed0af336581f00589ead8c7b3cc251d1e6e96505b88c9cdf3cf6dc05028b",
+      "bytes": 1976884
+    },
+    {
+      "file": "art/screenshots/desktop-4.30.0-macos-apps.png",
+      "bytes": 214700,
+      "sha256": "0cf81dba8141f6c398f939933f75cf0a7dea070557d1a7ff210157cc8330a37b",
+      "source": "Packaged macOS app showing Installed apps with sample profiles and simulated device responses."
+    }
+  ]
+}
