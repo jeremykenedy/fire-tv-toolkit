@@ -47,6 +47,7 @@
       "tv-shell.js",
       "tv-capture.js",
       "tv-files.js",
+      "tv-apps.js",
       "saver-settings.js",
       "renderer/**",
       "package.json"

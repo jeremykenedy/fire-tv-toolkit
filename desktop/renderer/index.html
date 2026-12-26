@@ -161,6 +161,20 @@
           Use the IP address shown in your TV's network settings.
         </p>
       </form>
+      <dialog id="apps" aria-labelledby="apps-title">
+        <header>
+          <div><h2 id="apps-title">Installed apps</h2><p id="apps-tv" class="muted"></p></div>
+          <button class="secondary" id="apps-close">Done</button>
+        </header>
+        <div class="apps-tools">
+          <input id="apps-search" type="search" aria-label="Find an installed app" placeholder="Search app name or package" autocomplete="off" />
+          <button class="secondary" id="apps-refresh">Refresh</button>
+        </div>
+        <p class="muted apps-hint">Enabled user-installed apps. System apps and disabled packages are excluded.</p>
+        <p id="apps-count" class="muted apps-hint"></p>
+        <div id="apps-list"></div>
+        <footer><p id="apps-status" role="status"></p></footer>
+      </dialog>
       <dialog id="files" aria-labelledby="files-title">
         <header>
           <div>
@@ -366,6 +380,7 @@
                 <h3>Make this TV yours</h3>
                 <p>Choose your apps and settings in a guided walkthrough.</p>
               </div>
+              <button id="browse-apps" class="secondary">Installed apps</button>
               <button id="browse-files" class="secondary">TV files</button>
               <button data-navigate="setup">Start setup</button>
               <button data-navigate="update" class="secondary">

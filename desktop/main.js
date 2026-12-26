@@ -22,6 +22,7 @@ import { configurePlayerNetwork } from './player-network.js';
 import { saverSettings } from './saver-settings.js';
 import { captureScreen } from './tv-capture.js';
 import { tvFiles } from './tv-files.js';
+import { tvApps } from './tv-apps.js';
 import { runTvShell } from './tv-shell.js';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
@@ -251,6 +252,7 @@ if (!app.requestSingleInstanceLock()) {
           });
           return result.canceled ? null : result.filePaths[0];
         }, confirmChanges),
+        apps: tvApps(adbExecutable),
         saverControls: saverSettings(adbExecutable),
         capture: async (ip, seconds) => {
           const result = await captureScreen(adbExecutable, ip, seconds, captures);
@@ -303,6 +305,7 @@ if (!app.requestSingleInstanceLock()) {
       handle('toolkit:saver-options', request =>
         controller.saverOptions(request, confirmChanges),
       );
+      handle('toolkit:apps', request => controller.apps(request));
       handle('toolkit:files', request => controller.files(request));
       handle('toolkit:cancel-file', () => controller.cancelFile());
       handle('toolkit:capture', (seconds) => controller.capture(seconds));

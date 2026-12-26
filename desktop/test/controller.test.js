@@ -86,6 +86,7 @@ function harness(t) {
     api,
     onProgress: (text) => progress.push(text),
     files: (...args) => api.files(...args),
+    apps: (...args) => api.apps(...args),
     capture: (...args) => api.capture(...args),
     executeShell: (...args) => api.executeShell(...args),
   });
@@ -887,4 +888,26 @@ test('transfers stay with the connected TV and reject a changed serial', async t
   api.deviceInfo = async () => ({ serial: 'replacement' });
   await assert.rejects(controller.files({ ip }), /TV changed/);
   assert.equal(controller.isConnected(), false);
+});
+
+
+test('installed apps bind reads and launches to the selected verified TV', async t => {
+  const h = harness(t);
+  const calls = [];
+  h.api.apps = async (ip, request) => {
+    calls.push({ ip, request });
+    return request.operation === 'list' ? { packages: [aerial.pkg, 'com.example.unknown'] } : { opened: request.pkg };
+  };
+  await assert.rejects(h.controller.apps({ ip: '192.0.2.10', operation: 'list' }), /selected TV/);
+  await h.controller.connect('192.0.2.10');
+  const result = await h.controller.apps({ ip: '192.0.2.10', operation: 'list' });
+  assert.equal(result.items[0].name, aerial.name);
+  assert.equal(result.items[1].name, 'com.example.unknown');
+  await h.controller.apps({ ip: '192.0.2.10', operation: 'open', pkg: aerial.pkg });
+  assert.deepEqual(calls.map(call => call.ip), ['192.0.2.10', '192.0.2.10']);
+  await h.controller.connect('192.0.2.11');
+  await assert.rejects(h.controller.apps({ ip: '192.0.2.10', operation: 'open', pkg: aerial.pkg }), /selected TV/);
+  h.api.deviceInfo = async () => ({ serial: 'other-tv' });
+  await assert.rejects(h.controller.apps({ ip: '192.0.2.11', operation: 'list' }), /TV changed/);
+  assert.equal(calls.length, 2);
 });

@@ -1,0 +1,71 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { _electron as electron } from 'playwright';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+
+test('native installed apps follow the selected TV, filter packages and recover after failed reads', { timeout: 60000 }, async () => {
+  const data = fs.mkdtempSync(path.join(os.tmpdir(), 'toolkit-apps-native-'));
+  let app;
+  try {
+    app = await electron.launch({ args: [path.join(here, 'fixtures/apps.cjs'), '--user-data-dir=' + data] });
+    const page = await app.firstWindow();
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.locator('[data-view="overview"]').click();
+    await page.locator('#address').fill('192.0.2.10');
+    await page.locator('#connect').click();
+    await page.waitForFunction(() => !document.body.classList.contains('busy'));
+    await page.locator('#browse-apps').click();
+    await page.getByText('3 of 3 apps', { exact: true }).waitFor();
+    assert.match(await page.locator('#apps-tv').innerText(), /Fire TV 1 \/ 192\.0\.2\.10/);
+    await page.locator('#apps-search').fill('koi');
+    assert.equal(await page.locator('#apps-list .file-item').count(), 1);
+    assert.match(await page.locator('#apps-list').innerText(), /Koi Pond/);
+    await page.locator('#apps-search').fill('player');
+    await page.locator('#apps-list button').click();
+    await page.getByText('Opened com.example.player on 192.0.2.10.', { exact: true }).waitFor();
+    await page.locator('#apps-search').fill('service');
+    await page.locator('#apps-list button').click();
+    await page.locator('#apps-status.error').waitFor();
+    assert.match(await page.locator('#apps-status').innerText(), /no TV or Android launcher/);
+    await page.locator('#apps-search').fill('missing');
+    await page.getByText('No apps match this search.', { exact: true }).waitFor();
+    await app.evaluate(() => { globalThis.appFixture.mode = 'offline'; });
+    await page.locator('#apps-refresh').click();
+    await page.waitForFunction(() => !document.body.classList.contains('busy'));
+    assert.match(await page.locator('#apps-status').innerText(), /Cannot reach/);
+    await app.evaluate(() => { globalThis.appFixture.mode = 'empty'; });
+    await page.locator('#apps-search').fill('');
+    await page.locator('#apps-refresh').click();
+    await page.getByText('No enabled user-installed apps were reported.', { exact: true }).waitFor();
+    await page.locator('#apps-close').click();
+    await page.getByRole('button', { name: 'Enter another address', exact: true }).click();
+    await page.locator('#address').fill('192.0.2.11');
+    await page.locator('#connect').click();
+    await page.waitForFunction(() => !document.body.classList.contains('busy'));
+    await app.evaluate(() => { globalThis.appFixture.mode = 'normal'; });
+    await page.locator('#browse-apps').click();
+    await page.getByText('3 of 3 apps', { exact: true }).waitFor();
+    assert.match(await page.locator('#apps-tv').innerText(), /192\.0\.2\.11/);
+    await page.locator('#apps-search').fill('player');
+    await page.locator('#apps-list button').click();
+    await page.getByText('Opened com.example.player on 192.0.2.11.', { exact: true }).waitFor();
+    const calls = await app.evaluate(() => globalThis.appFixture.commands);
+    assert.deepEqual(calls.filter(args => args[3] === 'am').map(args => args[1]), ['192.0.2.10:5555', '192.0.2.11:5555']);
+    assert.deepEqual(errors, []);
+    await page.locator('#apps-search').fill('');
+    await page.setViewportSize({ width: 760, height: 700 });
+    assert.equal(await page.locator('#apps').evaluate(el => el.scrollWidth <= el.clientWidth), true);
+    await page.setViewportSize({ width: 1200, height: 900 });
+    const target = process.env.TOOLKIT_APPS_SCREENSHOT;
+    if (target) await page.screenshot({ path: target });
+  } finally {
+    if (app) await app.close();
+    fs.rmSync(data, { recursive: true, force: true });
+  }
+});

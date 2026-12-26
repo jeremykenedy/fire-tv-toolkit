@@ -5,6 +5,7 @@ contextBridge.exposeInMainWorld('toolkit', {
   connect: (ip) => ipcRenderer.invoke('toolkit:connect', ip),
   profiles: (request) => ipcRenderer.invoke('toolkit:profiles', request),
   saverOptions: request => ipcRenderer.invoke('toolkit:saver-options', request),
+  apps: request => ipcRenderer.invoke('toolkit:apps', request),
   files: request => ipcRenderer.invoke('toolkit:files', request),
   cancelFile: () => ipcRenderer.invoke('toolkit:cancel-file'),
   capture: (seconds) => ipcRenderer.invoke('toolkit:capture', seconds),

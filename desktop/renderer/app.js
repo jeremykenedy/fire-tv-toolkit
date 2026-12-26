@@ -166,6 +166,7 @@ function updateControls() {
     control.disabled = busy;
   });
   $('#refresh').disabled = busy || !state;
+  $('#browse-apps').disabled = busy || !state;
   for (const id of ['screenshot', 'record', 'clip-length', 'reveal-capture'])
     $('#' + id).disabled = busy || !state;
   $('#install-all-savers').disabled = busy || !state || !missingSavers();
@@ -326,6 +327,71 @@ movie.addEventListener('error', () => {
 function missingSavers() {
   return state.screensavers.filter((entry) => entry.downloadable && !entry.installed).length;
 }
+
+const appsDialog = $('#apps');
+let appsTv;
+let installedApps = [];
+
+function showApps() {
+  const query = $('#apps-search').value.trim().toLocaleLowerCase();
+  const matches = installedApps.filter(item => (item.name + ' ' + item.pkg).toLocaleLowerCase().includes(query));
+  const list = $('#apps-list');
+  list.replaceChildren();
+  for (const item of matches) {
+    const row = element('div', 'file-item');
+    const info = element('div');
+    info.append(element('strong', '', item.name));
+    if (item.name !== item.pkg) info.append(element('span', '', item.pkg));
+    const open = element('button', 'secondary', 'Open on TV');
+    open.setAttribute('aria-label', 'Open ' + item.name + ' on TV');
+    open.addEventListener('click', () => appAction('open', item.pkg));
+    row.append(info, open);
+    list.append(row);
+  }
+  if (!matches.length) list.append(element('p', 'muted', query
+    ? 'No apps match this search.' : 'No enabled user-installed apps were reported.'));
+  $('#apps-count').textContent = matches.length + ' of ' + installedApps.length + ' apps';
+}
+
+async function appAction(operation, pkg) {
+  const status = $('#apps-status');
+  status.classList.remove('error');
+  status.textContent = operation === 'list' ? 'Reading installed apps...' : 'Opening app on ' + appsTv + '...';
+  appsDialog.querySelectorAll('button, input').forEach(el => { el.disabled = true; });
+  await run(async () => {
+    const result = await bridge.apps({ ip: appsTv, operation, pkg });
+    if (!result.ok) {
+      status.classList.add('error');
+      status.textContent = result.error;
+      if (!result.connected) appsDialog.close();
+    }
+    return result;
+  }, result => {
+    if (operation === 'list') {
+      installedApps = result.items;
+      showApps();
+      status.textContent = 'Select Open on TV to start an app on this television.';
+    } else status.textContent = 'Opened ' + result.opened + ' on ' + appsTv + '.';
+  });
+  appsDialog.querySelectorAll('button, input').forEach(el => { el.disabled = false; });
+}
+
+$('#browse-apps').addEventListener('click', () => {
+  if (!state || busy) return;
+  appsTv = state.device.ip;
+  const name = savedProfiles.find(profile => profile.ip === appsTv)?.name || state.device.model;
+  $('#apps-tv').textContent = name + ' / ' + appsTv;
+  $('#apps-search').value = '';
+  $('#apps-count').textContent = '';
+  $('#apps-list').replaceChildren();
+  installedApps = [];
+  appsDialog.showModal();
+  appAction('list');
+});
+$('#apps-close').addEventListener('click', () => appsDialog.close());
+appsDialog.addEventListener('cancel', event => { if (busy) event.preventDefault(); });
+$('#apps-refresh').addEventListener('click', () => appAction('list'));
+$('#apps-search').addEventListener('input', showApps);
 
 const fileDialog = $('#files');
 let fileFolder;

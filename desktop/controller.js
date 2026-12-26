@@ -63,6 +63,7 @@ export function createController({
   onProgress = () => {},
   capture,
   files,
+  apps,
   saverControls,
   executeShell,
   onShellOutput = () => {},
@@ -821,6 +822,16 @@ export function createController({
         if (updated.find(item => item.key === key)?.value !== value)
           throw new Error('The TV did not save this setting. Reopen Configure to check it.');
         return { options: updated };
+      });
+    },
+    apps(request) {
+      return exclusive(async () => {
+        if (!device || device.ip !== request?.ip) throw new Error('Reopen apps on the selected TV.');
+        const ip = await verifiedTv();
+        const result = await apps(ip, request);
+        if (request.operation !== 'list') return result;
+        const known = [...SCREENSAVERS, ...HOME_LAUNCHERS, FIRE_TV_UI, HOME_REDIRECT, OWNTV, FIRE_IPTV];
+        return { items: result.packages.map(pkg => ({ pkg, name: known.find(entry => entry.pkg === pkg)?.name || pkg })) };
       });
     },
     files(request) {
