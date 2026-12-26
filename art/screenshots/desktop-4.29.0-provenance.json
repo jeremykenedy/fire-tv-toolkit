@@ -1,0 +1,109 @@
+{
+  "version": "4.29.0",
+  "sourceBaseCommit": "5bb05bfbbd49a6faeba07ce059e613e5824f6e2f",
+  "platform": "macOS arm64",
+  "runtime": {
+    "packaged": true,
+    "version": "4.29.0",
+    "electron": "44.9.3"
+  },
+  "capture": "Actual packaged native Electron application",
+  "command": "TOOLKIT_SOURCE_UI_PACKAGED=1 TOOLKIT_SOURCE_UI_CAPTURE_ALL=1 node --test test/e2e/source-ui.test.js",
+  "fixture": "Temporary app data, reserved 192.0.2.x addresses, fake ADB, no physical TV or APK installation; LTvLauncher choice retained",
+  "sourceHashes": {
+    "desktop/controller.js": "f42b393d46ad9fdfbf2dabda027cc39d6be6c5392ea010371f38a3376477778b",
+    "desktop/main.js": "900b9f9a44725b3b3e2413babe394596a63453338958573211976197e20e047a",
+    "desktop/preload.cjs": "ee3a09a69926122d6faab2a30b7987ff0472096b0dcffb2d6243772aa854c4e1",
+    "desktop/renderer/app.js": "c9971a4832c31e64610854719f6062eedae52d9f11d03b8552627d29362327a7",
+    "desktop/renderer/index.html": "20e5908184e1928be6b2792514b07dc0939de5844ed07633fd06f9ff7b4c25ee",
+    "desktop/renderer/style.css": "8a5103b38ac1223ae192d3b5fb80738e0349cf4357d0593924f1dd4a1f52f0d0",
+    "desktop/package.json": "984a1887d10809f52da95e040be5f0ed8416758da19b4f565a2c12e4e0749365",
+    "src/independent-ui-setup.js": "88a94a9acae2229bab6e6d27db0bc32021ef8767bd8fdc3b817a864df518b270",
+    "src/apk-manifest.js": "84070557b44c9010b98bcd8b9b54f8006b58c8416e1574dc311054686c1e75a3",
+    "src/apply/launcher.js": "2b31943bbfc786e77c700a463c4833432fbded7dc253b33cfd358283a408e1f1",
+    "src/apk-signature.js": "923cc905b9bbb4ecbc6d382e3dd5b3b11b014f25b5c6d3346f86faf2e61413e1",
+    "src/screensaver-registry.js": "4619f2c42e6b24765483595be23a34a91c9a8f5c4bd9e4605fab527ae9e54c1a",
+    "desktop/tv-capture.js": "1d1fd50bd146941a435d57ef0e970a18bdb2e1bd6d259b1e2b90f90e6896996a",
+    "desktop/saver-settings.js": "72164180439ee67e63cc9fe2d6822c02521a20651cc6628288aebaa11f29967a",
+    "desktop/tv-files.js": "5e91a88f1424c687b4685a2d538558c3ed06a39190388e44e1c11aaac648fb0e"
+  },
+  "packagedAsarSha256": "d3f0ae0344a512391740d40654f7e7185d758e3eaee3a00baff8bf5f6c7944db",
+  "images": [
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-about.png",
+      "sha256": "867f005eb0b8c9d17a42c7e7a7183012bd11b7c66fc50226ca523ee1f257336e",
+      "bytes": 327992
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-advanced.png",
+      "sha256": "179bd403fd620178c0a7aa29742b6bcd8fdc66e8f1b91990486fc3b64bbf41d3",
+      "bytes": 186167
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-live.png",
+      "sha256": "75eadd5f48ad31b4fb8d69ea30972d2a8a4f4278e6bf7144d65bb7e5a0192b82",
+      "bytes": 204560
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-overview.png",
+      "sha256": "42ed078b2a157ddeef6fd207d81e4bd13393ba159f5b0f367a8e3d2713589257",
+      "bytes": 249454
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-preflight.png",
+      "sha256": "d8c072ddd4de62264def3a443f03aa918d31ff2aad3ba155e980bfa2f92df3fd",
+      "bytes": 377093
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-profiles.png",
+      "sha256": "12957fc2a13e97ed02ac516098e0a2441428ab2d03d37c8356dc5e154c262fbc",
+      "bytes": 224737
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-published.png",
+      "sha256": "bac29b3e70b67e223220480f3c66f2ab9d16651af1cdf1f711afa7ff451dca42",
+      "bytes": 192635
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-recovery.png",
+      "sha256": "7ff373e966159765a762ab45955956c56a546158d27525574076ad64fd5be704",
+      "bytes": 364274
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-screensavers.png",
+      "sha256": "acf8e948795751114b918871e954c3c088116ec498855c9b82b0f51314a28af1",
+      "bytes": 267587
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-settings.png",
+      "sha256": "7e30cfbe10a3d828faa571139434136ce386120c1ab27a4566354cb92ea6acde",
+      "bytes": 239458
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-setup.png",
+      "sha256": "802f8123e65842c6272027e841e761ed7d736f105b301e7655da8db40a78b879",
+      "bytes": 217028
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-terminal.png",
+      "sha256": "e126e6aa84e78b67aa899e5b081f5754410f352f5529595c93e24712ae8b1292",
+      "bytes": 169939
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-update.png",
+      "sha256": "9b7e0d1f27d664595fc96476948c67e30ed8ce554d0022b2693c125d538908a0",
+      "bytes": 224412
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-gallery.png",
+      "sha256": "6c4587b1c9f7ec8beee435ee66cc8ecca01cf35dde30cd9bcd33f474a92bf659",
+      "bytes": 1976740
+    },
+    {
+      "file": "art/screenshots/desktop-4.29.0-macos-files.png",
+      "bytes": 207159,
+      "sha256": "5e44ae787dd6eaf21c8928dd99e0fff1a810e306c7ec2e8f1ccd9a0059e74f06",
+      "source": "Packaged macOS app browsing shared storage on a Google TV API 34 emulator through a sample address."
+    }
+  ]
+}

@@ -327,6 +327,94 @@ function missingSavers() {
   return state.screensavers.filter((entry) => entry.downloadable && !entry.installed).length;
 }
 
+const fileDialog = $('#files');
+let fileFolder;
+let fileTv;
+
+function fileSize(bytes) {
+  return new Intl.NumberFormat(undefined, {
+    style: 'unit', unit: bytes >= 1e9 ? 'gigabyte' : bytes >= 1e6 ? 'megabyte' : 'kilobyte',
+    maximumFractionDigits: 2,
+  }).format(bytes / (bytes >= 1e9 ? 1e9 : bytes >= 1e6 ? 1e6 : 1000));
+}
+
+function showFiles({ items, free }) {
+  $('#files-tv').textContent = fileTv + ' / ' + fileSize(free) + ' free';
+  const list = $('#files-list');
+  list.replaceChildren();
+  if (!items.length) list.append(element('p', 'muted', 'No visible files in this folder.'));
+  for (const item of items) {
+    const row = element('div', 'file-item');
+    const info = element('div');
+    const date = new Date(item.modified * 1000).toLocaleDateString();
+    info.append(element('strong', '', item.name),
+      element('span', '', (item.directory ? 'Folder' : fileSize(item.bytes)) + ' / ' + date));
+    const button = element('button', 'secondary', item.directory ? 'Open' : 'Save a copy');
+    button.addEventListener('click', () => item.directory
+      ? browse([...fileFolder, item.name]) : fileAction('get', item));
+    row.append(info, button);
+    list.append(row);
+  }
+  list.scrollTop = 0;
+}
+
+async function fileAction(operation, item = {}) {
+  const status = $('#files-status');
+  const cancel = $('#files-cancel');
+  const listing = operation === 'list';
+  status.classList.remove('error');
+  status.textContent = listing ? 'Reading folder...' : 'Copying and verifying file...';
+  fileDialog.querySelectorAll('button, select').forEach(el => { el.disabled = el !== cancel; });
+  cancel.hidden = listing;
+  const request = { ip: fileTv, folder: fileFolder, operation, ...item };
+  await run(async () => {
+    const result = await bridge.files(request);
+    if (!result.ok) {
+      status.classList.add('error');
+      status.textContent = result.error;
+      if (!result.connected) fileDialog.close();
+    }
+    return result;
+  }, async result => {
+    if (result.cancelled) status.textContent = 'Cancelled.';
+    else if (listing) {
+      showFiles(result);
+      status.textContent = 'Choose a file to save a copy on this computer.';
+    } else if (result.saved) status.textContent = 'Saved and verified ' + result.saved;
+    else {
+      const update = await bridge.files({ ...request, operation: 'list' });
+      if (update.ok) showFiles(update.data);
+      status.textContent = 'Sent and verified ' + result.sent + (update.ok ? '' : '. Refresh to reload the folder.');
+    }
+  });
+  fileDialog.querySelectorAll('button, select').forEach(el => { el.disabled = false; });
+  $('#files-up').disabled = fileFolder.length === 1;
+  cancel.hidden = true;
+}
+
+function browse(folder) {
+  fileFolder = folder;
+  $('#files-path').textContent = folder.join(' / ');
+  $('#files-list').replaceChildren();
+  return fileAction('list');
+}
+
+$('#browse-files').addEventListener('click', () => {
+  if (!state || busy) return;
+  fileTv = state.device.ip;
+  $('#files-tv').textContent = fileTv;
+  $('#files-root').value = 'Download';
+  fileDialog.showModal();
+  browse(['Download']);
+});
+$('#files-close').addEventListener('click', () => fileDialog.close());
+fileDialog.addEventListener('cancel', event => { if (busy) event.preventDefault(); });
+$('#files-root').addEventListener('change', event => browse([event.target.value]));
+$('#files-refresh').addEventListener('click', () => browse(fileFolder));
+$('#files-up').addEventListener('click', () => browse(fileFolder.slice(0, -1)));
+$('#files-send').addEventListener('click', () => fileAction('send'));
+$('#files-cancel').addEventListener('click', () => bridge.cancelFile());
+
 const saverDialog = $('#saver-options');
 const saverHint = 'Changes apply when the screensaver next starts.';
 

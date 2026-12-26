@@ -21,6 +21,7 @@ import { createIptvCatalog, streamUrl } from './iptv.js';
 import { configurePlayerNetwork } from './player-network.js';
 import { saverSettings } from './saver-settings.js';
 import { captureScreen } from './tv-capture.js';
+import { tvFiles } from './tv-files.js';
 import { runTvShell } from './tv-shell.js';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
@@ -243,6 +244,13 @@ if (!app.requestSingleInstanceLock()) {
       let lastCapture;
       controller = createController({
         dataDir: app.getPath('userData'),
+        files: tvFiles(adbExecutable, async kind => {
+          const result = await dialog.showOpenDialog(window, {
+            title: kind === 'openFile' ? 'Choose a file to send' : 'Choose where to save the copy',
+            properties: [kind],
+          });
+          return result.canceled ? null : result.filePaths[0];
+        }, confirmChanges),
         saverControls: saverSettings(adbExecutable),
         capture: async (ip, seconds) => {
           const result = await captureScreen(adbExecutable, ip, seconds, captures);
@@ -295,6 +303,8 @@ if (!app.requestSingleInstanceLock()) {
       handle('toolkit:saver-options', request =>
         controller.saverOptions(request, confirmChanges),
       );
+      handle('toolkit:files', request => controller.files(request));
+      handle('toolkit:cancel-file', () => controller.cancelFile());
       handle('toolkit:capture', (seconds) => controller.capture(seconds));
       handle('toolkit:reveal-capture', (name) => {
         if (!lastCapture || name !== lastCapture) throw new Error('Take a new capture first.');

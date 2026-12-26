@@ -85,6 +85,7 @@ function harness(t) {
     dataDir,
     api,
     onProgress: (text) => progress.push(text),
+    files: (...args) => api.files(...args),
     capture: (...args) => api.capture(...args),
     executeShell: (...args) => api.executeShell(...args),
   });
@@ -875,4 +876,15 @@ test('confirm a saver change, reject stale values and verify the saved option', 
   assert.deepEqual(writes, [['192.0.2.10','com.jeremykenedy.koipond','sky','local time']]);
   controls.write = async () => {};
   await assert.rejects(controller.saverOptions({ ...request, previous:value, value:'sun' }, () => true), /did not save/);
+});
+
+test('transfers stay with the connected TV and reject a changed serial', async t => {
+  const { controller, api } = harness(t);
+  const ip = '192.168.1.10';
+  await controller.connect(ip);
+  api.files = () => assert.fail('unexpected file access');
+  await assert.rejects(controller.files({ ip: '192.168.1.11' }), /selected TV/);
+  api.deviceInfo = async () => ({ serial: 'replacement' });
+  await assert.rejects(controller.files({ ip }), /TV changed/);
+  assert.equal(controller.isConnected(), false);
 });

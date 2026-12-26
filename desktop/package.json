@@ -1,7 +1,7 @@
 {
   "name": "fire-tv-toolkit-desktop",
   "productName": "Fire TV Toolkit",
-  "version": "4.28.0",
+  "version": "4.29.0",
   "description": "Manage Fire TV screensavers, home screens, Alexa and device settings from your desktop.",
   "author": "Jeremy Kenedy",
   "license": "Apache-2.0",
@@ -46,6 +46,7 @@
       "player-network.js",
       "tv-shell.js",
       "tv-capture.js",
+      "tv-files.js",
       "saver-settings.js",
       "renderer/**",
       "package.json"
@@ -53,7 +54,9 @@
     "extraResources": [
       {
         "from": "../docs/screenshots",
-        "filter": ["screensaver-*.jpg"],
+        "filter": [
+          "screensaver-*.jpg"
+        ],
         "to": "previews"
       },
       {

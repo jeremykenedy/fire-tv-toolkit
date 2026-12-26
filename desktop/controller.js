@@ -62,6 +62,7 @@ export function createController({
   api = toolkit,
   onProgress = () => {},
   capture,
+  files,
   saverControls,
   executeShell,
   onShellOutput = () => {},
@@ -69,6 +70,7 @@ export function createController({
   fs.mkdirSync(dataDir, { recursive: true });
   let device = null;
   let busy = false;
+  let transfer;
   let shellAbort = null;
   let checkedUpdates = null;
   const profiles = createTvProfiles(dataDir, api.isValidIp);
@@ -820,6 +822,21 @@ export function createController({
           throw new Error('The TV did not save this setting. Reopen Configure to check it.');
         return { options: updated };
       });
+    },
+    files(request) {
+      return exclusive(async () => {
+        if (!device || device.ip !== request?.ip) throw new Error('Reopen files on the selected TV.');
+        transfer = new AbortController();
+        try {
+          const ip = await verifiedTv();
+          return await files(ip, request, verifiedTv, transfer.signal);
+        } finally {
+          transfer = null;
+        }
+      });
+    },
+    cancelFile() {
+      transfer?.abort();
     },
     capture(seconds) {
       return exclusive(async () => {

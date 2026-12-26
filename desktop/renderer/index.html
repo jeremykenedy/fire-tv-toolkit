@@ -161,6 +161,32 @@
           Use the IP address shown in your TV's network settings.
         </p>
       </form>
+      <dialog id="files" aria-labelledby="files-title">
+        <header>
+          <div>
+            <h2 id="files-title">TV files</h2>
+            <p id="files-tv" class="muted"></p>
+          </div>
+          <button class="secondary" id="files-close">Done</button>
+        </header>
+        <div class="files-tools">
+          <select id="files-root" aria-label="Shared folder">
+            <option value="Download">Downloads</option>
+            <option>Movies</option>
+            <option>Music</option>
+            <option>Pictures</option>
+          </select>
+          <button class="secondary" id="files-up">Up</button>
+          <button class="secondary" id="files-refresh">Refresh</button>
+          <button id="files-send">Send file</button>
+        </div>
+        <p id="files-path"></p>
+        <div id="files-list"></div>
+        <footer>
+          <p id="files-status" role="status"></p>
+          <button class="secondary" id="files-cancel" hidden>Cancel</button>
+        </footer>
+      </dialog>
       <dialog id="saver-options" aria-labelledby="saver-options-title">
         <header>
           <img alt="" id="saver-image" />
@@ -340,6 +366,7 @@
                 <h3>Make this TV yours</h3>
                 <p>Choose your apps and settings in a guided walkthrough.</p>
               </div>
+              <button id="browse-files" class="secondary">TV files</button>
               <button data-navigate="setup">Start setup</button>
               <button data-navigate="update" class="secondary">
                 Update TV apps

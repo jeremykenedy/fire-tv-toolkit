@@ -30,7 +30,19 @@ Open **Preview gallery** below **Screensavers**. You can browse all 61 scenes wi
 
 Choose a scene, then use **Previous** and **Next** to move through the filtered results. Press Escape or choose **Close** to stop playback. When connected, **Preview** beside a catalog entry opens the same viewer. Previewing leaves the TV and its idle settings alone.
 
-![Preview gallery on macOS](../art/screenshots/desktop-4.28.0-macos-gallery.png)
+![Preview gallery on macOS](../art/screenshots/desktop-4.29.0-macos-gallery.png)
+
+## TV files
+
+Connect to a TV and open **Overview > TV files**. Check the TV address and free space above the list. Choose Downloads, Music, Movies or Pictures. Open a folder, go Up one level or Refresh after making changes elsewhere.
+
+* **Send file** opens a file picker. Check the name, folder and TV in the confirmation window. Toolkit leaves at least 64 MB free on the TV.
+* **Save a copy** asks for a destination folder on your computer. Choose a local drive that supports hard links. The original stays on the TV.
+* **Cancel** stops a transfer. A disconnected TV may retain a hidden temporary file. Refresh after reconnecting.
+
+Toolkit checks that the copy matches before giving it the requested name. Existing files stay in place. For a name conflict, choose another folder or rename the source. Transfers copy one regular file at a time. Hidden entries, links, app data and names incompatible with Windows are excluded. Copying an APK does not install it.
+
+[View TV files](SCREENSHOTS.md#tv-files)
 
 ## Configure a screensaver
 
@@ -62,7 +74,7 @@ Connect your TV, then open Setup assistant. Choose a screensaver, a home screen 
 
 Open Guided updater to select supported apps already installed on the TV and revisit timer, Alexa, optimization or protection settings. Choices start unchanged. It downloads supported GitHub releases and verifies each APK against a published or pinned SHA-256. Apps pinned to a specific version require a toolkit update to change that version; other supported apps use their latest published release. App data is retained where Android permits. The desktop releases button opens GitHub so you can download a newer toolkit version.
 
-![Toolkit 4.28.0 guided updater on macOS](../art/screenshots/desktop-4.28.0-macos-update.png)
+![Toolkit 4.29.0 guided updater on macOS](../art/screenshots/desktop-4.29.0-macos-update.png)
 
 ## Advanced settings
 

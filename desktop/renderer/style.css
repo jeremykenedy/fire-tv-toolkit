@@ -1557,6 +1557,7 @@ select:focus-visible {
   margin: 14px 0;
 }
 
+#files,
 #saver-options {
   width: min(710px, 94vw);
   padding: 0;
@@ -1566,10 +1567,12 @@ select:focus-visible {
   border-radius: 10px;
 }
 
+#files::backdrop,
 #saver-options::backdrop {
   background: rgb(0 0 0 / 65%);
 }
 
+#files header,
 #saver-options header {
   margin-bottom: 0;
   display: flex;
@@ -1620,3 +1623,36 @@ select:focus-visible {
   justify-content: flex-end;
   max-width: 62%;
 }
+
+#files header, #files footer, .files-tools, .file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#files footer, .files-tools, #files-path {
+  margin: 0;
+  padding: 0 24px 14px;
+}
+
+#files footer {
+  padding-top: 14px;
+  min-height: 62px;
+}
+
+#files-root { width: auto; margin-right: auto; }
+#files-tv, #files-status { margin: 0; }
+#files-path { color: var(--focus); }
+#files-path, #files-status, .file-item strong { overflow-wrap: anywhere; }
+#files-list {
+  background: var(--base);
+  padding: 0 24px;
+  height: clamp(140px, 85vh - 280px, 384px);
+  overflow-y: auto;
+}
+.file-item { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.file-item strong, .file-item span { display: block; }
+.file-item span { color: var(--muted); font-size: 13px; margin-top: 3px; }
+.file-item button { min-width: 110px; }
+#files-status.error { color: var(--warning); }

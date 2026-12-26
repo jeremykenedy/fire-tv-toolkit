@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.29.0] - 2026-12-26
+
+- Browse shared media folders and send or save a file from Overview.
+- Check free space and copy integrity while preserving existing files.
+
+See the [4.29.0 upgrade guide](docs/RELEASE-4.29.0.md).
+
 ## [4.28.0] - 2026-12-26
 
 - Configure 51 compatible screensavers from the desktop app, including 20 Koi Pond controls and Randomize all.
