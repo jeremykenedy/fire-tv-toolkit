@@ -48,6 +48,7 @@
       "tv-capture.js",
       "tv-files.js",
       "tv-apps.js",
+      "apk-install.js",
       "saver-settings.js",
       "renderer/**",
       "package.json"

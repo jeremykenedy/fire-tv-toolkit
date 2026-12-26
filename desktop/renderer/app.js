@@ -402,6 +402,25 @@ $('#browse-apps').addEventListener('click', () => {
 $('#apps-close').addEventListener('click', () => appsDialog.close());
 appsDialog.addEventListener('cancel', event => { if (busy) event.preventDefault(); });
 $('#apps-refresh').addEventListener('click', () => appAction('list'));
+$('#apps-install').addEventListener('click', async () => {
+  const status = $('#apps-status');
+  status.classList.remove('error');
+  status.textContent = 'Choose an APK to review for ' + appsTv + '...';
+  appsDialog.querySelectorAll('button, input').forEach(el => { el.disabled = true; });
+  await run(async () => {
+    const result = await bridge.installApk({ ip: appsTv });
+    if (!result.ok) {
+      status.classList.add('error');
+      status.textContent = result.error;
+      if (!result.connected) appsDialog.close();
+    }
+    return result;
+  }, result => {
+    status.textContent = result.cancelled ? 'Installation canceled.'
+      : 'Installed ' + result.installed + ' ' + result.version + ' on ' + appsTv + '. Refresh to update the list.';
+  });
+  appsDialog.querySelectorAll('button, input').forEach(el => { el.disabled = false; });
+});
 $('#apps-search').addEventListener('input', showApps);
 
 const fileDialog = $('#files');
@@ -1310,6 +1329,7 @@ if (bridge) {
   bridge.onProgress((text) => {
     log(text);
     $('#task-status').textContent = text;
+    if (appsDialog.open && busy) $('#apps-status').textContent = text;
     if (selectedView === 'setup' || selectedView === 'update')
       $('#assistant-progress').textContent = text;
   });

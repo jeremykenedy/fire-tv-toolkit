@@ -92,3 +92,9 @@ test('SDK inspection rejects unsupported levels and duplicate declarations and i
   truncated.writeUInt32LE(35, sdkStart + 4);
   assert.throws(() => parseBinaryManifest(truncated, { includeSdk: true }), /Truncated Android manifest element/);
 });
+
+
+test('identifies split APK manifests for standalone installer rejection', () => {
+  assert.equal(parseBinaryManifest(manifest({ split: 'config.arm64_v8a' })).split, true);
+  assert.equal(parseBinaryManifest(manifest()).split, undefined);
+});

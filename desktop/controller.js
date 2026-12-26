@@ -64,6 +64,7 @@ export function createController({
   capture,
   files,
   apps,
+  installApk,
   saverControls,
   executeShell,
   onShellOutput = () => {},
@@ -834,6 +835,15 @@ export function createController({
         if (request.operation !== 'list') return result;
         const known = [...SCREENSAVERS, ...HOME_LAUNCHERS, FIRE_TV_UI, HOME_REDIRECT, OWNTV, FIRE_IPTV];
         return { items: result.packages.map(pkg => ({ pkg, name: known.find(entry => entry.pkg === pkg)?.name || pkg })) };
+      });
+    },
+    installApk(request) {
+      return exclusive(async () => {
+        if (!device || device.ip !== request?.ip) throw new Error('Reopen apps on the selected TV.');
+        const ip = await verifiedTv();
+        const result = await installApk(ip, verifiedTv, onProgress);
+        if (result.installed) checkedUpdates = null;
+        return result;
       });
     },
     files(request) {

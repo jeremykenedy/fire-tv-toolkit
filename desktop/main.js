@@ -23,6 +23,7 @@ import { saverSettings } from './saver-settings.js';
 import { captureScreen } from './tv-capture.js';
 import { tvFiles } from './tv-files.js';
 import { tvApps } from './tv-apps.js';
+import { apkInstaller } from './apk-install.js';
 import { runTvShell } from './tv-shell.js';
 
 const directory = path.dirname(fileURLToPath(import.meta.url));
@@ -253,6 +254,13 @@ if (!app.requestSingleInstanceLock()) {
           return result.canceled ? null : result.filePaths[0];
         }, confirmChanges),
         apps: tvApps(adbExecutable),
+        installApk: apkInstaller(adbExecutable, async () => {
+          const result = await dialog.showOpenDialog(window, {
+            title: 'Choose a standalone APK', properties: ['openFile'],
+            filters: [{ name: 'Android app', extensions: ['apk'] }],
+          });
+          return result.canceled ? null : result.filePaths[0];
+        }, confirmChanges),
         saverControls: saverSettings(adbExecutable),
         capture: async (ip, seconds) => {
           const result = await captureScreen(adbExecutable, ip, seconds, captures);
@@ -306,6 +314,7 @@ if (!app.requestSingleInstanceLock()) {
         controller.saverOptions(request, confirmChanges),
       );
       handle('toolkit:apps', request => controller.apps(request));
+      handle('toolkit:install-apk', request => controller.installApk(request));
       handle('toolkit:files', request => controller.files(request));
       handle('toolkit:cancel-file', () => controller.cancelFile());
       handle('toolkit:capture', (seconds) => controller.capture(seconds));

@@ -21,6 +21,16 @@ app.whenReady().then(async () => {
   };
   const controller = createController({
     dataDir: app.getPath('userData'), api,
+    onProgress: text => window.webContents.send('toolkit:progress', text),
+    installApk: async (ip, verify, progress) => {
+      await verify();
+      globalThis.appFixture.installs = (globalThis.appFixture.installs || []).concat(ip);
+      if (globalThis.appFixture.mode === 'apk-cancel') return { cancelled: true };
+      if (globalThis.appFixture.mode === 'apk-conflict') throw new Error('The APK has a different signing certificate. Keep the installed app and get an update from its publisher.');
+      progress('Installing com.example.sample on ' + ip + '...');
+      await new Promise(resolve => setTimeout(resolve, 700));
+      return { installed: 'com.example.sample', version: '2.0' };
+    },
     apps: tvApps('mock-only', async (file, args) => {
       if (file !== 'mock-only') throw new Error('Unexpected executable');
       globalThis.appFixture.commands.push(args);
@@ -46,6 +56,7 @@ app.whenReady().then(async () => {
   handle('connect', ip => controller.connect(ip));
   handle('profiles', request => controller.profiles(request));
   handle('apps', request => controller.apps(request));
+  handle('install-apk', request => controller.installApk(request));
   handle('refresh', () => controller.refresh());
   handle('updates', request => request.operation === 'check-apps' ? controller.checkUpdates()
     : controller.installCheckedUpdate(request.id, async () => true));

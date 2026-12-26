@@ -69,11 +69,12 @@ function readManifestAttributes(data, strings, at, size) {
   const attributeSize = data.readUInt16LE(at + 26), count = data.readUInt16LE(at + 28);
   const start = at + 16 + data.readUInt16LE(at + 24);
   if (attributeSize < 20 || start + attributeSize * count > at + size) throw new Error('Invalid manifest attributes.');
-  let pkg, low, versionName, high = 0;
+  let pkg, low, versionName, split, high = 0;
   for (let i = 0; i < count; i += 1) {
     const attr = start + i * attributeSize;
     const name = strings[data.readUInt32LE(attr + 4)], type = data.readUInt8(attr + 15);
     const value = data.readUInt32LE(attr + 16), raw = data.readUInt32LE(attr + 8);
+    if (name === 'split') split = true;
     if (name === 'package') pkg = strings[raw === NO_STRING ? value : raw];
     if (name === 'versionCode' && (type === 0x10 || type === 0x11)) low = value;
     if (name === 'versionCodeMajor' && (type === 0x10 || type === 0x11)) high = value;
@@ -87,7 +88,7 @@ function readManifestAttributes(data, strings, at, size) {
   if (parts.length < 2 || !parts.every(part => /^[A-Za-z0-9_]+$/.test(part)) || low === undefined)
     throw new Error('APK package or version code is unavailable.');
   return {package: pkg, versionCode: (BigInt(high) << 32n) + BigInt(low),
-    ...(versionName === undefined ? {} : {versionName})};
+    ...(versionName === undefined ? {} : {versionName}), ...(split ? {split: true} : {})};
 }
 
 function readSdkAttributes(data, strings, at, size) {

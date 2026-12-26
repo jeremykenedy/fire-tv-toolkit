@@ -1,8 +1,12 @@
-export function manifest({utf8=true,pkg='example.app',version=42,major=0,versionName,minSdk,targetSdk,sdkNamespace='http://schemas.android.com/apk/res/android'}={}) {
+export function manifest({utf8=true,pkg='example.app',version=42,major=0,versionName,split,minSdk,targetSdk,sdkNamespace='http://schemas.android.com/apk/res/android'}={}) {
   const strings=['manifest','package','versionCode','versionCodeMajor',pkg];
   if (versionName !== undefined) strings.push('versionName', versionName);
   const attributes = [[0,1,3,4],[1,2,16,version],[2,3,16,major]];
   if (versionName !== undefined) attributes.push([3,5,3,6]);
+  if (split !== undefined) {
+    const name = strings.push('split') - 1;
+    attributes.push([attributes.length, name, 3, strings.push(split) - 1]);
+  }
   const sdkAttributes = [];
   let sdkName, namespace;
   if (minSdk !== undefined || targetSdk !== undefined) {

@@ -87,6 +87,7 @@ function harness(t) {
     onProgress: (text) => progress.push(text),
     files: (...args) => api.files(...args),
     apps: (...args) => api.apps(...args),
+    installApk: (...args) => api.installApk(...args),
     capture: (...args) => api.capture(...args),
     executeShell: (...args) => api.executeShell(...args),
   });
@@ -938,4 +939,33 @@ test('explicit disconnect rejects a stale TV and preserves profiles and per-TV d
   await assert.rejects(h.controller.installCheckedUpdate('player', async () => true), /Connect/);
   await h.controller.connect('192.0.2.10');
   await assert.rejects(h.controller.installCheckedUpdate('player', async () => true), /Check published updates/);
+});
+
+
+test('local APK install follows the selected verified TV and holds the task lock during confirmation', async t => {
+  const h = harness(t);
+  let release;
+  const gate = new Promise(resolve => { release = resolve; });
+  const calls = [];
+  h.api.installApk = async (ip, verify, progress) => {
+    calls.push(ip);
+    await gate;
+    await verify();
+    progress('Installing sample');
+    return { installed: 'com.example.player', version: '2.0' };
+  };
+  await assert.rejects(h.controller.installApk({ ip: '192.0.2.10' }), /selected TV/);
+  await h.controller.connect('192.0.2.10');
+  const pending = h.controller.installApk({ ip: '192.0.2.10' });
+  await new Promise(resolve => setTimeout(resolve, 0));
+  await assert.rejects(h.controller.profiles({ operation: 'disconnect' }), /current task/);
+  release();
+  assert.deepEqual(await pending, { installed: 'com.example.player', version: '2.0' });
+  assert.deepEqual(calls, ['192.0.2.10']);
+  assert.ok(h.progress.includes('Installing sample'));
+  await h.controller.connect('192.0.2.11');
+  await assert.rejects(h.controller.installApk({ ip: '192.0.2.10' }), /selected TV/);
+  h.api.deviceInfo = async () => ({ serial: 'different' });
+  await assert.rejects(h.controller.installApk({ ip: '192.0.2.11' }), /TV changed/);
+  assert.equal(calls.length, 1);
 });
