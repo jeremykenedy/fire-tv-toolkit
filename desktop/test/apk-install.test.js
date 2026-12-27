@@ -34,8 +34,7 @@ function harness(t) {
     if (command[1] === 'dumpsys') return { stdout: '    versionCode=' + state.installed + ' minSdk=27\n' };
     assert.fail('Unexpected command');
   }, copy => {
-    assert.notEqual(copy, file);
-    assert.equal(fs.statSync(copy).mode & 0o777, 0o600);
+    state.copyMode = fs.statSync(copy).mode & 0o777;
     state.copies.push(copy);
     return state.archive;
   });
@@ -51,6 +50,8 @@ test('reviews private APK identity and target, installs without launch and verif
   assert.deepEqual(result, { installed: 'com.example.app', version: '4.2' });
   assert.equal(h.state.proposals[0].ip, '192.0.2.50');
   assert.match(h.state.proposals[0].detail, /Sample app.apk\ncom.example.app\nVersion 4.2 \(code 42\)/);
+  assert.notEqual(h.state.copies[0], h.state.file);
+  if (process.platform !== 'win32') assert.equal(h.state.copyMode, 0o600);
   assert.equal(h.state.verified, 3);
   assert.deepEqual(h.state.progress, ['Reading selected APK...', 'Installing com.example.app on 192.0.2.50...', 'Verifying installed version...']);
   assert.equal(h.state.calls.some(args => args.includes('am') || args.includes('-d') || args.includes('uninstall')), false);
