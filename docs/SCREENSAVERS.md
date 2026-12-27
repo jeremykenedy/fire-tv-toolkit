@@ -44,7 +44,7 @@
 | `heart-voyage` | Heart Voyage | `com.jeremykenedy.heartvoyage` | [jeremykenedy/heart-voyage](https://github.com/jeremykenedy/heart-voyage) | Fly through illuminated glass hearts and streams of drifting sparks. |
 | `pipe-foundry` | Pipe Foundry | `com.jeremykenedy.pipefoundry` | [jeremykenedy/pipe-foundry](https://github.com/jeremykenedy/pipe-foundry) | Watch polished pipes wind through a three-dimensional lattice. |
 | `grand-hearth` | Grand Hearth | `com.jeremykenedy.grandhearth` | [jeremykenedy/grand-hearth](https://github.com/jeremykenedy/grand-hearth) | Set the fire in a carved hearth, a modern room or beside a mountain lake. |
-| `shark-passage` | Shark Passage | `com.jeremykenedy.sharkpassage` | [jeremykenedy/shark-passage](https://github.com/jeremykenedy/shark-passage) | Watch a whale shark glide past a ray, follow a hammerhead or visit a Bahamian reef. |
+| `shark-passage` | Shark Passage | `com.jeremykenedy.sharkpassage` | [jeremykenedy/shark-passage](https://github.com/jeremykenedy/shark-passage) | Whale shark, hammerhead, Bahamian reef and Great White scenes, with adjustable framing, water and motion |
 | `jellyfish-tides` | Jellyfish Tides | `com.jeremykenedy.jellyfishtides` | [jeremykenedy/jellyfish-tides](https://github.com/jeremykenedy/jellyfish-tides) | Watch jellyfish drift in midnight, lagoon or daylight water. |
 | `fireworks-bay` | Fireworks Bay | `com.jeremykenedy.fireworksbay` | [jeremykenedy/fireworks-bay](https://github.com/jeremykenedy/fireworks-bay) | Watch fireworks above a dark bay with moving reflections. |
 | `enamel-bloom` | Enamel Bloom | `com.jeremykenedy.enamelbloom` | [jeremykenedy/enamel-bloom](https://github.com/jeremykenedy/enamel-bloom) | Watch layers of lacquer curl around fine seams of gold. |
@@ -63,7 +63,7 @@
 | `skyburst-nocturne` | Skyburst Nocturne | `com.jeremykenedy.skyburstnocturne` | [jeremykenedy/skyburst-nocturne](https://github.com/jeremykenedy/skyburst-nocturne) | Animated fireworks with adjustable frequency, size, speed, star density, palette and scene brightness |
 | `pulse-circuit` | Pulse Circuit | `com.jeremykenedy.pulsecircuit` | [jeremykenedy/pulse-circuit](https://github.com/jeremykenedy/pulse-circuit) | Animated geometric patterns with adjustable arena, shape density, geometry, motion, palette, pulse rhythm and light intensity |
 | `helios-lightfield` | Helios Lightfield | `com.jeremykenedy.helioslightfield` | [jeremykenedy/helios-lightfield](https://github.com/jeremykenedy/helios-lightfield) | Animated luminous filaments looping around a dark field, with adjustable solar or polar palette, strand density, motion speed and glow |
-| `lumen-breaker` | Lumen Breaker | `com.jeremykenedy.lumenbreaker` | [jeremykenedy/lumen-breaker](https://github.com/jeremykenedy/lumen-breaker) | Autonomous brick breaking with varied stages and up to three balls |
+| `lumen-breaker` | Lumen Breaker | `com.jeremykenedy.lumenbreaker` | [jeremykenedy/lumen-breaker](https://github.com/jeremykenedy/lumen-breaker) | Autonomous brick breaking through 24 stages with up to eight balls, power ups and adjustable brick materials |
 | `nibbles-hd` | Nibbles HD | `com.jeremykenedy.nibbleshd` | [jeremykenedy/nibbles-hd](https://github.com/jeremykenedy/nibbles-hd) | Original autonomous matte snakes with real food, growth, collisions and fresh rounds |
 
 Aerial Views installs from its author's own release, pinned by tag and SHA-256
@@ -205,34 +205,25 @@ Install with `firetv-screensavers --install=skycast-weather --yes` and select se
 
 The signed public APK and checksum were downloaded and verified before registration. Source film is 25fps; separate clean physical API28 compositor samples measured about25 presents/s with weather hidden. Normal idle activation, functional controls and limitations are documented in the [tagged verification guide](https://github.com/jeremykenedy/skycast-weather/blob/v1.0.0/docs/verification.md). This does not claim every-device or native4K support. Weather and city search use Open-Meteo; the background is a separate ambient film, not a view of the forecast city. Free endpoint service conditions include noncommercial use.
 
-## Hearth Presence 1.1
+## Hearth Presence 1.2.0
 
-The reviewed install baseline is the public 1.1.0/code 7 APK, 121,223,466 bytes,
-SHA-256 `9541eb4fe2f4d7d69ac1f85b38144f5b5926274291ebec796d8150d27e07b781`.
-Its eleven settings keys and production signer are unchanged. Wood now honors
-the existing Small/Medium/Large flame-size preference above fixed logs; Medium
-keeps the original recording. Traditional gas height remains unsupported.
-Modern linear fire remains the credited wood-emission composite, not new filmed
-gas. Audible crackle quality, owner-wide visual acceptance and thermal durability
-remain unverified. Latest-update checks still consult current published releases
-independently of the reviewed installation baseline.
+Install with `firetv-screensavers --install=hearth-presence` and select it separately with `screensaver --set=hearth-presence`. The reviewed [1.2.0 release](https://github.com/jeremykenedy/hearth-presence/releases/tag/v1.2.0) uses code 8, 14,768,362 bytes and SHA-256 `66efd76697032755bd8c8ea863d21c5e9472d5bcea00198ff5958a9d1beb08c9`.
 
-Install or replace with `firetv-screensavers --install=hearth-presence`; selection
-is separate. [Tagged app contract](https://github.com/jeremykenedy/hearth-presence/blob/v1.1.0/docs/INTEGRATION.md).
+Choose **Configure** in Toolkit to read the expanded settings from the installed provider. See [Scene updates](#scene-updates) for every available control. The current gallery image comes from its native Google TV API 34 Preview with matching rendering code and scene assets.
 
+The modern linear fire uses the credited wood-emission composite. See the app's tagged NOTICE for material sources.
 
-## Nibbles HD 1.0
+## Nibbles HD 1.1.0
 
-Install with `firetv-screensavers --install=nibbles-hd` and select separately with `screensaver --set=nibbles-hd`. The reviewed baseline pins the signed 1.0.0/code 3 APK: 41,727 bytes, SHA-256 `c49bc22e5cbf5067da4bbcb1cd63140d31b0a49a83f6826e111986ee4b7d7971`. Signer SHA-256 is `cdf8f4f4fd70dbb133fe8b05b6ab165eb3e98b033ddcb7d305cf0d84d874bc75`; minimum/target SDK is 23/36. Runtime has no requested permissions, network client, ads or tracking. The [tagged integration contract](https://github.com/jeremykenedy/nibbles-hd/blob/v1.0.0/docs/integration-contract.md) defines its eight-key local provider.
+Install with `firetv-screensavers --install=nibbles-hd` and select it separately with `screensaver --set=nibbles-hd`. The reviewed [1.1.0 release](https://github.com/jeremykenedy/nibbles-hd/releases/tag/v1.1.0) uses code 4, 45,823 bytes and SHA-256 `706f36d98cec01114de6cd46489a8a32cf286fd7b42e11a6eff8d9d33ade5d1c`.
 
-Native settings control speed, snake count, palette, stage, board scale, effects, lighting and randomization. Fire TV UI resolves the app-owned settings. Toolkit retains its existing installation and selection flows. The native gallery uses actual physical API 30 matte code 2, whose game/renderer/provider/Dream/Preview source and class bytes are identical to public code 3. Exact code 3 metadata/settings/Preview/credits/retention passed on the API 34 emulator. Physical normal idle/moving evidence belongs to equivalent code 2; mixed short pacing samples do not establish universal 60 FPS, 4K or thermal endurance. [Verification and device limits](https://github.com/jeremykenedy/nibbles-hd/blob/v1.0.0/docs/verification.md).
+Choose **Configure** in Toolkit to read the expanded settings from the installed provider. See [Scene updates](#scene-updates) for every available control. The current gallery image comes from its native Google TV API 34 Preview with matching rendering code and scene assets.
 
+## Lumen Breaker 1.1.0
 
-## Lumen Breaker 1.0
+Install with `firetv-screensavers --install=lumen-breaker` and select it separately with `screensaver --set=lumen-breaker`. The reviewed [1.1.0 release](https://github.com/jeremykenedy/lumen-breaker/releases/tag/v1.1.0) uses code 4, 222,007 bytes and SHA-256 `b67d0ae49f43b75321dc407aab66c22693d94b9295d3c62da2802de6c4e620b6`.
 
-Install with `firetv-screensavers --install=lumen-breaker` and select separately with `screensaver --set=lumen-breaker`. The reviewed public 1.0.0/code 3 APK is 74,551 bytes, SHA-256 `fc0513f85fc8563cd8463546108bbf5ea9c459ab72465c669b126fcc6c14269c`. Its certificate is `d3404786108a0b54fab7bedb1119d3851bd688cdea9c4712155a9582852182e4`, with minimum/target SDK 23/36 and no requested permissions.
-
-The local provider at `content://com.jeremykenedy.lumenbreaker.settings/settings` has nine keys: speed, palette, layout, density, balls, effects, brightness, drift and randomize_all. The first eight support Random; randomize_all is a strict boolean defaulting false. Native controls retain their own validation and persistent state. The gallery uses the exact public code 3 API 34 native screenshot without scene edits. Physical API 30 Preview and normal five-minute Dream evidence belongs to runtime-equivalent code 2; all seven runtime Java files and fifteen non-resource compiled classes match code 3. No physical API 28, 4K or universal frame-rate claim is made. See the [tagged verification](https://github.com/jeremykenedy/lumen-breaker/blob/v1.0.0/docs/verification.md) and [preview provenance](https://github.com/jeremykenedy/lumen-breaker/blob/v1.0.0/art/screenshots/provenance.json).
+Choose **Configure** in Toolkit to read the expanded settings from the installed provider. See [Scene updates](#scene-updates) for every available control. The current gallery image comes from its native Google TV API 34 Preview with matching rendering code and scene assets.
 
 ## Alloy Tide
 
@@ -273,3 +264,34 @@ Install [Koi Pond 1.2.0](https://github.com/jeremykenedy/koi-pond/releases/tag/v
 4. Reopen [Configure](DESKTOP.md#configure-a-screensaver) in Toolkit to reload the TV’s 21 settings and adjust individual options. The desktop **Preview** shows a catalog sample. The live preview runs on the TV.
 
 [![Maple rain in the live Koi Pond gallery on Fire TV](../art/screenshots/koi-pond-1.1-maple-firetv.png)](https://github.com/jeremykenedy/koi-pond/blob/v1.1.0/docs/CONFIGURATION.md#live-looks)
+
+## Scene updates
+
+Update an installed scene from **Screensavers > Update**, or check **Update TV apps** for a newer published version. After installation, choose **Configure** to read the controls from that screensaver. Opening Configure preserves the current values. Your active screensaver stays selected until you choose another one.
+
+These reviewed releases are available from Toolkit. Their updated images in the [repository gallery](SCREENSAVER-GALLERY.md) come from native Android previews. The [capture record](screenshots/screensaver-refresh-provenance.json) links each image to its signed release and verified rendering code.
+
+| Scene | Release | Available controls |
+| --- | --- | --- |
+| Aqua Surface Drift | [1.2.0](https://github.com/jeremykenedy/aqua-surface-drift/releases/tag/v1.2.0) | Water environment, Light, Ripple density, Water movement, Sunlight shimmer, View, Randomize all settings each start, Water depth, Wave height, Sky reflection, Underwater light, Rendering, Show clock |
+| Blue Meridian | [1.1.0](https://github.com/jeremykenedy/blue-meridian/releases/tag/v1.1.0) | Stars, Planet rotation, Camera movement, Atmosphere glow, Night lights, Cloud cover, Camera distance, Viewing latitude, Sun direction, Cloud movement, Exposure, Rendering, Randomize all settings each start |
+| Canopy Drift | [1.2.0](https://github.com/jeremykenedy/canopy-drift/releases/tag/v1.2.0) | Tree species, Season and leaf palette, Falling leaf density, Wind strength, Wind direction, Setting, Lighting, Travel through the forest, Randomize all settings each start, Show clock, Distance haze, Scene brightness, Camera travel, Water ripples, Frame rate, Falling leaf size, Canopy sway, Sunlight shafts |
+| Earthbound Orbit | [1.1.0](https://github.com/jeremykenedy/earthbound-orbit/releases/tag/v1.1.0) | Star density, Earth rotation, Atmosphere glow, Camera movement, Randomize settings each start, Moving clouds, Cloud movement, Sunlight, Framing, Exposure, Frame rate |
+| Firefly Grove | [1.1.0](https://github.com/jeremykenedy/firefly-grove/releases/tag/v1.1.0) | Firefly density, Flight speed, Glow color, Habitat, Glow bloom, Moonlight exposure, Moving ground mist, Nearby wing detail, Frame rate, Randomize all settings each start |
+| Grand Hearth | [1.1.0](https://github.com/jeremykenedy/grand-hearth/releases/tag/v1.1.0) | Scene, Mantel thickness, Burn speed, Lighting, Flame size, Flame color, Crackle, Firebox interior, Fuel bed, Flame turbulence, Rising sparks, Wood arrangement, Flame detail, Frame rate, Camera drift, Modern surround finish, Modern firebox shape, Randomize all on start |
+| Hearth Presence | [1.2.0](https://github.com/jeremykenedy/hearth-presence/releases/tag/v1.2.0) | Surround, Fire type, Flame height, Frame width, Burn speed, Flame color, Room lighting, Drifting ash, Crackle sound, Protective camera drift, Firebox interior, Fuel bed, Flame turbulence, Wood arrangement, Flame detail, Frame rate, Modern surround finish, Modern firebox shape, Randomize each start |
+| Helios Lightfield | [1.1.0](https://github.com/jeremykenedy/helios-lightfield/releases/tag/v1.1.0) | Motion speed, Light strands, Glow intensity, Color palette, Randomize settings each start, Light sculpture, Ribbon thickness, Sculpture scale, Ribbon twist, Camera movement, Background, Render resolution, Frame rate, Motion direction |
+| Ion Vault | [1.1.0](https://github.com/jeremykenedy/ion-vault/releases/tag/v1.1.0) | Palette, Bay length, Motion, Lighting, Tunnel profile, Camera path, Surface reflection, Panel material, Atmosphere, Field of view, Passage width, Light movement, Light rails, Travel direction, Frame rate, Render resolution, Randomize all on start |
+| Jellyfish Drift | [3.1.0](https://github.com/jeremykenedy/jellyfish-drift/releases/tag/v3.1.0) | Background, Jellyfish amount, Movement, Jellyfish species, Sunlight from above, Randomize all settings each start, Show clock, Bell size, Tentacle length, Ocean current, Color, Bell translucency, Marine snow, Bell contraction, Camera, Frame rate |
+| Lumen Breaker | [1.1.0](https://github.com/jeremykenedy/lumen-breaker/releases/tag/v1.1.0) | Ball speed, Palette, Formations, Brick density, Starting balls, Impact effects, Lighting, Slow board drift, Level progression, Power ups, Paddle size, Brick strength, Brick material, Cabinet, Ball trails, Level time limit, Randomize all on start |
+| Nibbles HD | [1.1.0](https://github.com/jeremykenedy/nibbles-hd/releases/tag/v1.1.0) | Game speed, Snakes, Palette, Starting stage, Board scale, Effects, Lighting, Level progression, Level duration, Food to clear level, Food density, Growth per food, Board surface, Board markings, Snake material, Randomize all on start |
+| Orbital Console | [1.1.0](https://github.com/jeremykenedy/orbital-console/releases/tag/v1.1.0) | Palette, Star field, Motion, Lighting, View, Camera travel, Planet, Planet size, Instrument activity, Render quality, Frame rate, Randomize all on start |
+| Pulse Circuit | [1.1.0](https://github.com/jeremykenedy/pulse-circuit/releases/tag/v1.1.0) | Arena, Shape density, Geometry, Motion speed, Neon palette, Pulse rhythm, Light intensity, Randomize all settings each start, Scene depth, Camera motion, Light bloom, Pulse trail length, Render detail, Frame rate |
+| Rain on Glass | [1.2.0](https://github.com/jeremykenedy/rain-on-glass/releases/tag/v1.2.0) | Window lighting, Rain density, Rain speed, Distant light, Glass focus, Randomize all settings each start, Rain type, Glass material, Gaussian background blur, Rain direction, Drop size, Runoff trails, Water refraction, Scene brightness, Window color, Frame rate |
+| Rainforest Cascade | [1.2.0](https://github.com/jeremykenedy/rainforest-cascade/releases/tag/v1.2.0) | Surroundings, Time of day, Framing, Water flow, Added mist, Sunlight shimmer, Randomize all settings each start, Distance haze, Scene brightness, Camera travel, Water ripples, Frame rate, Waterfall formation, Foam at the falls, Show clock |
+| Shark Passage | [1.1.0](https://github.com/jeremykenedy/shark-passage/releases/tag/v1.1.0) | Scene, Framing, Playback speed, Brightness, Water color, Edge shade, Shark count, Animal size, Swimming current, Sun shafts, Suspended particles, Camera movement, Mesh detail, Frame rate, Randomize all on start |
+| Signal Rain | [1.1.0](https://github.com/jeremykenedy/signal-rain/releases/tag/v1.1.0) | Stream density, Fall speed, Stream colors, Glow strength, Glyphs, Randomize all settings each start, Scene depth, Camera motion, Light bloom, Pulse trail length, Render detail, Frame rate |
+| Skyburst Nocturne | [1.1.0](https://github.com/jeremykenedy/skyburst-nocturne/releases/tag/v1.1.0) | Star density, Firework speed, Firework frequency, Firework size, Color palette, Scene brightness, Randomize all settings each start, Shell pattern, Spark detail, Smoke density, Ember trails, Wind, Gravity, Backdrop, Water reflections, Spark glow, Display choreography, Render resolution, Frame rate |
+| Slot Vision | [1.2.1](https://github.com/jeremykenedy/slot-vision/releases/tag/v1.2.1) | Machine game, Season and theme, Reel speed, Lighting, Camera movement, Background, View mode, Pause between rounds, Outcome mix, Winning effects, Cabinet finish, Accent lighting, Render quality, Handle movement, Background focus |
+| Starfield Drift | [1.2.0](https://github.com/jeremykenedy/starfield-drift/releases/tag/v1.2.0) | Star density, Drift speed, Star colors, Star brightness, Meteors, Randomize all settings each start, Show clock, Camera travel, Field of view, Nebula intensity, Star trails, Scintillation, Frame rate, Field depth, Star glow |
+| Vortex Spiral | [1.1.0](https://github.com/jeremykenedy/vortex-spiral/releases/tag/v1.1.0) | Spiral arms, Movement, Color palette, Glow brightness, Spiral winding, Randomize all settings each start, Tunnel surface, Camera motion, Field of view, Tunnel shape, Depth haze, Traveling dust, Twist amount, Frame rate, Floating clock |

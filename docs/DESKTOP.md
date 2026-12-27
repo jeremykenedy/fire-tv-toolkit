@@ -34,11 +34,11 @@ To resume, select the TV in **Overview** and choose **Connect**. Run the update 
 
 ## Preview gallery
 
-Open **Preview gallery** below **Screensavers**. You can browse all 61 scenes without connecting a TV. Search by name or turn on **Motion only** to show 24 silent Fire TV recordings. Each recording loops for eight seconds. The other 37 entries show a still image. Fireworks Bay contains bright flashes and waits for you to press Play.
+Open **Preview gallery** below **Screensavers**. You can browse all 61 scenes without connecting a TV. Search by name or turn on **Motion only** to show 24 silent native recordings. Each recording loops for eight seconds. The other 37 entries show a still image. Fireworks Bay contains bright flashes and waits for you to press Play.
 
 Choose a scene, then use **Previous** and **Next** to move through the filtered results. Press Escape or choose **Close** to stop playback. When connected, **Preview** beside a catalog entry opens the same viewer. Previewing leaves the TV and its idle settings alone.
 
-![Preview gallery on macOS](../art/screenshots/desktop-4.33.0-macos-gallery.png)
+![Preview gallery on macOS](../art/screenshots/desktop-4.34.0-macos-gallery.png)
 
 ## Installed apps
 
@@ -82,6 +82,8 @@ Toolkit checks that the copy matches before giving it the requested name. Existi
 
 ## Configure a screensaver
 
+[Scene updates](SCREENSAVERS.md#scene-updates) lists the reviewed versions and their available controls. Toolkit reads each installed provider so new controls appear after a screensaver update.
+
 Connect to a TV, open **Screensavers**, find an installed scene such as Koi Pond and choose **Configure**. Check the TV shown beside the preview. The controls and their current values come from that installation.
 
 1. Choose a setting. For example, change **Sky** from **Local time** to **Night**.
@@ -110,7 +112,7 @@ Connect your TV, then open Setup assistant. Choose a screensaver, a home screen 
 
 Open Guided updater to select supported apps already installed on the TV and revisit timer, Alexa, optimization or protection settings. Choices start unchanged. It downloads supported GitHub releases and verifies each APK against a published or pinned SHA-256. Apps pinned to a specific version require a toolkit update to change that version; other supported apps use their latest published release. App data is retained where Android permits. The desktop releases button opens GitHub so you can download a newer toolkit version.
 
-![Toolkit 4.33.0 guided updater on macOS](../art/screenshots/desktop-4.33.0-macos-update.png)
+![Toolkit 4.34.0 guided updater on macOS](../art/screenshots/desktop-4.34.0-macos-update.png)
 
 ## Advanced settings
 

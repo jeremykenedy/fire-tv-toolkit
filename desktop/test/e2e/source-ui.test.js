@@ -106,6 +106,7 @@ test('native desktop source setup follows saved TV selection and preserves Home'
     if (process.env.TOOLKIT_SOURCE_UI_CAPTURE_ALL === '1') {
       for (const view of ['live', 'overview', 'gallery', 'screensavers', 'settings', 'setup', 'update', 'about', 'published']) {
         await page.locator(`[data-view="${view}"]`).click();
+        if (view === 'gallery') await page.locator('.preview-tile img').evaluateAll(images => Promise.all(images.slice(0, 6).map(image => image.decode())));
         await page.screenshot({ path: path.join(output, `source-ui-${view}.png`) });
       }
       await page.locator('[data-view="home"]').click();

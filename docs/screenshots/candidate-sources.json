@@ -66,26 +66,44 @@
     "state": "Signed public release verified on Fire TV."
   },
   "shark-passage": {
-    "capture": "Shark Passage 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with the whale shark scene.",
-    "source_sha256": "c7dacad4c2ae78b5ab01fb7cc8bc834cdcb1986c856cfab87f85fea4b1ac63a9",
-    "raw_source": "art/screenshots/preview-firetv.png",
-    "thumbnail_sha256": "59a8c9bd085e17c267112c97ee0e8a81dd5f50f92fbb3c83f8d299bf564267bc",
-    "source_repository": "https://github.com/jeremykenedy/shark-passage/tree/v1.0.0",
-    "release": "https://github.com/jeremykenedy/shark-passage/releases/tag/v1.0.0",
-    "apk_sha256": "a3bbd5785623768041a752f390fa589e711c7ad45abf71e6005e852f34d6491d",
-    "apk_bytes": 42132519,
-    "state": "Signed public release verified on Fire TV."
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "206b9ffc125005534e6f79d54b18db983bfb2cb4ddd07ffff8dd34a594ef0e10",
+    "thumbnail_sha256": "e1789ae393d54b7eda5769e770dbb79a21a966fbc533a07e6affc60639ee4e6b",
+    "responsive_sha256": {
+      "desktop": "324a4f472fc5988c453f41780c3c3ca4c407e1757164def22a1491de25b0a886",
+      "tablet": "15e657e1c25e034c56e85e8775a15215012fc2d5c67b31c5ee534355068e91d6"
+    },
+    "source_repository": "https://github.com/jeremykenedy/shark-passage/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/shark-passage/releases/tag/v1.1.0",
+    "apk_sha256": "4bc23f9549b746308fea63a9e86bc8fc458c53bc8cf8252b3a8672aebbfcb8a2",
+    "apk_bytes": 74724,
+    "signer_sha256": "f43eaf6b930277a431a6be857d9bd5021dbe75cfaffdd5e697e1d4419cbbcbc1",
+    "package": "com.jeremykenedy.sharkpassage",
+    "dreamComponent": "com.jeremykenedy.sharkpassage/.PassageDreamService",
+    "settingsSchema": "content://com.jeremykenedy.sharkpassage.settings/schema",
+    "settingsCount": 15,
+    "minSdk": 23,
+    "targetSdk": 36
   },
   "grand-hearth": {
-    "capture": "Grand Hearth 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with the Gothic mantel.",
-    "source_sha256": "fc48e7197c0b89779f3d1ef65d0d2e31e293611b8c9a46648d625b75cd963586",
-    "raw_source": "art/screenshots/preview-firetv.png",
-    "thumbnail_sha256": "71fbf21ed24d5d8041e96401c291502fda7865383ae3fab6f8396b0532aaec70",
-    "source_repository": "https://github.com/jeremykenedy/grand-hearth/tree/v1.0.0",
-    "release": "https://github.com/jeremykenedy/grand-hearth/releases/tag/v1.0.0",
-    "apk_sha256": "9a9f48b032dee08ee23ad61cb23eab307b3c4a6eb26ba5c8bac921c4324b1823",
-    "apk_bytes": 45442403,
-    "state": "Signed public release verified on Fire TV."
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "a2e3a4532cebe5669109ac6c625b072a7c619c9401e4a74001b5342c2152e765",
+    "thumbnail_sha256": "bbf107223169287f39daace4d2b9d71b5ad44b64f77c2f12cce1f791b15068bb",
+    "responsive_sha256": {
+      "desktop": "5755a0a1f153329d779807be4b87c9913f7c0302d5496301dc3bf84fc4dd5c24",
+      "tablet": "28a152455ea10a0e4c88d76cc04ccb72eb3009553319cd8662bcfb8083731355"
+    },
+    "source_repository": "https://github.com/jeremykenedy/grand-hearth/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/grand-hearth/releases/tag/v1.1.0",
+    "apk_sha256": "de4f4b4bca5981759bc8687251aff06b18d81cab72820821009c3a56523765d3",
+    "apk_bytes": 11203881,
+    "signer_sha256": "f2946460df478a9c264088fed79c4503a07ed2ea0272b58a0bfaa8af160f918c",
+    "package": "com.jeremykenedy.grandhearth",
+    "dreamComponent": "com.jeremykenedy.grandhearth/.GrandDreamService",
+    "settingsSchema": "content://com.jeremykenedy.grandhearth.settings/schema",
+    "settingsCount": 18,
+    "minSdk": 23,
+    "targetSdk": 36
   },
   "pipe-foundry": {
     "capture": "Pipe Foundry 1.0.0 on a physical Fire TV AFTDEC012E API 30. Captured at 1920x1080 with four pipes.",
@@ -154,15 +172,24 @@
     "state": "Signed public release verified on Fire TV."
   },
   "orbital-console": {
-    "capture": "Orbital Console 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales the 1280x720 render to 1920x1080.",
-    "source_sha256": "43925d5b5c1b8d2b40fdb7bf4a53a137b7e62586c5c6c39fd7db595b2ce037ff",
-    "raw_source": "art/screenshots/preview-firetv.png",
-    "thumbnail_sha256": "c2183759f31c437bc09e00a49ba1444d57def3b08c3302634180f92b7f44ce71",
-    "source_repository": "https://github.com/jeremykenedy/orbital-console/tree/v1.0.0",
-    "release": "https://github.com/jeremykenedy/orbital-console/releases/tag/v1.0.0",
-    "apk_sha256": "bd0681ab876096e62b39657e233ea56f629465e605e137523dc88a813793b0ac",
-    "apk_bytes": 1147880,
-    "state": "Signed public release verified on Fire TV."
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "ecd0d52c0418664207fad4b2bf6b96db0f3343694ea2e3bda34638a7cd59f12b",
+    "thumbnail_sha256": "9843c882c820b93940aa96b92a28356b8a06a31be5f5729a7edce9793b721b9d",
+    "responsive_sha256": {
+      "desktop": "87f10dec06d987a14e1bb4aff00e80d7d97838abb2f08accbbf7cb362f8e77fc",
+      "tablet": "56ce359044f08aac9a0f76bbfa71633dfa4ce194b424a7927a8b15835522e06e"
+    },
+    "source_repository": "https://github.com/jeremykenedy/orbital-console/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/orbital-console/releases/tag/v1.1.0",
+    "apk_sha256": "89645facd8350a2ddce1b04224ed6bf3c7cf4f88922ab6944573fc8867ab52fa",
+    "apk_bytes": 3077158,
+    "signer_sha256": "0bc2dd70e86503a27213b776893daefcfeb25cfdc553876b8d676a1955a0d6cb",
+    "package": "com.jeremykenedy.orbitalconsole",
+    "dreamComponent": "com.jeremykenedy.orbitalconsole/.ConsoleDreamService",
+    "settingsSchema": "content://com.jeremykenedy.orbitalconsole.settings/schema",
+    "settingsCount": 12,
+    "minSdk": 23,
+    "targetSdk": 36
   },
   "night-gallery": {
     "capture": "Night Gallery 1.0.0 on a physical Fire TV AFTALMO API 28. The TV scales the 1280x720 render to 1920x1080.",
@@ -187,15 +214,24 @@
     "state": "Signed public release verified on Fire TV."
   },
   "ion-vault": {
-    "capture": "Ion Vault 1.0.0 on a physical Fire TV AFTALMO API 28. The TV scales the 1280x720 render to 1920x1080.",
-    "source_sha256": "2cec313dd6873110285fd3382138d31e1cc3d7983b7263980a125709b3686089",
-    "raw_source": "art/screenshots/preview-firetv.png",
-    "thumbnail_sha256": "f2d680af615df2788a374e11005b9920fd772a22883d7e51dc4c7ad3f689b320",
-    "source_repository": "https://github.com/jeremykenedy/ion-vault/tree/v1.0.0",
-    "release": "https://github.com/jeremykenedy/ion-vault/releases/tag/v1.0.0",
-    "apk_sha256": "b8a9b092b1958438a5ae7aa59d175155aac6eaf3fa98ccc8e92c46fc948e0e8e",
-    "apk_bytes": 91108,
-    "state": "Signed public release verified on Fire TV."
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "ee0dc2e01b48f80cadf143bdb7cdd0373a858280bba46a35a5df62a3bda8bf68",
+    "thumbnail_sha256": "11bfd5715be4a807dba3e53fa401a8574043c4eaeb2bf6cb22690103d45a7d4c",
+    "responsive_sha256": {
+      "desktop": "e62586ffc0b753bfc33ea3e7b0acb91f152c08d3d3ec39916fdba6578354ba65",
+      "tablet": "0efbc65af6cd38c22aa438d1cadeeb58860c1d5bccbe34da232de5b2ad66c5d0"
+    },
+    "source_repository": "https://github.com/jeremykenedy/ion-vault/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/ion-vault/releases/tag/v1.1.0",
+    "apk_sha256": "e07cc82e8366f2ca99c543e6cb9bf24d49e39693e5cbf7d3d5e546d4add87365",
+    "apk_bytes": 123876,
+    "signer_sha256": "bb5e1e5b3f7522e4a3d9d829ed96ad5d20cac5b4555c7b8ab6e5db32e593e2a4",
+    "package": "com.jeremykenedy.ionvault",
+    "dreamComponent": "com.jeremykenedy.ionvault/.VaultDreamService",
+    "settingsSchema": "content://com.jeremykenedy.ionvault.settings/schema",
+    "settingsCount": 17,
+    "minSdk": 23,
+    "targetSdk": 36
   },
   "harbor-lights": {
     "capture": "Harbor Lights 1.0.0 on a physical Fire TV AFTDEC012E API 30. The TV scales the 1280x720 render to 1920x1080.",
@@ -275,33 +311,45 @@
     "state": "Signed public release verified on Fire TV."
   },
   "slot-vision": {
-    "capture": "Native Google TV API34 emulator1920x1080display1280x720internal; classic casino jackpot",
-    "source_sha256": "7ed36dfe88e85d04e809505a62b2008cb3ae2f7a1325b614652a54550126c95d",
-    "thumbnail_sha256": "5f32b6b551a87236f888b816b29bdb96899e7c6cc85cff2928b7438b4584b7b8",
-    "source_repository": "https://github.com/jeremykenedy/slot-vision/tree/v1.0.0",
-    "release": "https://github.com/jeremykenedy/slot-vision/releases/tag/v1.0.0",
-    "apk_sha256": "0ee21b586f3b306e6da57cacc149bebece35a01e6ef2c7af1512c0ddc51354e4",
-    "apk_bytes": 62076478,
-    "state": "Published signed release independently downloaded and verified; physical cabinet and fullscreen pacing near30buffers/s; hostintegrationinprogress"
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "b52b2957e07621297dbf3239605b30f6a1d0a85e15162570c6c1928ddb1d00bd",
+    "thumbnail_sha256": "e6e8f02d4d2ac03f7586cf6a3b901771d2304381d9447a00f1f470ed6f4e972b",
+    "responsive_sha256": {
+      "desktop": "84bc06d029f517f551c91bc9456e3a98452180158ee90405da2a24570bef92e1",
+      "tablet": "5b2828d51d4d7e424b667ca067714240ea8c0bb0930f63b9139ef10d9c0bcb41"
+    },
+    "source_repository": "https://github.com/jeremykenedy/slot-vision/tree/v1.2.1",
+    "release": "https://github.com/jeremykenedy/slot-vision/releases/tag/v1.2.1",
+    "apk_sha256": "8b17cf89719325da5df7f3a4d7ac233292f24e72245150f5b4d44e141b613beb",
+    "apk_bytes": 64153150,
+    "signer_sha256": "176eb0d1d7d22fa055874b23ec2e311877f54af83bb4bc8751a170765335a6f6",
+    "package": "com.jeremykenedy.reelatrium",
+    "dreamComponent": "com.jeremykenedy.reelatrium/.ReelAtriumDreamService",
+    "settingsSchema": "content://com.jeremykenedy.reelatrium.settings/schema",
+    "settingsCount": 15,
+    "minSdk": 23,
+    "targetSdk": 36
   },
   "hearth-presence": {
-    "capture": "Unretouched physical Fire TV AFTDEC012E API 30, exact 1.1.0/code 7 Large wood Preview,1920x1080; gallery files are plain resized derivatives.",
-    "source_sha256": "db8e739a682b636db28d15b7fbdacdd2189e1ae31365999e7a6528813311df35",
-    "raw_source": "art/screenshots/hearth-presence-wood-large-fire-tv-api30.png",
-    "thumbnail_sha256": "21757c92e919d126fa3cbbc95e49ec1a437fe2c616c4d311a4a203ef82c392aa",
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "fad35436dc459445a35283875c2c28621c2ba764ab5b97e5e797cb004fcb1029",
+    "thumbnail_sha256": "2cd1726ee7667d0067f8961f7669a42e6b95f0e525a1321b7f2cadbbfed17add",
     "responsive_sha256": {
-      "desktop": "669da9a79739655a1f884d503197be3fb716e307b49d52a9ce55050dfbccd046",
-      "tablet": "4e21c147ebdede57351ee8712fdf2f3bd5f48d2c1b85a8c00bc0f54f9cd5c318"
+      "desktop": "50237b5d5c5c3829142266864e560f483ecf265ee90138fda1f0e95064a1a958",
+      "tablet": "4fbe639bb2ccf8944ec8fecff8baef7b7179593b1e14059922fb416fd3ac171d"
     },
-    "source_repository": "https://github.com/jeremykenedy/hearth-presence/tree/v1.1.0",
-    "source_image": "https://github.com/jeremykenedy/hearth-presence/blob/v1.1.0/art/screenshots/physical7-wood-large.png",
-    "release": "https://github.com/jeremykenedy/hearth-presence/releases/tag/v1.1.0",
-    "apk_sha256": "9541eb4fe2f4d7d69ac1f85b38144f5b5926274291ebec796d8150d27e07b781",
-    "apk_bytes": 121223466,
-    "credit": "Wood footage by free video library (2018), CC BY 3.0; height adaptation and native screenshot resized. See tagged upstreamNOTICE.",
-    "attribution_notice": "https://github.com/jeremykenedy/hearth-presence/blob/v1.1.0/NOTICE",
-    "settings_schema_count": 11,
-    "state": "Published signed artifact independently downloaded and verified; physical remote/normalDream and preservation passed. New filmed linear gas, audible crackle quality, owner-wide visual acceptance and thermal durability remain open."
+    "source_repository": "https://github.com/jeremykenedy/hearth-presence/tree/v1.2.0",
+    "release": "https://github.com/jeremykenedy/hearth-presence/releases/tag/v1.2.0",
+    "apk_sha256": "66efd76697032755bd8c8ea863d21c5e9472d5bcea00198ff5958a9d1beb08c9",
+    "apk_bytes": 14768362,
+    "signer_sha256": "91128471b54e0c2cc28cb0400ebb5bd8e2b7f2509ba0b6d5ed0507f59752d5cf",
+    "package": "com.jeremykenedy.hearthpresence",
+    "dreamComponent": "com.jeremykenedy.hearthpresence/.HearthDreamService",
+    "settingsSchema": "content://com.jeremykenedy.hearthpresence.settings/schema",
+    "settingsCount": 19,
+    "minSdk": 23,
+    "targetSdk": 36,
+    "credit": "Wood footage by free video library (2018), CC BY 3.0; height adaptation and native screenshot resized. See tagged upstreamNOTICE."
   },
   "pipeworks-dream": {
     "capture": "2026-10-22 physical Fire TV AFTDEC012E API30 exact final 1.1.0 Preview; 1920x1080 capture resized to 1280x720, 544x306 and 400x225 without scene changes",
@@ -319,35 +367,65 @@
     "state": "Published signed APK independently downloaded and verified; exact physical update, Preview/Credits/Dream/Back, moving review and preference/system restoration passed. Existing latest-release installer preserved."
   },
   "rain-on-glass": {
-    "capture": "Native Android TV or Google TV emulator output",
-    "source_sha256": "56ad96444cb193dcc57cf0d182ee67f50f379e327cb72f06e685797f19f92fbe",
-    "source_repository": "https://github.com/jeremykenedy/rain-on-glass/pull/2",
-    "state": "Candidate native rendering; final release and physical acceptance pending"
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "60ae83e268737dfa57905d19ea9309f0bf2efc662d78118feab1b4458d9c437a",
+    "thumbnail_sha256": "91ab9c5bd6c083785fd04f7d6cd795c054429d8dc6b7221cea36572fd9272552",
+    "responsive_sha256": {
+      "desktop": "59e4186d1b9ccbaabad2eed359d212b8105bd5386459cf1e48c2df83c3769fd8",
+      "tablet": "9d33b01d8a11a67f00f605aa448290205590bf56848a0dfc571417103079ea3e"
+    },
+    "source_repository": "https://github.com/jeremykenedy/rain-on-glass/tree/v1.2.0",
+    "release": "https://github.com/jeremykenedy/rain-on-glass/releases/tag/v1.2.0",
+    "apk_sha256": "80e33ce6031206477d381283e1a7ae4aa84d26ffbd8feb96021ca6b3d258ea1f",
+    "apk_bytes": 2225575,
+    "signer_sha256": "e2bcdfc6cd28fdd22288c50514e222f83108e418742c380067619b636e9f600f",
+    "package": "com.jeremykenedy.rainonglass",
+    "dreamComponent": "com.jeremykenedy.rainonglass/.RainDreamService",
+    "settingsSchema": "content://com.jeremykenedy.rainonglass.settings/schema",
+    "settingsCount": 16,
+    "minSdk": 23,
+    "targetSdk": 36
   },
   "blue-meridian": {
-    "capture": "Unretouched physical Fire TV AFTDEC012E API 30, actual 1920x1080, 1.0.1/code2 settled Preview. Gallery files are plain resizes.",
-    "source_sha256": "32e8fbe4c354edbf3873a4dd0fa18c1e4b12603219c799a756003262554b614c",
-    "raw_source": "art/screenshots/blue-meridian-fire-tv-api30.png",
-    "source_repository": "https://github.com/jeremykenedy/blue-meridian/tree/v1.0.1",
-    "release": "https://github.com/jeremykenedy/blue-meridian/releases/tag/v1.0.1",
-    "apk_sha256": "7f3b575f45d7afa5ca68ff8510d84f5b42c6ac6c3c21903628898f6a5dff5ec2",
-    "apk_bytes": 2569417,
-    "thumbnail_sha256": "e0f03d64d7586649f1f818f2887fe5a8d9420611cbaf1eb80369f1af9881df87",
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "c9034f24e4e5ca21e5cece1d76da4a95ac002856b82d681d946aecfd997d064f",
+    "thumbnail_sha256": "1b15a57b2f3846da25767a8b73a8b5f93a3cfc81503d4ea069ff560524021e3c",
+    "responsive_sha256": {
+      "desktop": "51b39489c73f5213db66908ec8f0f229eecef41353789e17dd25c1b4aaccd378",
+      "tablet": "77a09cbe8449de1b00201b828a483bd4ff673c4308ffc634e467b9e0ffd1cbd5"
+    },
+    "source_repository": "https://github.com/jeremykenedy/blue-meridian/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/blue-meridian/releases/tag/v1.1.0",
+    "apk_sha256": "8fe46e0724314e364e8c27c2104d143009d5f744d62a1794ff13359718c7a308",
+    "apk_bytes": 2593993,
+    "signer_sha256": "fd9f06897858edb096cee21a06c3341b7725117349a8597b66875bcd329ac706",
     "package": "com.jeremykenedy.bluemeridian",
     "dreamComponent": "com.jeremykenedy.bluemeridian/.BlueMeridianDreamService",
     "settingsSchema": "content://com.jeremykenedy.bluemeridian.settings/schema",
+    "settingsCount": 13,
     "minSdk": 23,
+    "targetSdk": 36,
     "credit": "NASA Blue Marble and Black Marble imagery; source and modifications: https://github.com/jeremykenedy/blue-meridian/blob/v1.0.1/docs/MEDIA.md"
   },
   "rainforest-cascade": {
-    "capture": "Physical Fire TV AFTDEC012E API30 garden daylight wide framing natural speed; original animated matte garden, not real footage",
-    "source_sha256": "214dd8d65d6c5380de0ef96b29686b13c73e309d62d38df08f0c1a9516365c29",
-    "thumbnail_sha256": "9103e4cbc11430831bfb60571b4e86a11a7705e54115d9d1f98c18d77ec7551d",
-    "source_repository": "https://github.com/jeremykenedy/rainforest-cascade/tree/v1.1.0",
-    "release": "https://github.com/jeremykenedy/rainforest-cascade/releases/tag/v1.1.0",
-    "apk_sha256": "88602f840deae1e9a7fa8de5b1dda03601c70d0d70399ab11262e1817e7de31f",
-    "apk_bytes": 72053957,
-    "state": "Published downloaded/checksummed signed artifact physically tested; existing registry fetches latest release"
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "86682ab1e9859ebedaa3ded099201c25eb13748df0da458d045cde98c790ca26",
+    "thumbnail_sha256": "1f6895ad2dd2d8ac42888ba619f1aa04b8b55f9660ff8f6eda1bd1d734497713",
+    "responsive_sha256": {
+      "desktop": "29f4a8e81453f6ca9836fe89ccc48d42891ae0a89f2af8c6453b50f13a758196",
+      "tablet": "9b0dd4f73412012bea8b79ab1f59a89e5ee3c4812eac22215524cc0dc2fe6913"
+    },
+    "source_repository": "https://github.com/jeremykenedy/rainforest-cascade/tree/v1.2.0",
+    "release": "https://github.com/jeremykenedy/rainforest-cascade/releases/tag/v1.2.0",
+    "apk_sha256": "748860698a156376042615d0580d5e1ffecc0348a44f22f837c1e544962eeabe",
+    "apk_bytes": 6419725,
+    "signer_sha256": "4818ad1fb9c91392b47d28fb84113640dfdc386d642890d980dd632637161400",
+    "package": "com.jeremykenedy.rainforestcascade",
+    "dreamComponent": "com.jeremykenedy.rainforestcascade/.WaterfallDreamService",
+    "settingsSchema": "content://com.jeremykenedy.rainforestcascade.settings/schema",
+    "settingsCount": 15,
+    "minSdk": 23,
+    "targetSdk": 36
   },
   "twilight-hearth": {
     "capture": "2026-10-16 physical Fire TV AFTDEC012E API30 modern/bright Preview after 40-second settle; 1920x1080 capture resized to1280x720,544x306,400x225 without scene changes",
@@ -386,13 +464,24 @@
     "state": "Published exact signed artifact independently verified. Final code 4 controls/Preview/retention passed; natural idle evidence is equivalent code 2, not a new final4 idle run. Original renderer unchanged; API 28 default 17-18 presents/s, no performance-upgrade claim."
   },
   "jellyfish-drift": {
-    "capture": "Actual physical Fire TV output with clock disabled; resized without scene changes",
-    "source_sha256": "18c2334c2bf93250947a68f6201733da8c6768543e4f4e2f63dd65d9fc3ef39d",
-    "thumbnail_sha256": "776ec2837f6a235a0f5164332a5a6719c4e7262c1e8f459cef4b5377f28ef459",
-    "source_repository": "https://github.com/jeremykenedy/jellyfish-drift/blob/v3.0.0/art/screenshots/physical-classic-clock-off.png",
-    "release": "https://github.com/jeremykenedy/jellyfish-drift/releases/tag/v3.0.0",
-    "apk_sha256": "2e3a8e5ad912b40bb614568e83c0f752b26e5be3bf9e8f06bb02e917063e3cb2",
-    "apk_bytes": 1242197
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "b0f4f30af76919bfba094958db050827bec42b8e4735639252f3e92d69117dce",
+    "thumbnail_sha256": "99bff2119c46e497b5a5f07b8ac9d73ea89309812e8afd2622bd3bced07dcc51",
+    "responsive_sha256": {
+      "desktop": "574832b25880194868423540cef6c4b358c5ca734ed02c7c0666b84b04527b18",
+      "tablet": "52671341d92a91e6f92adde9ae46fd4b8ab3e9215c9f314b73fb4c0a0be2dd66"
+    },
+    "source_repository": "https://github.com/jeremykenedy/jellyfish-drift/tree/v3.1.0",
+    "release": "https://github.com/jeremykenedy/jellyfish-drift/releases/tag/v3.1.0",
+    "apk_sha256": "dfc2718572f2c148cc368d95fbae0a6d0a4695a5d29d6ccc786544e41e544558",
+    "apk_bytes": 1291538,
+    "signer_sha256": "eba70847a8e5fc55507fdf86d18bfe36ed9ae753e1e0e2ae4807676722ef949e",
+    "package": "com.jeremykenedy.jellyfishdrift",
+    "dreamComponent": "com.jeremykenedy.jellyfishdrift/.JellyfishDreamService",
+    "settingsSchema": "content://com.jeremykenedy.jellyfishdrift.settings/schema",
+    "settingsCount": 16,
+    "minSdk": 23,
+    "targetSdk": 36
   },
   "jellyfish-drift-v2": {
     "capture": "Actual physical Fire TV output with clock disabled; resized without scene changes",
@@ -444,45 +533,245 @@
     "credit": "Film by anotherview,CC BY3.0,https://www.youtube.com/watch?v=kKPvF0rwqHA; edited silent loop, screenshot resized. Weather: Open-Meteo,CC BY4.0; free API service terms separate."
   },
   "nibbles-hd": {
-    "capture": "Actual physical Fire TV AFTDEC012E/API30,1920x1080 matte code2; public3 game/renderer/options/provider/Preview/Dream source and class bytes are identical. Plain resized derivatives, no retouching.",
-    "raw_source": "art/screenshots/nibbles-hd-physical-runtime-equivalent-1080p.png",
-    "source_sha256": "4db4f6d7ea407a997c15c00c851b749aa5ef365b79bb99c358b4b4ce727be432",
-    "thumbnail_sha256": "53cfdea2254a66db534b3afbc85af35ae1bbc1ef285b653bf73710bd2bfc0cdd",
-    "source_repository": "https://github.com/jeremykenedy/nibbles-hd/blob/v1.0.0/art/screenshots/default-physical-1080p.png",
-    "release": "https://github.com/jeremykenedy/nibbles-hd/releases/tag/v1.0.0",
-    "apk_sha256": "c49bc22e5cbf5067da4bbcb1cd63140d31b0a49a83f6826e111986ee4b7d7971",
-    "apk_bytes": 41727,
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "f067460d2ebd33106568e14cf8dfa95ef65cfcf1e661bbf4ec82aed98b1b7b9c",
+    "thumbnail_sha256": "19be4bb56e8d39e81fc7a99cb1b841a04e054c2c6d8aa6b40b267b52eda1f35b",
+    "responsive_sha256": {
+      "desktop": "16ae264ad5562c689596b1c006f72235c44a26b446395a43ac28757ea02557e1",
+      "tablet": "adeda5801a9b28a4d0f926c4258da809688adf0a030c90807455b13fb719eb0b"
+    },
+    "source_repository": "https://github.com/jeremykenedy/nibbles-hd/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/nibbles-hd/releases/tag/v1.1.0",
+    "apk_sha256": "706f36d98cec01114de6cd46489a8a32cf286fd7b42e11a6eff8d9d33ade5d1c",
+    "apk_bytes": 45823,
     "signer_sha256": "cdf8f4f4fd70dbb133fe8b05b6ab165eb3e98b033ddcb7d305cf0d84d874bc75",
     "package": "com.jeremykenedy.nibbleshd",
     "dreamComponent": "com.jeremykenedy.nibbleshd/.NibblesDreamService",
     "settingsSchema": "content://com.jeremykenedy.nibbleshd.settings/schema",
-    "settingsCount": 8,
+    "settingsCount": 16,
     "minSdk": 23,
     "targetSdk": 36,
     "credit": "Original game/procedural artwork by Jeremy Kenedy, Apache-2.0. See tagged LICENSE/NOTICE."
   },
   "lumen-breaker": {
-    "capture": "Actual public code 3 API 34 TV emulator native 1920x1080 Preview. Plain resized gallery derivatives; no scene edits.",
-    "source_sha256": "970ffa170c0b34f9cd6345f2bf24c2884e05406a9e6a1f602615104c7ccf5200",
-    "raw_source": "art/screenshots/lumen-breaker-code3-api34.png",
-    "thumbnail_sha256": "ee4775b172226b6adfd99c5acd0d0a495abc5dab0dd0d6477e65733be31b4b96",
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "e4f5faa8027dad1c2e6121de8b1f21e46e4283c8b9e859e054c54b3b59b79e26",
+    "thumbnail_sha256": "ae6bfcd0f5335cc05b0797ed695680cb4c56a8bb1740da0989f49d26ba263684",
     "responsive_sha256": {
-      "desktop": "8ffd48d60bb9dff617b1a166e3b947bf80d3f877110c4c036a9aa377e3c17490",
-      "tablet": "5f1e1631dc2475be580218d1156d3d06bef16fb5985074230f560680439a0ce6"
+      "desktop": "9f8dc09ce6de1b25389ac75e35db023a3810b09f2fcbf9627394656b0a672ca4",
+      "tablet": "db3b727768792505518c813ecb6885284ddcdb8a7a1b0ab50186184b60992963"
     },
-    "source_repository": "https://github.com/jeremykenedy/lumen-breaker/tree/v1.0.0",
-    "source_image": "https://github.com/jeremykenedy/lumen-breaker/blob/v1.0.0/art/screenshots/lumen-preview-code3-api34.png",
-    "release": "https://github.com/jeremykenedy/lumen-breaker/releases/tag/v1.0.0",
-    "apk_sha256": "fc0513f85fc8563cd8463546108bbf5ea9c459ab72465c669b126fcc6c14269c",
-    "apk_bytes": 74551,
+    "source_repository": "https://github.com/jeremykenedy/lumen-breaker/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/lumen-breaker/releases/tag/v1.1.0",
+    "apk_sha256": "b67d0ae49f43b75321dc407aab66c22693d94b9295d3c62da2802de6c4e620b6",
+    "apk_bytes": 222007,
     "signer_sha256": "d3404786108a0b54fab7bedb1119d3851bd688cdea9c4712155a9582852182e4",
     "package": "com.jeremykenedy.lumenbreaker",
     "dreamComponent": "com.jeremykenedy.lumenbreaker/.LumenDreamService",
     "settingsSchema": "content://com.jeremykenedy.lumenbreaker.settings/schema",
-    "settingsCount": 9,
+    "settingsCount": 17,
     "minSdk": 23,
     "targetSdk": 36,
-    "credit": "Original procedural gameplay and artwork, Apache License 2.0.",
-    "state": "Public signed artifact anonymously downloaded and verified. Final code 3 native packaging passed; runtime-equivalent code 2 passed physical API 30 Preview and normal five-minute Dream. No API 28 or 4K hardware claim."
+    "credit": "Original procedural gameplay and artwork, Apache License 2.0."
+  },
+  "aqua-surface": {
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "27ff661cd40bb0e490e2d6d0196c4590279c0e6a393afa914a653ac8d94d1351",
+    "thumbnail_sha256": "2def147e18db753c2df890c42b451fc5f5970d75fe5d8bd1f4f4471e6952fbdf",
+    "responsive_sha256": {
+      "desktop": "88b050b60a72fe4134774706f3a435f5be3a599258fff715a2233bfff1b11346",
+      "tablet": "dbb544ec7815702d5383897b31f68814345f420796be490ec2e37cf9be5ece3f"
+    },
+    "source_repository": "https://github.com/jeremykenedy/aqua-surface-drift/tree/v1.2.0",
+    "release": "https://github.com/jeremykenedy/aqua-surface-drift/releases/tag/v1.2.0",
+    "apk_sha256": "1f67718f08f8c3e5f7a9e13c6635c71540816101a50a2bf51185639d36dbf24e",
+    "apk_bytes": 78605,
+    "signer_sha256": "2ca653de0da1aff7afa4fcb7bf710e82c93ecf008601ad70b9e765d3077d1313",
+    "package": "com.jeremykenedy.aquasurfacedrift",
+    "dreamComponent": "com.jeremykenedy.aquasurfacedrift/.AquaSurfaceDreamService",
+    "settingsSchema": "content://com.jeremykenedy.aquasurfacedrift.settings/schema",
+    "settingsCount": 13,
+    "minSdk": 23,
+    "targetSdk": 36
+  },
+  "canopy-drift": {
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "f360d8866f568b1952e88866b08418457d0c6633ba0cc1001e8e8c47c292c464",
+    "thumbnail_sha256": "ef741eead7b38782a08cfe18616deb7060d286c2a91c15316bee07a946ea3372",
+    "responsive_sha256": {
+      "desktop": "4f9f5ce85bd6a640d50087c84268aabbf1a298d830bfa2a9dbaab25087a74448",
+      "tablet": "e66872a11193e374351967d876fae141c96e13fe5534b53ae2ae348c7f5c161f"
+    },
+    "source_repository": "https://github.com/jeremykenedy/canopy-drift/tree/v1.2.0",
+    "release": "https://github.com/jeremykenedy/canopy-drift/releases/tag/v1.2.0",
+    "apk_sha256": "a13aafc956aeda2cb8961a96f430eed7eca25b19fc45f552837ddcc64cb7363e",
+    "apk_bytes": 5772375,
+    "signer_sha256": "106c66f090f7b3dfd4f92290e508586825ed85a98f3d0964f393dd5ee6258668",
+    "package": "com.jeremykenedy.canopydrift",
+    "dreamComponent": "com.jeremykenedy.canopydrift/.CanopyDreamService",
+    "settingsSchema": "content://com.jeremykenedy.canopydrift.settings/schema",
+    "settingsCount": 18,
+    "minSdk": 23,
+    "targetSdk": 36
+  },
+  "earthbound-orbit": {
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "155ea940f7c642ebae3b31c054c71875ba2d4d4f63e24a97da8da0cd8804cbfa",
+    "thumbnail_sha256": "9dff2968c7e5696aeb62f21a50446ae1627d7a14f3e2b73cb261eae6f3adc30c",
+    "responsive_sha256": {
+      "desktop": "a748023d28fd118fb4d2669623d5e49a4a624ad81693cc6c06380d8365262d55",
+      "tablet": "6d714738ca94d376e47fdcfe2b736e6401d313b734bb41f98e6b1468844db80a"
+    },
+    "source_repository": "https://github.com/jeremykenedy/earthbound-orbit/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/earthbound-orbit/releases/tag/v1.1.0",
+    "apk_sha256": "f80b6e9df5e329dab624b6d788323a0a996747d0203ed909e13804864eb8d5d1",
+    "apk_bytes": 1401619,
+    "signer_sha256": "84f9545bd4740c2de26c8ab2871b020d3dee2ff49b6de1191cad0bee9743c9af",
+    "package": "com.jeremykenedy.earthboundorbit",
+    "dreamComponent": "com.jeremykenedy.earthboundorbit/.EarthboundOrbitDreamService",
+    "settingsSchema": "content://com.jeremykenedy.earthboundorbit.settings/schema",
+    "settingsCount": 11,
+    "minSdk": 23,
+    "targetSdk": 36
+  },
+  "firefly-grove": {
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "543ec02ef22fcd6b6a7f92572285b43e84fa3eb80b12e3402282e6a4bba31204",
+    "thumbnail_sha256": "cafd62ca8b87150efade7da8476ae4a07dfbdf83a9da9fedac9d8e21481ef9cb",
+    "responsive_sha256": {
+      "desktop": "c0b6466cf46ce15b3a6b3d5d47518f37cf9f3d6d2a1bc16da268a1a9d7823d45",
+      "tablet": "abf8d94ca4ea119b1821a24f22c5db88488fca2c3a7f091ade361ce68f374bdb"
+    },
+    "source_repository": "https://github.com/jeremykenedy/firefly-grove/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/firefly-grove/releases/tag/v1.1.0",
+    "apk_sha256": "ae587e44d9d4df6c5b9e74b6a96438bcd6a888ce0e9a3c7e9a4409a681f3fd8a",
+    "apk_bytes": 2147242,
+    "signer_sha256": "fc9fb2aff6c7053117f1a99a39328cabbd8b0e243929aaf186d123799cd42285",
+    "package": "com.jeremykenedy.fireflygrove",
+    "dreamComponent": "com.jeremykenedy.fireflygrove/.FireflyDreamService",
+    "settingsSchema": "content://com.jeremykenedy.fireflygrove.settings/schema",
+    "settingsCount": 10,
+    "minSdk": 23,
+    "targetSdk": 36
+  },
+  "helios-lightfield": {
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "679311b303b98fbd60cc37c1ba76d397c3621fb035d9650d062341d306459b32",
+    "thumbnail_sha256": "11943c799b66b9a092a7d05d272fc4d00ddf4fabb050bd23e88dee6c6c06aa1e",
+    "responsive_sha256": {
+      "desktop": "59a05ddc73cf5bfcff559f08745840407052bf273105fd72cc54e65d9ac94a32",
+      "tablet": "b776922c770207c0110a9bc5c1162de67919aed1ce7d266fb6b5a549939f1c7e"
+    },
+    "source_repository": "https://github.com/jeremykenedy/helios-lightfield/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/helios-lightfield/releases/tag/v1.1.0",
+    "apk_sha256": "dcc329900565814ce68db9bb44677e9784a33a9ae7b752ea909914a31e63e619",
+    "apk_bytes": 45773,
+    "signer_sha256": "83bccfc6225b62b900a5f52d42c298918c383a9390e55ec7f35feb2ebbb85b61",
+    "package": "com.jeremykenedy.helioslightfield",
+    "dreamComponent": "com.jeremykenedy.helioslightfield/.HeliosLightfieldDreamService",
+    "settingsSchema": "content://com.jeremykenedy.helioslightfield.settings/schema",
+    "settingsCount": 14,
+    "minSdk": 23,
+    "targetSdk": 36
+  },
+  "pulse-circuit": {
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "8a1b4f85feb07a70f927d83ada482a9c57cc19b32c3c5baf337e7b787ede0864",
+    "thumbnail_sha256": "aa2b4ca121a2ccbf85bb5e224f92463083b24a735b5ffa3eb06ff37e100e3644",
+    "responsive_sha256": {
+      "desktop": "18b2fe6dd00a1bf88dba1eefe75bad7b007d02fb36b40ba1a85ec1ed369f6a76",
+      "tablet": "7d2fc16e70a2b062afb7f9978b4563916eedbfa2abe53cba1c0da9349c9d71c4"
+    },
+    "source_repository": "https://github.com/jeremykenedy/pulse-circuit/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/pulse-circuit/releases/tag/v1.1.0",
+    "apk_sha256": "1397aa50fd46c968aafeb6a377e057d4eb8d79e0c556f4fbcb308f4dca2bc370",
+    "apk_bytes": 2134860,
+    "signer_sha256": "971cdd82436d4704002b1ef01804d6da91bf74a83169248f9d0d1d66d42b45b1",
+    "package": "com.jeremykenedy.pulsecircuit",
+    "dreamComponent": "com.jeremykenedy.pulsecircuit/.PulseDreamService",
+    "settingsSchema": "content://com.jeremykenedy.pulsecircuit.settings/schema",
+    "settingsCount": 14,
+    "minSdk": 23,
+    "targetSdk": 36
+  },
+  "signal-rain": {
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "e4f518cddddd113b843857966c3777adb97f357f17f4b1e39a74930c7c40dd68",
+    "thumbnail_sha256": "156353c8ef2c3d494e673c6c3abe5cd61e22a1beedff574443b25b602d3f7009",
+    "responsive_sha256": {
+      "desktop": "289ec713ba0abe29095179ea620da21601528f041d4f7404477794dbcfe05247",
+      "tablet": "5b32cb5647f206c801a9a0fda828d5bd36f22f48091558a635e1c4f8b2a53263"
+    },
+    "source_repository": "https://github.com/jeremykenedy/signal-rain/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/signal-rain/releases/tag/v1.1.0",
+    "apk_sha256": "738703da1ca229ab7e0b15d7108f0a20287a4054e502306961a1bd29527f95aa",
+    "apk_bytes": 738124,
+    "signer_sha256": "a1818c1bab6216c742fd7a969b757a9d3e39333e7d73a5c55006181fc6101dc2",
+    "package": "com.jeremykenedy.signalrain",
+    "dreamComponent": "com.jeremykenedy.signalrain/.SignalRainDreamService",
+    "settingsSchema": "content://com.jeremykenedy.signalrain.settings/schema",
+    "settingsCount": 12,
+    "minSdk": 23,
+    "targetSdk": 36
+  },
+  "skyburst-nocturne": {
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "2c432e5b487a5001da2dc8d973df611214847a5fbe2d07d035bb5a216581a8b4",
+    "thumbnail_sha256": "3ba39ad41b7b4888f6c30d85ae6535d3ef7f0b3c07af6466324074bbab46c8de",
+    "responsive_sha256": {
+      "desktop": "58e57e82ba778edb0c42d7390b1493597f37229acf173a9860019d2a9ddf7c9f",
+      "tablet": "d999b946993472d20b540477fab1bd1301c65bcd5d9862f3530e94e1934309b3"
+    },
+    "source_repository": "https://github.com/jeremykenedy/skyburst-nocturne/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/skyburst-nocturne/releases/tag/v1.1.0",
+    "apk_sha256": "ec57970dfd721312adf02dfb8bb1efeaf36caead1a4cf17afb6db1ecf2c1ad98",
+    "apk_bytes": 45940,
+    "signer_sha256": "96eba742e88b32e99b29f1b0685a232975d75cee4956e9d01f7a8feee97e2d5c",
+    "package": "com.jeremykenedy.skyburstnocturne",
+    "dreamComponent": "com.jeremykenedy.skyburstnocturne/.FireworksDreamService",
+    "settingsSchema": "content://com.jeremykenedy.skyburstnocturne.settings/schema",
+    "settingsCount": 19,
+    "minSdk": 23,
+    "targetSdk": 36
+  },
+  "starfield-drift": {
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "0dd2262c358f20d8f3f37fb6827fa2fcbc18a4bb12f4332558ddb4ba3c4cd865",
+    "thumbnail_sha256": "b4bd9b8e996fea62284486f59474fa15f66f7e5791b9fd61c439582a2f3ff7fa",
+    "responsive_sha256": {
+      "desktop": "c97333412f1298fdfe431748be850efb9f349def3acb9c80295b48e287604cb8",
+      "tablet": "59cc88a299e6bbea0df3c8cc74d6629dd75b1d1573a441f310b9f71b41a0105a"
+    },
+    "source_repository": "https://github.com/jeremykenedy/starfield-drift/tree/v1.2.0",
+    "release": "https://github.com/jeremykenedy/starfield-drift/releases/tag/v1.2.0",
+    "apk_sha256": "7ec763f63effd2fcab5ab0ec02cc3e889ae7829bc5177bfd4b65a8ec10951caf",
+    "apk_bytes": 37581,
+    "signer_sha256": "6fa6999fb87d07f189346395d9358f0e64c7dba4146f5dd0673f57e7c3cef510",
+    "package": "com.jeremykenedy.starfielddrift",
+    "dreamComponent": "com.jeremykenedy.starfielddrift/.StarfieldDreamService",
+    "settingsSchema": "content://com.jeremykenedy.starfielddrift.settings/schema",
+    "settingsCount": 15,
+    "minSdk": 23,
+    "targetSdk": 36
+  },
+  "vortex-spiral": {
+    "capture": "Google TV API 34 native Preview. Rendering DEX and scene resources match the published APK, with version and thumbnail metadata differences recorded separately. Gallery images are resized captures.",
+    "source_sha256": "8fb2e66980b4567919ffc78ca1e1d524609574880ad9aa8e6e2f857f4edeb8f5",
+    "thumbnail_sha256": "aba3a2a48700ee23b0b6389cb26562b2ad01fa05484f6cdb8cdf32abe28bb0f3",
+    "responsive_sha256": {
+      "desktop": "44d09198712b4ea2c1e1dccad789c9a5d1a6c16e7a0563a5b85b2134f325e5bb",
+      "tablet": "a69e1a3a4acec3c11e30e503dfb54e9d50f3fb61fe655340d6d6faead1109bac"
+    },
+    "source_repository": "https://github.com/jeremykenedy/vortex-spiral/tree/v1.1.0",
+    "release": "https://github.com/jeremykenedy/vortex-spiral/releases/tag/v1.1.0",
+    "apk_sha256": "8b1b9220c3459abf88eca84394d726eeb4783b518d527d47addc5b363d42844f",
+    "apk_bytes": 45773,
+    "signer_sha256": "676f7af92e7b91c18292fed8864e27e51a87e71ace5533ad7a1842585d009919",
+    "package": "com.jeremykenedy.vortexspiral",
+    "dreamComponent": "com.jeremykenedy.vortexspiral/.VortexDreamService",
+    "settingsSchema": "content://com.jeremykenedy.vortexspiral.settings/schema",
+    "settingsCount": 15,
+    "minSdk": 23,
+    "targetSdk": 36
   }
 }

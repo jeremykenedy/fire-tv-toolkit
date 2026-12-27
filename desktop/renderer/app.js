@@ -291,7 +291,7 @@ function showPreview(queue, entry) {
   $('#preview-description').textContent = entry.description || '';
   $('#preview-image').src = `previews/${entry.id}.jpg`;
   $('#preview-image').alt = entry.name;
-  $('#preview-kind').textContent = entry.motion ? 'Fire TV recording' : 'Still image';
+  $('#preview-kind').textContent = entry.motion ? 'Native recording' : 'Still image';
   $('#preview-previous').disabled = $('#preview-next').disabled = queue.length < 2;
   if (!preview.open) preview.showModal();
   if (entry.motion) {

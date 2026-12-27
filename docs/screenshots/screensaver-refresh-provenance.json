@@ -1,0 +1,464 @@
+{
+  "capture": "Native Android preview captures supplied from Google TV API 34. Published APK signatures and hashes were checked. Rendering DEX and all scene assets match the capture build. Only embedded preview thumbnails and their resource paths may differ.",
+  "images": [
+    {
+      "id": "aqua-surface",
+      "name": "Aqua Surface Drift",
+      "release": "https://github.com/jeremykenedy/aqua-surface-drift/releases/tag/v1.2.0",
+      "tag": "v1.2.0",
+      "sourceCommit": "c13ad40bf8b1cfb2ffe419e228e528a3b4e89202",
+      "publishedApkSha256": "1f67718f08f8c3e5f7a9e13c6635c71540816101a50a2bf51185639d36dbf24e",
+      "nativeApkSha256": "1f67718f08f8c3e5f7a9e13c6635c71540816101a50a2bf51185639d36dbf24e",
+      "renderDex": {
+        "classes.dex": "eb4bac0a3436d62295f32155dc5247112c8b8e909f3b4f9b0cc089a8bb54c2af"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "27ff661cd40bb0e490e2d6d0196c4590279c0e6a393afa914a653ac8d94d1351",
+      "file": "docs/screenshots/screensaver-aqua-surface-drift.jpg",
+      "sha256": "2def147e18db753c2df890c42b451fc5f5970d75fe5d8bd1f4f4471e6952fbdf"
+    },
+    {
+      "id": "blue-meridian",
+      "name": "Blue Meridian",
+      "release": "https://github.com/jeremykenedy/blue-meridian/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "9878d250f9695784faf888580da73e4298f2733e",
+      "publishedApkSha256": "8fe46e0724314e364e8c27c2104d143009d5f744d62a1794ff13359718c7a308",
+      "nativeApkSha256": "8fe46e0724314e364e8c27c2104d143009d5f744d62a1794ff13359718c7a308",
+      "renderDex": {
+        "classes.dex": "7eda25ef0f279ffc29a114dc043183f0b3f08217ff4d5924823b18bc66c1451a"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "c9034f24e4e5ca21e5cece1d76da4a95ac002856b82d681d946aecfd997d064f",
+      "file": "docs/screenshots/screensaver-blue-meridian.jpg",
+      "sha256": "1b15a57b2f3846da25767a8b73a8b5f93a3cfc81503d4ea069ff560524021e3c"
+    },
+    {
+      "id": "canopy-drift",
+      "name": "Canopy Drift",
+      "release": "https://github.com/jeremykenedy/canopy-drift/releases/tag/v1.2.0",
+      "tag": "v1.2.0",
+      "sourceCommit": "3a74c99fdcbf976f637e345a805958cf1411aad4",
+      "publishedApkSha256": "a13aafc956aeda2cb8961a96f430eed7eca25b19fc45f552837ddcc64cb7363e",
+      "nativeApkSha256": "a13aafc956aeda2cb8961a96f430eed7eca25b19fc45f552837ddcc64cb7363e",
+      "renderDex": {
+        "classes.dex": "4b8c5aadc68591a3a459edee1f1774cf81f869fe83c283eb8b2bc448c3294965"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "f360d8866f568b1952e88866b08418457d0c6633ba0cc1001e8e8c47c292c464",
+      "file": "docs/screenshots/screensaver-canopy-drift.jpg",
+      "sha256": "ef741eead7b38782a08cfe18616deb7060d286c2a91c15316bee07a946ea3372"
+    },
+    {
+      "id": "earthbound-orbit",
+      "name": "Earthbound Orbit",
+      "release": "https://github.com/jeremykenedy/earthbound-orbit/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "6211df5df53805737e240394d37243257fbbc112",
+      "publishedApkSha256": "f80b6e9df5e329dab624b6d788323a0a996747d0203ed909e13804864eb8d5d1",
+      "nativeApkSha256": "8a8d06d1f1a5d4182f44ed3a9e87ec28da7b8575a4709798adc679fb071d1cab",
+      "renderDex": {
+        "classes.dex": "e7c8fee4307a95835bf69e827f51149ef670aaa8b6cf8b36f5e8373ffabbf9ce"
+      },
+      "thumbnailOnlyApkChanges": [
+        "META-INF/EARTHBOU.RSA",
+        "META-INF/EARTHBOU.SF",
+        "META-INF/MANIFEST.MF",
+        "res/drawable-nodpi-v4/screensaver_preview.jpg",
+        "res/drawable-nodpi-v4/screensaver_preview.png",
+        "resources.arsc"
+      ],
+      "originalImageSha256": "155ea940f7c642ebae3b31c054c71875ba2d4d4f63e24a97da8da0cd8804cbfa",
+      "file": "docs/screenshots/screensaver-earthbound-orbit.jpg",
+      "sha256": "9dff2968c7e5696aeb62f21a50446ae1627d7a14f3e2b73cb261eae6f3adc30c"
+    },
+    {
+      "id": "firefly-grove",
+      "name": "Firefly Grove",
+      "release": "https://github.com/jeremykenedy/firefly-grove/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "16e77b52a5732d8edabe733a64c9fc5165f2015a",
+      "publishedApkSha256": "ae587e44d9d4df6c5b9e74b6a96438bcd6a888ce0e9a3c7e9a4409a681f3fd8a",
+      "nativeApkSha256": "ae587e44d9d4df6c5b9e74b6a96438bcd6a888ce0e9a3c7e9a4409a681f3fd8a",
+      "renderDex": {
+        "classes.dex": "7e2e1ddd2764d679a9eff246e3c702f22a201703fa85fe4faa5c79c3a17d2ffd"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "543ec02ef22fcd6b6a7f92572285b43e84fa3eb80b12e3402282e6a4bba31204",
+      "file": "docs/screenshots/screensaver-firefly-grove.jpg",
+      "sha256": "cafd62ca8b87150efade7da8476ae4a07dfbdf83a9da9fedac9d8e21481ef9cb"
+    },
+    {
+      "id": "grand-hearth",
+      "name": "Grand Hearth",
+      "release": "https://github.com/jeremykenedy/grand-hearth/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "78883f48318bafdcfc90cb792c9747a62908e9f0",
+      "publishedApkSha256": "de4f4b4bca5981759bc8687251aff06b18d81cab72820821009c3a56523765d3",
+      "nativeApkSha256": "de4f4b4bca5981759bc8687251aff06b18d81cab72820821009c3a56523765d3",
+      "renderDex": {
+        "classes.dex": "af4e67065f4194852b4c387d838ed8ca17db7657fd9aadc552f2d4a6208c622f"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "a2e3a4532cebe5669109ac6c625b072a7c619c9401e4a74001b5342c2152e765",
+      "file": "docs/screenshots/screensaver-grand-hearth.jpg",
+      "sha256": "bbf107223169287f39daace4d2b9d71b5ad44b64f77c2f12cce1f791b15068bb"
+    },
+    {
+      "id": "hearth-presence",
+      "name": "Hearth Presence",
+      "release": "https://github.com/jeremykenedy/hearth-presence/releases/tag/v1.2.0",
+      "tag": "v1.2.0",
+      "sourceCommit": "7539a496a8d7c2f0178963aceed3274edb6341eb",
+      "publishedApkSha256": "66efd76697032755bd8c8ea863d21c5e9472d5bcea00198ff5958a9d1beb08c9",
+      "nativeApkSha256": "7dc7c0e66db4254d2db0cf91adc169554df6b83944da382335fde3ca0f30c20c",
+      "renderDex": {
+        "classes.dex": "42b7dcda8f97b81e2c0114d48d0ca0fa6c59eee542fbe93aeb0ed8fa57564d84"
+      },
+      "thumbnailOnlyApkChanges": [
+        "META-INF/HEARTH-P.RSA",
+        "META-INF/HEARTH-P.SF",
+        "META-INF/MANIFEST.MF",
+        "res/drawable-nodpi-v4/screensaver_preview.jpg"
+      ],
+      "originalImageSha256": "fad35436dc459445a35283875c2c28621c2ba764ab5b97e5e797cb004fcb1029",
+      "file": "docs/screenshots/screensaver-hearth-presence.jpg",
+      "sha256": "2cd1726ee7667d0067f8961f7669a42e6b95f0e525a1321b7f2cadbbfed17add"
+    },
+    {
+      "id": "helios-lightfield",
+      "name": "Helios Lightfield",
+      "release": "https://github.com/jeremykenedy/helios-lightfield/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "e7651c7a02d95549c30db71f3999131cd7d405bc",
+      "publishedApkSha256": "dcc329900565814ce68db9bb44677e9784a33a9ae7b752ea909914a31e63e619",
+      "nativeApkSha256": "dcc329900565814ce68db9bb44677e9784a33a9ae7b752ea909914a31e63e619",
+      "renderDex": {
+        "classes.dex": "147d250548f37cfa7a745dd6ebf1d6e429a5a8bff531bf3121122273fec83948"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "679311b303b98fbd60cc37c1ba76d397c3621fb035d9650d062341d306459b32",
+      "file": "docs/screenshots/screensaver-helios-lightfield.jpg",
+      "sha256": "11943c799b66b9a092a7d05d272fc4d00ddf4fabb050bd23e88dee6c6c06aa1e"
+    },
+    {
+      "id": "ion-vault",
+      "name": "Ion Vault",
+      "release": "https://github.com/jeremykenedy/ion-vault/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "1407ae40f80d8c9f9f63964b9974a9b16e9ab8d6",
+      "publishedApkSha256": "e07cc82e8366f2ca99c543e6cb9bf24d49e39693e5cbf7d3d5e546d4add87365",
+      "nativeApkSha256": "e07cc82e8366f2ca99c543e6cb9bf24d49e39693e5cbf7d3d5e546d4add87365",
+      "renderDex": {
+        "classes.dex": "b3b19de479682f5e246c65f93039eab2b8e498574aeb21cd7bb7635e7e7035d0"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "ee0dc2e01b48f80cadf143bdb7cdd0373a858280bba46a35a5df62a3bda8bf68",
+      "file": "docs/screenshots/screensaver-ion-vault.jpg",
+      "sha256": "11bfd5715be4a807dba3e53fa401a8574043c4eaeb2bf6cb22690103d45a7d4c"
+    },
+    {
+      "id": "jellyfish-drift",
+      "name": "Jellyfish Drift",
+      "release": "https://github.com/jeremykenedy/jellyfish-drift/releases/tag/v3.1.0",
+      "tag": "v3.1.0",
+      "sourceCommit": "573fabadecbf7763a3b2f2376222818491613993",
+      "publishedApkSha256": "dfc2718572f2c148cc368d95fbae0a6d0a4695a5d29d6ccc786544e41e544558",
+      "nativeApkSha256": "31ab9f8b19f18b0ab982d141b253ad2661b103035d28ac823109d50db545439d",
+      "renderDex": {
+        "classes.dex": "92dc6b95bbc76adeb2ee3104c478d89dbb4f47f322352f2d114c7385d0d47b8e"
+      },
+      "thumbnailOnlyApkChanges": [
+        "META-INF/JELLYFIS.RSA",
+        "META-INF/JELLYFIS.SF",
+        "META-INF/MANIFEST.MF",
+        "res/drawable-nodpi-v4/screensaver_preview.jpg"
+      ],
+      "originalImageSha256": "b0f4f30af76919bfba094958db050827bec42b8e4735639252f3e92d69117dce",
+      "file": "docs/screenshots/screensaver-jellyfish-drift.jpg",
+      "sha256": "99bff2119c46e497b5a5f07b8ac9d73ea89309812e8afd2622bd3bced07dcc51"
+    },
+    {
+      "id": "lumen-breaker",
+      "name": "Lumen Breaker",
+      "release": "https://github.com/jeremykenedy/lumen-breaker/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "eb68744711b2fb86c01e32921c34a49c941a3871",
+      "publishedApkSha256": "b67d0ae49f43b75321dc407aab66c22693d94b9295d3c62da2802de6c4e620b6",
+      "nativeApkSha256": "925f3995821d7ff4ccaa952b7c7b07703bae1027b3d9fe23cac431b96f1164dd",
+      "renderDex": {
+        "classes.dex": "6dd8cbbf032e84af1dc74371902a72a518c2e6a7259cfc9f83bacded19bc9dad"
+      },
+      "thumbnailOnlyApkChanges": [
+        "META-INF/LUMEN-BR.RSA",
+        "META-INF/LUMEN-BR.SF",
+        "META-INF/MANIFEST.MF",
+        "res/drawable/preview.png"
+      ],
+      "originalImageSha256": "e4f5faa8027dad1c2e6121de8b1f21e46e4283c8b9e859e054c54b3b59b79e26",
+      "file": "docs/screenshots/screensaver-lumen-breaker.jpg",
+      "sha256": "ae6bfcd0f5335cc05b0797ed695680cb4c56a8bb1740da0989f49d26ba263684"
+    },
+    {
+      "id": "nibbles-hd",
+      "name": "Nibbles HD",
+      "release": "https://github.com/jeremykenedy/nibbles-hd/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "a526386f85c2763b7fb90d01d55559d6af3220ff",
+      "publishedApkSha256": "706f36d98cec01114de6cd46489a8a32cf286fd7b42e11a6eff8d9d33ade5d1c",
+      "nativeApkSha256": "c46268ff1a52cb3a9b190b656b54d56e4c86307ed4c42169bcbd3af54280e71b",
+      "renderDex": {
+        "classes.dex": "485c349aa011d10f07597bbab29564d0a45c56cedf3f884b65b5f3c871ae7bdf"
+      },
+      "thumbnailOnlyApkChanges": [
+        "META-INF/MANIFEST.MF",
+        "META-INF/NIBBLES-.RSA",
+        "META-INF/NIBBLES-.SF",
+        "res/drawable-nodpi-v4/screensaver_preview.jpg"
+      ],
+      "originalImageSha256": "f067460d2ebd33106568e14cf8dfa95ef65cfcf1e661bbf4ec82aed98b1b7b9c",
+      "file": "docs/screenshots/screensaver-nibbles-hd.jpg",
+      "sha256": "19be4bb56e8d39e81fc7a99cb1b841a04e054c2c6d8aa6b40b267b52eda1f35b"
+    },
+    {
+      "id": "orbital-console",
+      "name": "Orbital Console",
+      "release": "https://github.com/jeremykenedy/orbital-console/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "7f05bac8234145bb3d3bff5363a4a67082f02938",
+      "publishedApkSha256": "89645facd8350a2ddce1b04224ed6bf3c7cf4f88922ab6944573fc8867ab52fa",
+      "nativeApkSha256": "d181ba7ced41d0ad2a68f7b1afc547bb8ec4d8a92fb55c442e6f39113bc0ce78",
+      "renderDex": {
+        "classes.dex": "bf09eafd6fed4750ac6a50939ad622ec8cbe975beaf531b6f3586863f68b211a"
+      },
+      "thumbnailOnlyApkChanges": [
+        "META-INF/MANIFEST.MF",
+        "META-INF/ORBITAL-.RSA",
+        "META-INF/ORBITAL-.SF",
+        "res/drawable-nodpi-v4/screensaver_preview.jpg",
+        "res/drawable-nodpi-v4/screensaver_preview.png",
+        "resources.arsc"
+      ],
+      "originalImageSha256": "ecd0d52c0418664207fad4b2bf6b96db0f3343694ea2e3bda34638a7cd59f12b",
+      "file": "docs/screenshots/screensaver-orbital-console.jpg",
+      "sha256": "9843c882c820b93940aa96b92a28356b8a06a31be5f5729a7edce9793b721b9d"
+    },
+    {
+      "id": "pulse-circuit",
+      "name": "Pulse Circuit",
+      "release": "https://github.com/jeremykenedy/pulse-circuit/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "165a58100b861b6e9afed1b18307c663762c8520",
+      "publishedApkSha256": "1397aa50fd46c968aafeb6a377e057d4eb8d79e0c556f4fbcb308f4dca2bc370",
+      "nativeApkSha256": "d8044368c64f946e385bd1e75dcd262e17e60dea96794e4cd59637c9e00e3cc1",
+      "renderDex": {
+        "classes.dex": "c77fa4456ed05350b8bab223109effbc45f71678b4627439134684ec95e394fd"
+      },
+      "thumbnailOnlyApkChanges": [
+        "META-INF/MANIFEST.MF",
+        "META-INF/PULSE-CI.RSA",
+        "META-INF/PULSE-CI.SF",
+        "assets/preview.png"
+      ],
+      "originalImageSha256": "8a1b4f85feb07a70f927d83ada482a9c57cc19b32c3c5baf337e7b787ede0864",
+      "file": "docs/screenshots/screensaver-pulse-circuit.jpg",
+      "sha256": "aa2b4ca121a2ccbf85bb5e224f92463083b24a735b5ffa3eb06ff37e100e3644"
+    },
+    {
+      "id": "rain-on-glass",
+      "name": "Rain on Glass",
+      "release": "https://github.com/jeremykenedy/rain-on-glass/releases/tag/v1.2.0",
+      "tag": "v1.2.0",
+      "sourceCommit": "ec4de8bed232dbbfc08ee2fb58a07c3fbc73cbff",
+      "publishedApkSha256": "80e33ce6031206477d381283e1a7ae4aa84d26ffbd8feb96021ca6b3d258ea1f",
+      "nativeApkSha256": "8e6959003c98ad95405458b8aad4c224a62934f10d80e34c187e9872e0a3f52c",
+      "renderDex": {
+        "classes.dex": "0636cafdfa841a7cd3912b219917e4a2710e24aa24da6e1d9f9c9969cf701339"
+      },
+      "thumbnailOnlyApkChanges": [
+        "META-INF/MANIFEST.MF",
+        "META-INF/RAIN-ON-.RSA",
+        "META-INF/RAIN-ON-.SF",
+        "res/drawable-nodpi-v4/screensaver_preview.jpg"
+      ],
+      "originalImageSha256": "60ae83e268737dfa57905d19ea9309f0bf2efc662d78118feab1b4458d9c437a",
+      "file": "docs/screenshots/screensaver-rain-on-glass.jpg",
+      "sha256": "91ab9c5bd6c083785fd04f7d6cd795c054429d8dc6b7221cea36572fd9272552"
+    },
+    {
+      "id": "rainforest-cascade",
+      "name": "Rainforest Cascade",
+      "release": "https://github.com/jeremykenedy/rainforest-cascade/releases/tag/v1.2.0",
+      "tag": "v1.2.0",
+      "sourceCommit": "0c95a4b5e46fc28365a391a299ef226d96e6d5bc",
+      "publishedApkSha256": "748860698a156376042615d0580d5e1ffecc0348a44f22f837c1e544962eeabe",
+      "nativeApkSha256": "748860698a156376042615d0580d5e1ffecc0348a44f22f837c1e544962eeabe",
+      "renderDex": {
+        "classes.dex": "59ef2e8286481638fecf8072f6829753c0c1250a4b7f82d4ef5078df77e7ba15"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "86682ab1e9859ebedaa3ded099201c25eb13748df0da458d045cde98c790ca26",
+      "file": "docs/screenshots/screensaver-rainforest-cascade.jpg",
+      "sha256": "1f6895ad2dd2d8ac42888ba619f1aa04b8b55f9660ff8f6eda1bd1d734497713"
+    },
+    {
+      "id": "shark-passage",
+      "name": "Shark Passage",
+      "release": "https://github.com/jeremykenedy/shark-passage/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "0dcd2469c522a7a4d541555ceca0ab28c91cce1f",
+      "publishedApkSha256": "4bc23f9549b746308fea63a9e86bc8fc458c53bc8cf8252b3a8672aebbfcb8a2",
+      "nativeApkSha256": "4bc23f9549b746308fea63a9e86bc8fc458c53bc8cf8252b3a8672aebbfcb8a2",
+      "renderDex": {
+        "classes.dex": "6ddde2fe06113061a09f32344f03ad5f59d7413e35c096407311612b2f0b87ff"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "206b9ffc125005534e6f79d54b18db983bfb2cb4ddd07ffff8dd34a594ef0e10",
+      "file": "docs/screenshots/screensaver-shark-passage.jpg",
+      "sha256": "e1789ae393d54b7eda5769e770dbb79a21a966fbc533a07e6affc60639ee4e6b"
+    },
+    {
+      "id": "signal-rain",
+      "name": "Signal Rain",
+      "release": "https://github.com/jeremykenedy/signal-rain/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "3a5608f0a8b12109c14c9b504687706510e70c82",
+      "publishedApkSha256": "738703da1ca229ab7e0b15d7108f0a20287a4054e502306961a1bd29527f95aa",
+      "nativeApkSha256": "c48b3b056f92516f21a01080c51c3604d3f998ddc1cbed69e7d1c7ad21986af8",
+      "renderDex": {
+        "classes.dex": "190824d6c662f938c29e0d4a519b236fb26f8ba62e507a608425664a986ffbfc"
+      },
+      "thumbnailOnlyApkChanges": [
+        "META-INF/MANIFEST.MF",
+        "META-INF/SIGNAL-R.RSA",
+        "META-INF/SIGNAL-R.SF",
+        "assets/preview.png"
+      ],
+      "originalImageSha256": "e4f518cddddd113b843857966c3777adb97f357f17f4b1e39a74930c7c40dd68",
+      "file": "docs/screenshots/screensaver-signal-rain.jpg",
+      "sha256": "156353c8ef2c3d494e673c6c3abe5cd61e22a1beedff574443b25b602d3f7009"
+    },
+    {
+      "id": "skyburst-nocturne",
+      "name": "Skyburst Nocturne",
+      "release": "https://github.com/jeremykenedy/skyburst-nocturne/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "cae97c9bfe8e4973c65dd815bf3dac739eaca0e5",
+      "publishedApkSha256": "ec57970dfd721312adf02dfb8bb1efeaf36caead1a4cf17afb6db1ecf2c1ad98",
+      "nativeApkSha256": "cd406ef8b81bd90687e90982f0d352cba3d2057319f1eecc1d8f9f3282a51976",
+      "renderDex": {
+        "classes.dex": "15caf22355d23ee27e027da6b23a90792dd8109c2ffcdfa29feb447d3be348a4"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "2c432e5b487a5001da2dc8d973df611214847a5fbe2d07d035bb5a216581a8b4",
+      "file": "docs/screenshots/screensaver-skyburst-nocturne.jpg",
+      "sha256": "3ba39ad41b7b4888f6c30d85ae6535d3ef7f0b3c07af6466324074bbab46c8de"
+    },
+    {
+      "id": "slot-vision",
+      "name": "Slot Vision",
+      "release": "https://github.com/jeremykenedy/slot-vision/releases/tag/v1.2.1",
+      "tag": "v1.2.1",
+      "sourceCommit": "5df2d97c8c8c276f991af7e155ed54e595d34abd",
+      "publishedApkSha256": "8b17cf89719325da5df7f3a4d7ac233292f24e72245150f5b4d44e141b613beb",
+      "nativeApkSha256": "039a5873d82cf3ed50ccb20cee3b521bb76b928f50abd7738cc22035cb40f34d",
+      "renderDex": {
+        "classes.dex": "7621f8fee99f344eba2398f0a6ef16a8f75c162da5548edb6ab8404ff70fbf52"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "b52b2957e07621297dbf3239605b30f6a1d0a85e15162570c6c1928ddb1d00bd",
+      "file": "docs/screenshots/screensaver-slot-vision.jpg",
+      "sha256": "e6e8f02d4d2ac03f7586cf6a3b901771d2304381d9447a00f1f470ed6f4e972b"
+    },
+    {
+      "id": "starfield-drift",
+      "name": "Starfield Drift",
+      "release": "https://github.com/jeremykenedy/starfield-drift/releases/tag/v1.2.0",
+      "tag": "v1.2.0",
+      "sourceCommit": "b1be85909731828bed6e4a8d91af7255a8a93a5d",
+      "publishedApkSha256": "7ec763f63effd2fcab5ab0ec02cc3e889ae7829bc5177bfd4b65a8ec10951caf",
+      "nativeApkSha256": "7ec763f63effd2fcab5ab0ec02cc3e889ae7829bc5177bfd4b65a8ec10951caf",
+      "renderDex": {
+        "classes.dex": "e2a185446d517f39f6683d6e2dadc2fe33d51ad71dc1b41936467a152fad1d18"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "0dd2262c358f20d8f3f37fb6827fa2fcbc18a4bb12f4332558ddb4ba3c4cd865",
+      "file": "docs/screenshots/screensaver-starfield-drift.jpg",
+      "sha256": "b4bd9b8e996fea62284486f59474fa15f66f7e5791b9fd61c439582a2f3ff7fa"
+    },
+    {
+      "id": "vortex-spiral",
+      "name": "Vortex Spiral",
+      "release": "https://github.com/jeremykenedy/vortex-spiral/releases/tag/v1.1.0",
+      "tag": "v1.1.0",
+      "sourceCommit": "2621d997e1367e80928861a02b3a947495eacc7f",
+      "publishedApkSha256": "8b1b9220c3459abf88eca84394d726eeb4783b518d527d47addc5b363d42844f",
+      "nativeApkSha256": "8b1b9220c3459abf88eca84394d726eeb4783b518d527d47addc5b363d42844f",
+      "renderDex": {
+        "classes.dex": "887b5bc1134cff5f4074208ee2e6ae9761534db3ee766deff886e77ce5c2c64b"
+      },
+      "thumbnailOnlyApkChanges": [],
+      "originalImageSha256": "8fb2e66980b4567919ffc78ca1e1d524609574880ad9aa8e6e2f857f4edeb8f5",
+      "file": "docs/screenshots/screensaver-vortex-spiral.jpg",
+      "sha256": "aba3a2a48700ee23b0b6389cb26562b2ad01fa05484f6cdb8cdf32abe28bb0f3"
+    }
+  ],
+  "motionPreviews": [
+    {
+      "id": "grand-hearth",
+      "release": "https://github.com/jeremykenedy/grand-hearth/releases/tag/v1.1.0",
+      "apkSha256": "de4f4b4bca5981759bc8687251aff06b18d81cab72820821009c3a56523765d3",
+      "sourceSha256": "c86befa00c341ef2ffc72bae84eaf57cc7febfc75375fa4db08b4ed8ce2deae0",
+      "file": "desktop/renderer/previews/grand-hearth.webm",
+      "sha256": "8b08c3abe0a7dd7d30f5b78dd5273343d2c8ea18013adbc0bd8fa808aa1a5b56",
+      "duration": "8.000000",
+      "width": 800,
+      "height": 450,
+      "fps": "30",
+      "audio": false,
+      "distinctSampleFrames": 8
+    },
+    {
+      "id": "ion-vault",
+      "release": "https://github.com/jeremykenedy/ion-vault/releases/tag/v1.1.0",
+      "apkSha256": "e07cc82e8366f2ca99c543e6cb9bf24d49e39693e5cbf7d3d5e546d4add87365",
+      "sourceSha256": "181b38613b447a7f55c5497e7bc4821be438b5ab6b53ebb44dfd6af36675d1dd",
+      "file": "desktop/renderer/previews/ion-vault.webm",
+      "sha256": "c0a9a9311faaf248e102844499085dbecb25a1b8accf37e05bf5157cf1993e00",
+      "duration": "8.000000",
+      "width": 800,
+      "height": 450,
+      "fps": "30",
+      "audio": false,
+      "distinctSampleFrames": 8
+    },
+    {
+      "id": "orbital-console",
+      "release": "https://github.com/jeremykenedy/orbital-console/releases/tag/v1.1.0",
+      "apkSha256": "89645facd8350a2ddce1b04224ed6bf3c7cf4f88922ab6944573fc8867ab52fa",
+      "sourceSha256": "48aea220c43269bafc4ca30bc0ecc79fd79122d5b0c76b3ad8cb6460b7e7b2f8",
+      "file": "desktop/renderer/previews/orbital-console.webm",
+      "sha256": "8f2abe402f771fe68e9dea8f099f39f5fc07160fc987519cb4cfe6e7c02e59be",
+      "duration": "8.000000",
+      "width": 800,
+      "height": 450,
+      "fps": "30",
+      "audio": false,
+      "distinctSampleFrames": 8
+    },
+    {
+      "id": "shark-passage",
+      "release": "https://github.com/jeremykenedy/shark-passage/releases/tag/v1.1.0",
+      "apkSha256": "4bc23f9549b746308fea63a9e86bc8fc458c53bc8cf8252b3a8672aebbfcb8a2",
+      "sourceSha256": "7601b87b739bfb3689420c799642436f5d632c62541bd986141766f64e371236",
+      "file": "desktop/renderer/previews/shark-passage.webm",
+      "sha256": "a358cf6399c1df35f2f5d7ff906292b47746701f6e970fa51b97c7802a2b8554",
+      "duration": "8.000000",
+      "width": 800,
+      "height": 450,
+      "fps": "30",
+      "audio": false,
+      "distinctSampleFrames": 8
+    }
+  ]
+}

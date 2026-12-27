@@ -1,0 +1,169 @@
+{
+  "version": "4.34.0",
+  "sourceBaseCommit": "4d4b4cf5aa3cc1a5fd80a536baf36a3cdd600bf8",
+  "platform": "macOS arm64",
+  "runtime": {
+    "packaged": false,
+    "version": "4.34.0",
+    "electron": "44.9.3"
+  },
+  "capture": "Native source application and isolated native desktop fixtures",
+  "settings": {
+    "version": "4.34.0",
+    "packaged": false,
+    "electron": "44.9.3",
+    "scenes": 22,
+    "fixtureSha256": "b8ee33b59243034746e4ada3ac0e7b1eef003c083e6498c48c532fbb1858c3d1"
+  },
+  "fixture": "Temporary profiles and reserved example addresses. Provider responses were recorded from native Android screensavers. No physical TV or real user profile access. APK installer example outcomes are simulated.",
+  "sourceHashes": {
+    "desktop/main.js": "b2601757a2586d17e5b87ccecd2401fe1796cb5e280dcdc0437adfbb8c1b67f4",
+    "desktop/controller.js": "2805edc2c0bc166e126ec0ebac4323d9ec4b48b28362733a9b55884f07e95886",
+    "desktop/renderer/app.js": "77ff53ed42ba89947a74501a6f0111388d726d7158687cb44c326f3a35aa3821",
+    "desktop/renderer/index.html": "73f0cb7cad4df095d0052e76e8ef20afe8696df572a396a70f745bc3e7e8c00d",
+    "desktop/renderer/style.css": "2624a548429e28357c9a67bbc9df3b196273dee12a7107b55205d4027d037f73",
+    "desktop/package.json": "d001c6ce37e8532de8d703bb5343885fddb18297b11e393618a4fad77d900060",
+    "src/screensaver-registry.js": "1f04e6b41754acbe2231d7ae0103f5876a17b7b0e1b013b598cdb7dd39b3f371",
+    "desktop/test/fixtures/refreshed-savers.json": "b8ee33b59243034746e4ada3ac0e7b1eef003c083e6498c48c532fbb1858c3d1"
+  },
+  "images": [
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-about.png",
+      "sha256": "cce838363eec627e46e8ab8a8f8f7dfd64173062e94a5fd4d03e132b2ed51a51",
+      "bytes": 331208,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-advanced.png",
+      "sha256": "d144f0c8fdf2ae6a8319f619b88aad00b4fa38a3c69c7c6e772ef4c14f13fa9a",
+      "bytes": 188961,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-gallery.png",
+      "sha256": "443462897ae0ed706af7cff40f8c5ea758748fa6a95d192bf4d4282eb31500c5",
+      "bytes": 1926921,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-live.png",
+      "sha256": "8a3eb8429623832be61280d7ece597ec54df2af25f6d49059bf8004d74cd179a",
+      "bytes": 203630,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-overview.png",
+      "sha256": "58914bda63672645532c77b9c168e73f32bd73dfeb4047d46c1a7b925ccbb874",
+      "bytes": 252785,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-preflight.png",
+      "sha256": "b3c8b7ea6ab30d5cea649329612354882b55713d445f21c8514464b97a0987d7",
+      "bytes": 378642,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-profiles.png",
+      "sha256": "9dccf653fbf359eb93dbcd146cbf708b71ce48e241cc05387cf97ca12b5bad74",
+      "bytes": 226759,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-published.png",
+      "sha256": "b2c9125342f5bde1f70132d1ecd7d2a9c971b36620f36618f57fbcd5c6c258b0",
+      "bytes": 199363,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-recovery.png",
+      "sha256": "b9b70508cc276a8d6a53f37db5e91ff2cc8a76314c3a4a5bffa6319fcafbcefb",
+      "bytes": 365638,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-screensavers.png",
+      "sha256": "95f3045929c8da787af9d85e3a584a9dc1af5f764ee2d2807f15ee4520cadd31",
+      "bytes": 268734,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-settings.png",
+      "sha256": "4c3e0d3e2da9224ca40075bec744abf67504ac19d358034ea589a3b62165e8d5",
+      "bytes": 240131,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-setup.png",
+      "sha256": "93b041b5072b61ed8491e9ec1daaf16c58634cb6146221882f20d59044665a97",
+      "bytes": 217730,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-terminal.png",
+      "sha256": "f7e61fc0c135c62f25d665a3e0ca1996f9048b7d4238425f9adc76f3959cc74e",
+      "bytes": 174447,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-update.png",
+      "sha256": "2a0e8a160d870910c804efdd28eb73c4405b02fc126277cd8e930924219e5569",
+      "bytes": 225049,
+      "source": "Native macOS source app with temporary profiles and simulated device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-apps.png",
+      "sha256": "13250ba4507198209153ae04234f15163c10911c37d0173b37f921409ebe9e6d",
+      "bytes": 242412,
+      "source": "Native macOS renderer and controller with temporary profiles and simulated installation or device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-apk-installed.png",
+      "sha256": "13250ba4507198209153ae04234f15163c10911c37d0173b37f921409ebe9e6d",
+      "bytes": 242412,
+      "source": "Native macOS renderer and controller with temporary profiles and simulated installation or device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-apk-conflict.png",
+      "sha256": "0fe9617f9d6d49469b42e880bb09e756ee8df8342024749128b470818230f8e3",
+      "bytes": 237412,
+      "source": "Native macOS renderer and controller with temporary profiles and simulated installation or device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-apk-compact.png",
+      "sha256": "cc2f2eae0bae8a3189f69a1fce3734d962b0225bc28f6c2193c4f47dfd737489",
+      "bytes": 61844,
+      "source": "Native macOS renderer and controller with temporary profiles and simulated installation or device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-connected.png",
+      "sha256": "9d90f6d2fe20281221b06dc9332752f84eae849f08757f9f868fa2cf2cbf6561",
+      "bytes": 264165,
+      "source": "Native macOS renderer and controller with temporary profiles and simulated installation or device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-disconnected.png",
+      "sha256": "d80dc0dc5729219eeec699f8ea0caf0580eafe53a4fb6ff5ca4c8b1b5ee94d07",
+      "bytes": 228519,
+      "source": "Native macOS renderer and controller with temporary profiles and simulated installation or device responses"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-scene-firefly-grove.png",
+      "sha256": "eee4d0934171d825fc6a38d1eeef354cf3f0db816b126e83f3663715c1a2ff11",
+      "bytes": 278192,
+      "source": "Native macOS source app with recorded settings provider output from the reviewed release"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-scene-lumen-breaker.png",
+      "sha256": "15928a0077e217fe907769ef5271814e7ee55e3c39d532177ee5fe6c8039f707",
+      "bytes": 225177,
+      "source": "Native macOS source app with recorded settings provider output from the reviewed release"
+    },
+    {
+      "file": "art/screenshots/desktop-4.34.0-macos-scene-slot-vision.png",
+      "sha256": "dfdc4a154747e044228fb5e74601fd236835a416d0f8e025b2c299c7eb012f8c",
+      "bytes": 254376,
+      "source": "Native macOS source app with recorded settings provider output from the reviewed release"
+    }
+  ]
+}

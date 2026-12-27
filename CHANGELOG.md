@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.34.0] - 2026-12-26
+
+- Update 22 screensavers to reviewed signed releases and show their current native previews.
+- Read their expanded controls directly from the installed providers.
+- Replace the four motion recordings affected by these updates.
+- Describe Lumen Breaker's 24 stages and eight ball modes, and Shark Passage's Great White option.
+
+See the [4.34.0 upgrade guide](docs/RELEASE-4.34.0.md).
+
 ## [4.33.0] - 2026-12-26
 
 - Install a local standalone APK from the desktop app browser after reviewing its identity and selected TV.

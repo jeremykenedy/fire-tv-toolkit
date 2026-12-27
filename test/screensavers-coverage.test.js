@@ -111,6 +111,10 @@ test('Jellyfish Drift registry entry points to its released app and installer re
     configurable: true,
     dreamComponent: 'com.jeremykenedy.jellyfishdrift/.JellyfishDreamService',
     repo: 'jeremykenedy/jellyfish-drift',
+    asset: 'jellyfish-drift.apk',
+    tag: 'v3.1.0',
+    sha256: 'dfc2718572f2c148cc368d95fbae0a6d0a4695a5d29d6ccc786544e41e544558',
+    bytes: 1291538,
     blurb: 'Animated jellyfish with adjustable water, density, motion, species, light rays and an optional clock. No ads, analytics or tracking.',
   });
 });
@@ -123,6 +127,10 @@ test('Firefly Grove registry entry points to its released app and installer repo
     configurable: true,
     dreamComponent: 'com.jeremykenedy.fireflygrove/.FireflyDreamService',
     repo: 'jeremykenedy/firefly-grove',
+    asset: 'firefly-grove.apk',
+    tag: 'v1.1.0',
+    sha256: 'ae587e44d9d4df6c5b9e74b6a96438bcd6a888ce0e9a3c7e9a4409a681f3fd8a',
+    bytes: 2147242,
     blurb: 'Animated fireflies in a quiet grove with adjustable density, motion and color. No ads, analytics or tracking.',
   });
 });
@@ -147,6 +155,10 @@ test('Starfield Drift registry entry points to its released app and installer re
     configurable: true,
     dreamComponent: 'com.jeremykenedy.starfielddrift/.StarfieldDreamService',
     repo: 'jeremykenedy/starfield-drift',
+    asset: 'starfield-drift.apk',
+    tag: 'v1.2.0',
+    sha256: '7ec763f63effd2fcab5ab0ec02cc3e889ae7829bc5177bfd4b65a8ec10951caf',
+    bytes: 37581,
     blurb: 'A procedural animated starfield with adjustable density, speed, color, luminance, meteors and an optional clock. No ads, analytics or tracking.',
   });
 });
@@ -159,6 +171,10 @@ test('Rain on Glass registry entry points to its released app and installer repo
     configurable: true,
     dreamComponent: 'com.jeremykenedy.rainonglass/.RainDreamService',
     repo: 'jeremykenedy/rain-on-glass',
+    asset: 'rain-on-glass.apk',
+    tag: 'v1.2.0',
+    sha256: '80e33ce6031206477d381283e1a7ae4aa84d26ffbd8feb96021ca6b3d258ea1f',
+    bytes: 2225575,
     blurb: 'Animated rainfall on soft or crisp glass with adjustable lighting, density, speed and distant lights. No ads, analytics or tracking.',
   });
 });
@@ -171,6 +187,10 @@ test('Rainforest Cascade registry entry points to its released app and installer
     configurable: true,
     dreamComponent: 'com.jeremykenedy.rainforestcascade/.WaterfallDreamService',
     repo: 'jeremykenedy/rainforest-cascade',
+    asset: 'rainforest-cascade.apk',
+    tag: 'v1.2.0',
+    sha256: '748860698a156376042615d0580d5e1ffecc0348a44f22f837c1e544962eeabe',
+    bytes: 6419725,
     blurb: 'An animated waterfall with adjustable surroundings, day or night, width, flow, mist and sunlight shimmer. No ads, analytics or tracking.',
   });
 });
@@ -214,6 +234,10 @@ test('Vortex Spiral registry entry points to its released app and installer repo
     configurable: true,
     dreamComponent: 'com.jeremykenedy.vortexspiral/.VortexDreamService',
     repo: 'jeremykenedy/vortex-spiral',
+    asset: 'vortex-spiral.apk',
+    tag: 'v1.1.0',
+    sha256: '8b1b9220c3459abf88eca84394d726eeb4783b518d527d47addc5b363d42844f',
+    bytes: 45773,
     blurb: 'Animated spiral ribbons with adjustable arms, winding, color, brightness and motion.',
   });
 });
@@ -226,6 +250,10 @@ test('Signal Rain registry entry points to its released app and installer reposi
     configurable: true,
     dreamComponent: 'com.jeremykenedy.signalrain/.SignalRainDreamService',
     repo: 'jeremykenedy/signal-rain',
+    asset: 'signal-rain.apk',
+    tag: 'v1.1.0',
+    sha256: '738703da1ca229ab7e0b15d7108f0a20287a4054e502306961a1bd29527f95aa',
+    bytes: 738124,
     blurb: 'Luminous abstract digital rain with adjustable streams, colors and motion.',
   });
 });
@@ -266,6 +294,10 @@ test('Aqua Surface Drift registry entry points to its released app and installer
     configurable: true,
     dreamComponent: 'com.jeremykenedy.aquasurfacedrift/.AquaSurfaceDreamService',
     repo: 'jeremykenedy/aqua-surface-drift',
+    asset: 'aqua-surface-drift.apk',
+    tag: 'v1.2.0',
+    sha256: '1f67718f08f8c3e5f7a9e13c6635c71540816101a50a2bf51185639d36dbf24e',
+    bytes: 78605,
     blurb: 'Animated water with adjustable environment, lighting, ripples, motion, view and an optional clock.',
   });
 });
@@ -286,6 +318,10 @@ test('Earthbound Orbit registry entry points to its released app and installer r
     configurable: true,
     dreamComponent: 'com.jeremykenedy.earthboundorbit/.EarthboundOrbitDreamService',
     repo: 'jeremykenedy/earthbound-orbit',
+    asset: 'earthbound-orbit.apk',
+    tag: 'v1.1.0',
+    sha256: 'f80b6e9df5e329dab624b6d788323a0a996747d0203ed909e13804864eb8d5d1',
+    bytes: 1401619,
     blurb: 'A continuously rotating Earth with adjustable atmosphere, star density and camera movement.',
   });
 });
@@ -295,15 +331,15 @@ test('Nibbles HD released artifact and native gallery stay aligned', () => {
   assert.equal(entry.pkg, 'com.jeremykenedy.nibbleshd');
   assert.equal(entry.dreamComponent, `${entry.pkg}/.NibblesDreamService`);
   assert.equal(entry.repo, 'jeremykenedy/nibbles-hd');
-  assert.equal(entry.tag, 'v1.0.0');
+  assert.equal(entry.tag, 'v1.1.0');
   assert.equal(entry.asset, 'nibbles-hd.apk');
-  assert.equal(entry.bytes, 41727);
-  assert.equal(entry.sha256, 'c49bc22e5cbf5067da4bbcb1cd63140d31b0a49a83f6826e111986ee4b7d7971');
+  assert.equal(entry.bytes, 45823);
+  assert.equal(entry.sha256, '706f36d98cec01114de6cd46489a8a32cf286fd7b42e11a6eff8d9d33ade5d1c');
   const sources = JSON.parse(fs.readFileSync(new URL('../docs/screenshots/candidate-sources.json', import.meta.url)));
   const source = sources['nibbles-hd'];
   assert.equal(source.apk_sha256, entry.sha256);
   assert.equal(source.apk_bytes, entry.bytes);
-  assert.equal(source.settingsCount, 8);
+  assert.equal(source.settingsCount, 16);
   assert.equal(source.signer_sha256, 'cdf8f4f4fd70dbb133fe8b05b6ab165eb3e98b033ddcb7d305cf0d84d874bc75');
   const thumbnail = fs.readFileSync(new URL('../docs/screenshots/screensaver-nibbles-hd.jpg', import.meta.url));
   assert.equal(sha(thumbnail), source.thumbnail_sha256);
@@ -550,15 +586,15 @@ test('Lumen Breaker public artifact and native preview retain the verified contr
   const entry = SCREENSAVERS.find((item) => item.id === 'lumen-breaker');
   assert.equal(entry.pkg, 'com.jeremykenedy.lumenbreaker');
   assert.equal(entry.dreamComponent, `${entry.pkg}/.LumenDreamService`);
-  assert.equal(entry.tag, 'v1.0.0');
+  assert.equal(entry.tag, 'v1.1.0');
   assert.equal(entry.asset, 'lumen-breaker.apk');
-  assert.equal(entry.bytes, 74551);
-  assert.equal(entry.sha256, 'fc0513f85fc8563cd8463546108bbf5ea9c459ab72465c669b126fcc6c14269c');
+  assert.equal(entry.bytes, 222007);
+  assert.equal(entry.sha256, 'b67d0ae49f43b75321dc407aab66c22693d94b9295d3c62da2802de6c4e620b6');
   const sources = JSON.parse(fs.readFileSync(new URL('../docs/screenshots/candidate-sources.json', import.meta.url)));
   const source = sources['lumen-breaker'];
   assert.equal(source.apk_sha256, entry.sha256);
   assert.equal(source.apk_bytes, entry.bytes);
-  assert.equal(source.settingsCount, 9);
+  assert.equal(source.settingsCount, 17);
   assert.equal(source.signer_sha256, 'd3404786108a0b54fab7bedb1119d3851bd688cdea9c4712155a9582852182e4');
   assert.equal(source.minSdk, 23);
   assert.equal(source.targetSdk, 36);
