@@ -43,7 +43,7 @@ const gallery = SCREENSAVERS.filter(entry => !entry.private).map(({ id, name, bl
 protocol.registerSchemesAsPrivileged([
   {
     scheme: 'app',
-    privileges: { standard: true, secure: true, supportFetchAPI: true },
+    privileges: { standard: true, secure: true, supportFetchAPI: true, stream: true },
   },
 ]);
 app.setName('Fire TV Toolkit');

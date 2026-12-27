@@ -6,6 +6,8 @@
 - Check Android compatibility and installed versions before installing, then verify the result.
 - Explain signature conflicts, missing splits, processor incompatibility and storage failures. Keep the app closed after installation.
 
+- Restore local motion preview playback through Electron’s media streaming protocol.
+
 See the [4.33.0 upgrade guide](docs/RELEASE-4.33.0.md).
 
 ## [4.32.0] - 2026-12-26
