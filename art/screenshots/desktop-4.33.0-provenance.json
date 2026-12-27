@@ -1,6 +1,6 @@
 {
   "version": "4.33.0",
-  "sourceBaseCommit": "fc3bc2e85f67750447d852f1ecfced61ac513556",
+  "sourceBaseCommit": "594dae5985f031dab0c33b2f7e6e89f941a77c49",
   "platform": "macOS arm64",
   "runtime": {
     "packaged": false,
@@ -25,20 +25,20 @@
   "images": [
     {
       "file": "art/screenshots/desktop-4.33.0-macos-about.png",
-      "bytes": 332557,
-      "sha256": "cfe2e255e4d40c0ee251836f070d4a111d6f8ea47991c601a3190285cdd73488",
+      "bytes": 332200,
+      "sha256": "47ae212056224295431e0025362aac5fddbd03b97f3c0abbcc458add9d227937",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-advanced.png",
-      "bytes": 189221,
-      "sha256": "6af0be97b9fcee4ae06535d03d2f80ec3fe05a89a4d1636a7f0ab56f6be0987a",
+      "bytes": 189211,
+      "sha256": "03039321614a2f94487deba153b93587a97dcc0296121ccb94700395a57bb83c",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-gallery.png",
-      "bytes": 148476,
-      "sha256": "8c19dfddbff8f1467e5c4a61aa004a5f986df32dd6b028a72f302503f84c6399",
+      "bytes": 1978383,
+      "sha256": "6966bb760458bf321567fc99db5d2f838c66964b15eedf308e42d12a94513369",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
@@ -49,26 +49,26 @@
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-overview.png",
-      "bytes": 253259,
-      "sha256": "4c61173933c111997667387238ba5cc25134300dcb3d05bde443fb799696688a",
+      "bytes": 253293,
+      "sha256": "db4982090cb0940c113a04d8d8dde3c8c8a282076911c43c4910e95f79108d49",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-preflight.png",
-      "bytes": 378861,
-      "sha256": "cea547608865846aeb0b910ff404ce3a9954aac87a2500334d7e69f4abd456ef",
+      "bytes": 378849,
+      "sha256": "8d1879dc914730bcb8b9e11ba762aecebc102fba20d6b91fe626f548096f76b4",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-profiles.png",
-      "bytes": 227004,
-      "sha256": "4fb74437d178af1afd8b691b82ae712b01ce33849dfd54906faab89fc41dd537",
+      "bytes": 226909,
+      "sha256": "e311fba0f0a7445742bda3f7e4f70456306e31a4608751881e8b628a63c2de21",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-published.png",
-      "bytes": 199574,
-      "sha256": "9e94c59a9fdd97f24baa6a5da3d85e82ebe41b44a956f09dce55a28315c47658",
+      "bytes": 199570,
+      "sha256": "aa54c05dabd54a8b87afc1c6795bc395489c8d026fc534946e10d243e2f2fd28",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
@@ -79,32 +79,32 @@
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-screensavers.png",
-      "bytes": 269493,
-      "sha256": "6621ddac4c9a55b2a0ca25128b88435d9d806cafd9c9357d227e013e668a3f9c",
+      "bytes": 269274,
+      "sha256": "bdff21a6639d0f6be11717ff25cf50c9ab9cbfa4520a5fb7724f42218cb2537b",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-settings.png",
-      "bytes": 240954,
-      "sha256": "4f2e9b4f564d873b29acba1567c28e2b7b1812afac333505e46d0f76f8d8a1c2",
+      "bytes": 241034,
+      "sha256": "a30c18d993a7dfca363c0102f0ac55e90af28498149b2c8055156b2a937b569c",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-setup.png",
-      "bytes": 218390,
-      "sha256": "a4d63bd8ed0c5a64c6c4eca61917535f642aba57613b10245a20fd7b4cd6e2c5",
+      "bytes": 218506,
+      "sha256": "28d5972d620c363ce69d438b3cb77b85490387492c696377623cd1f0546182d4",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-terminal.png",
-      "bytes": 175015,
-      "sha256": "f6503d786ac6d155285ce5379110eeaadb60222e2507c73f00a619a00e04fd88",
+      "bytes": 175036,
+      "sha256": "f980d82c564390a1e194afc989c434175aa512efcc587b2f1416e24059b2fa6c",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
       "file": "art/screenshots/desktop-4.33.0-macos-update.png",
-      "bytes": 225589,
-      "sha256": "01e181f5a6b1b4c5b10ee1e962c8608957af1cf00373b74303e745556320bd91",
+      "bytes": 226014,
+      "sha256": "33c3c4358ea9d200f072c9dc215015e82031896f6dfa0a4879e52eed855edfd5",
       "source": "Native macOS source app with temporary profiles and fake device responses"
     },
     {
